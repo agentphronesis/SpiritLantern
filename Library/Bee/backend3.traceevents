@@ -1,449 +1,308 @@
 { "cat":"", "pid":12345, "tid":0, "ts":0, "ph":"M", "name":"process_name", "args": { "name":"bee_backend" } }
-,{ "pid":12345, "tid":0, "ts":1796639923216503, "dur":17097, "ph":"X", "name": "DriverInitData",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":0, "ts":1796639923233670, "dur":218, "ph":"X", "name": "BuildQueueInit",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":0, "ts":1796639923233908, "dur":4409, "ph":"X", "name": "EnqueueRequestedNodes",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":0, "ts":1796639923238320, "dur":113377, "ph":"X", "name": "WaitForBuildFinished", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":0, "ts":1796639923351800, "dur":399, "ph":"X", "name": "Tundra",  "args": { "detail":"Write AllBuiltNodes" }}
-,{ "pid":12345, "tid":1, "ts":1796639923233751, "dur":4576, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":1, "ts":1796639923238463, "dur":170, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"../Unity/Hub/Editor/6000.6.11f1/Editor/Data/Tools/BuildPipeline" }}
-,{ "pid":12345, "tid":1, "ts":1796639923238634, "dur":59, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"/home/phronesis/Unity/Hub/Editor/6000.6.11f1/Editor/Data/PlaybackEngines/LinuxStandaloneSupport" }}
-,{ "pid":12345, "tid":1, "ts":1796639923238693, "dur":239, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"/home/phronesis/Unity/Hub/Editor/6000.6.11f1/Editor/Data/PlaybackEngines/LinuxStandaloneSupport/Variations/linux64_player_nondevelopment_mono/Data/MonoBleedingEdge" }}
-,{ "pid":12345, "tid":1, "ts":1796639923238949, "dur":136, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"/home/phronesis/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Tools/BuildPipeline" }}
-,{ "pid":12345, "tid":1, "ts":1796639923239086, "dur":887, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"/home/phronesis/Unity/Hub/Editor/6000.6.11f1/Editor/Data/il2cpp/build/deploy" }}
-,{ "pid":12345, "tid":1, "ts":1796639923239973, "dur":902, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"/home/phronesis/Unity/Hub/Editor/6000.6.11f1/Editor/Data/il2cpp/external/icu/icu/icu4c/source/common" }}
-,{ "pid":12345, "tid":1, "ts":1796639923240875, "dur":1122, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"/home/phronesis/Unity/Hub/Editor/6000.6.11f1/Editor/Data/il2cpp/external/icu/icu/icu4c/source/i18n" }}
-,{ "pid":12345, "tid":1, "ts":1796639923242014, "dur":3998, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"/home/phronesis/Unity/Hub/Editor/6000.6.11f1/Editor/Data/il2cpp/libil2cpp" }}
-,{ "pid":12345, "tid":1, "ts":1796639923238330, "dur":7736, "ph":"X", "name": "CheckDagSignatures",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":1, "ts":1796639923246067, "dur":1558, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"UnityLinker /home/phronesis/SpiritLantern/Library/Bee/artifacts/unitylinker_1ofc.traceevents" }}
-,{ "pid":12345, "tid":1, "ts":1796639923247626, "dur":174, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"UnityLinker /home/phronesis/SpiritLantern/Library/Bee/artifacts/unitylinker_1ofc.traceevents" }}
-,{ "pid":12345, "tid":1, "ts":1796639923248645, "dur":482, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/Assembly-CSharp.dll" }}
-,{ "pid":12345, "tid":1, "ts":1796639923249128, "dur":2141, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/Mono.Security.dll" }}
-,{ "pid":12345, "tid":1, "ts":1796639923251271, "dur":1691, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/System.Collections.Immutable.dll" }}
-,{ "pid":12345, "tid":1, "ts":1796639923252963, "dur":2140, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/System.ComponentModel.Composition.dll" }}
-,{ "pid":12345, "tid":1, "ts":1796639923255104, "dur":689, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/System.Configuration.dll" }}
-,{ "pid":12345, "tid":1, "ts":1796639923255935, "dur":4033, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/System.Core.dll" }}
-,{ "pid":12345, "tid":1, "ts":1796639923259970, "dur":2029, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/System.Data.DataSetExtensions.dll" }}
-,{ "pid":12345, "tid":1, "ts":1796639923262001, "dur":5312, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/System.Data.dll" }}
-,{ "pid":12345, "tid":1, "ts":1796639923267316, "dur":476, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/System.IO.Compression.FileSystem.dll" }}
-,{ "pid":12345, "tid":1, "ts":1796639923267794, "dur":1500, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/System.Memory.dll" }}
-,{ "pid":12345, "tid":1, "ts":1796639923269298, "dur":823, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/System.Runtime.CompilerServices.Unsafe.dll" }}
-,{ "pid":12345, "tid":1, "ts":1796639923270122, "dur":2895, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/System.Runtime.Serialization.dll" }}
-,{ "pid":12345, "tid":1, "ts":1796639923273020, "dur":4042, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/System.Xml.dll" }}
-,{ "pid":12345, "tid":1, "ts":1796639923277067, "dur":1474, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.AccessibilityModule.dll" }}
-,{ "pid":12345, "tid":1, "ts":1796639923278543, "dur":832, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.AdaptivePerformanceModule.dll" }}
-,{ "pid":12345, "tid":1, "ts":1796639923279377, "dur":92, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.AndroidJNIModule.dll" }}
-,{ "pid":12345, "tid":1, "ts":1796639923279475, "dur":343, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.ClothModule.dll" }}
-,{ "pid":12345, "tid":1, "ts":1796639923279827, "dur":112, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.HotReloadModule.dll" }}
-,{ "pid":12345, "tid":1, "ts":1796639923279972, "dur":854, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.TimelineFoundationModule.dll" }}
-,{ "pid":12345, "tid":1, "ts":1796639923248639, "dur":32228, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"GenerateNativePluginsForAssemblies Library/Bee/artifacts/LinuxPlayerBuildProgram/AsyncPluginsFromLinker" }}
-,{ "pid":12345, "tid":1, "ts":1796639923280952, "dur":70640, "ph":"X", "name": "GenerateNativePluginsForAssemblies",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/AsyncPluginsFromLinker" }}
-,{ "pid":12345, "tid":2, "ts":1796639923233778, "dur":4559, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":2, "ts":1796639923238341, "dur":494, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":2, "ts":1796639923238835, "dur":366, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":2, "ts":1796639923239202, "dur":286, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":2, "ts":1796639923239488, "dur":6619, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":2, "ts":1796639923246148, "dur":63, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/libdecor-cairo.so" }}
-,{ "pid":12345, "tid":2, "ts":1796639923246217, "dur":75, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/sharedassets0.assets" }}
-,{ "pid":12345, "tid":2, "ts":1796639923246302, "dur":116, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/ScriptingAssemblies.json" }}
-,{ "pid":12345, "tid":2, "ts":1796639923246501, "dur":65, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/MonoBleedingEdge/etc/mono/2.0/settings.map" }}
-,{ "pid":12345, "tid":2, "ts":1796639923246654, "dur":2007, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":2, "ts":1796639923248666, "dur":2232, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/System.Security.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923248665, "dur":2234, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/System.Security.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923250913, "dur":253, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/System.Security.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923251168, "dur":406, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.VehiclesModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923251167, "dur":408, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.VehiclesModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923251609, "dur":514, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.VehiclesModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923252125, "dur":2869, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/System.ComponentModel.Composition.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923252124, "dur":2871, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/System.ComponentModel.Composition.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923255009, "dur":385, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/System.ComponentModel.Composition.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923255396, "dur":242, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923255395, "dur":245, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923255652, "dur":123, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923255778, "dur":571, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.VFXModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923255777, "dur":573, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.VFXModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923256364, "dur":176, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.VFXModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923256543, "dur":1163, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.LocalizationModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923256542, "dur":1165, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.LocalizationModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923257724, "dur":211, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.LocalizationModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923257939, "dur":2575, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.UnityWebRequestTextureModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923257937, "dur":2578, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923260532, "dur":170, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923260705, "dur":1450, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.VirtualTexturingModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923260704, "dur":1452, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.VirtualTexturingModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923262172, "dur":169, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.VirtualTexturingModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923262343, "dur":1553, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.PhysicsModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923262342, "dur":1556, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.PhysicsModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923263906, "dur":671, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":2, "ts":1796639923264582, "dur":863, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.PhysicsModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923265448, "dur":581, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.UnityCurlModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923265447, "dur":583, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.UnityCurlModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923266036, "dur":59, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":2, "ts":1796639923266098, "dur":157, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.UnityCurlModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923266262, "dur":768, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.UnityConsentModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923266261, "dur":771, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.UnityConsentModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923267202, "dur":123, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":2, "ts":1796639923267050, "dur":284, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.UnityConsentModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923267337, "dur":2434, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923267336, "dur":2437, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923269790, "dur":976, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923270768, "dur":731, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.XRModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923270767, "dur":734, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.XRModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923271517, "dur":329, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.XRModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923271848, "dur":750, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.InputModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923271847, "dur":752, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.InputModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923272616, "dur":185, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.InputModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923272804, "dur":865, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.PropertiesModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923272803, "dur":867, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.PropertiesModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923273685, "dur":197, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.PropertiesModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923273885, "dur":1592, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.AIModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923273883, "dur":1595, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.AIModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923275498, "dur":910, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.AIModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923276411, "dur":290, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.JSONSerializeModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923276410, "dur":292, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.JSONSerializeModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923276744, "dur":132, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.JSONSerializeModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923276886, "dur":214, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/System.Data.DataSetExtensions.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923277102, "dur":673, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.DirectorModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923277101, "dur":675, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.DirectorModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923277816, "dur":514, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.DirectorModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923278331, "dur":50, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.AccessibilityModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923278396, "dur":172, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.AccessibilityModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923278571, "dur":892, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.AndroidJNIModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923278570, "dur":894, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.AndroidJNIModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923279482, "dur":246, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.AndroidJNIModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923279731, "dur":1096, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.TimelineFoundationModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923279730, "dur":1098, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.TimelineFoundationModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923280840, "dur":166, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.TimelineFoundationModule.dll" }}
-,{ "pid":12345, "tid":2, "ts":1796639923281008, "dur":70624, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":3, "ts":1796639923233805, "dur":4544, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":3, "ts":1796639923238353, "dur":591, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":3, "ts":1796639923238945, "dur":384, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":3, "ts":1796639923239329, "dur":160, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":3, "ts":1796639923239490, "dur":6588, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":3, "ts":1796639923246158, "dur":596, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"AddBootConfigGUID Library/Bee/artifacts/LinuxPlayerBuildProgram/boot.config" }}
-,{ "pid":12345, "tid":3, "ts":1796639923246790, "dur":1876, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":3, "ts":1796639923248669, "dur":1843, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/System.Xml.Linq.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923248668, "dur":1845, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/System.Xml.Linq.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923250524, "dur":225, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/System.Xml.Linq.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923250752, "dur":846, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/System.IO.Compression.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923250751, "dur":848, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/System.IO.Compression.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923251621, "dur":173, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/System.IO.Compression.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923251796, "dur":278, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.UnityWebRequestAudioModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923251795, "dur":280, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923252096, "dur":149, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923252247, "dur":2353, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.IMGUIModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923252246, "dur":2355, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.IMGUIModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923254614, "dur":196, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.IMGUIModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923254813, "dur":273, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.SpriteShapeModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923254812, "dur":275, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.SpriteShapeModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923255101, "dur":481, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.SpriteShapeModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923255584, "dur":381, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/System.Transactions.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923255583, "dur":383, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/System.Transactions.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923255981, "dur":171, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/System.Transactions.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923256155, "dur":699, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.HierarchyCoreModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923256154, "dur":701, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.HierarchyCoreModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923256869, "dur":161, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.HierarchyCoreModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923257032, "dur":3043, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.SpriteMaskModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923257031, "dur":3045, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.SpriteMaskModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923260083, "dur":50, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":3, "ts":1796639923260137, "dur":229, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.SpriteMaskModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923260370, "dur":1483, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.ClusterInputModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923260369, "dur":1486, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.ClusterInputModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923261876, "dur":171, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.ClusterInputModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923262050, "dur":854, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.ScreenCaptureModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923262049, "dur":857, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.ScreenCaptureModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923262924, "dur":308, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.ScreenCaptureModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923263238, "dur":521, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.WindModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923263236, "dur":524, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.WindModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923263767, "dur":940, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":3, "ts":1796639923264712, "dur":1137, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.WindModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923265852, "dur":52, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.PhysicsBackendPhysXModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923265850, "dur":61, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.PhysicsBackendPhysXModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923265924, "dur":134, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.PhysicsBackendPhysXModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923266061, "dur":919, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.StreamingModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923266059, "dur":923, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.StreamingModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923267136, "dur":157, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":3, "ts":1796639923266998, "dur":304, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.StreamingModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923267305, "dur":1049, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.TilemapModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923267303, "dur":1053, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.TilemapModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923270578, "dur":78, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":3, "ts":1796639923268372, "dur":2295, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.TilemapModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923270670, "dur":600, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.DSPGraphModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923270669, "dur":602, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.DSPGraphModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923271308, "dur":457, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.DSPGraphModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923271768, "dur":917, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.U2DRuntimeModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923271767, "dur":919, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.U2DRuntimeModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923272709, "dur":768, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.U2DRuntimeModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923273480, "dur":1429, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.AssetBundleModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923273479, "dur":1431, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.AssetBundleModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923274926, "dur":169, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.AssetBundleModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923275098, "dur":924, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.TetgenModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923275097, "dur":926, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.TetgenModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923276513, "dur":157, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":3, "ts":1796639923276037, "dur":694, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.TetgenModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923276734, "dur":558, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.MarshallingModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923276733, "dur":560, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.MarshallingModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923277307, "dur":820, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.MarshallingModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923278131, "dur":239, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.PerformanceReportingModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923278129, "dur":242, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.PerformanceReportingModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923278382, "dur":123, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.PerformanceReportingModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923278508, "dur":377, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.UnityAnalyticsModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923278507, "dur":380, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.UnityAnalyticsModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923279010, "dur":438, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.UnityAnalyticsModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923279451, "dur":984, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.UnityWebRequestModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923279450, "dur":986, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.UnityWebRequestModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923280450, "dur":190, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.UnityWebRequestModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1796639923280641, "dur":71008, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":4, "ts":1796639923233822, "dur":4537, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":4, "ts":1796639923238364, "dur":436, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":4, "ts":1796639923238800, "dur":266, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":4, "ts":1796639923239066, "dur":349, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":4, "ts":1796639923239415, "dur":6685, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":4, "ts":1796639923246246, "dur":80, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/level0" }}
-,{ "pid":12345, "tid":4, "ts":1796639923246410, "dur":117, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/MonoBleedingEdge/etc/mono/config" }}
-,{ "pid":12345, "tid":4, "ts":1796639923246549, "dur":115, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser" }}
-,{ "pid":12345, "tid":4, "ts":1796639923246690, "dur":1969, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":4, "ts":1796639923248664, "dur":454, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/Assembly-CSharp.dll" }}
-,{ "pid":12345, "tid":4, "ts":1796639923248663, "dur":456, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/Assembly-CSharp.dll" }}
-,{ "pid":12345, "tid":4, "ts":1796639923249299, "dur":229, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/Assembly-CSharp.dll" }}
-,{ "pid":12345, "tid":4, "ts":1796639923249531, "dur":663, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.UnityAnalyticsCommonModule.dll" }}
-,{ "pid":12345, "tid":4, "ts":1796639923249530, "dur":666, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll" }}
-,{ "pid":12345, "tid":4, "ts":1796639923250209, "dur":121, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll" }}
-,{ "pid":12345, "tid":4, "ts":1796639923250332, "dur":1071, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.AudioModule.dll" }}
-,{ "pid":12345, "tid":4, "ts":1796639923250331, "dur":1073, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.AudioModule.dll" }}
-,{ "pid":12345, "tid":4, "ts":1796639923251417, "dur":184, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.AudioModule.dll" }}
-,{ "pid":12345, "tid":4, "ts":1796639923251603, "dur":51, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.GraphicsStateCollectionSerializerModule.dll" }}
-,{ "pid":12345, "tid":4, "ts":1796639923251602, "dur":53, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.GraphicsStateCollectionSerializerModule.dll" }}
-,{ "pid":12345, "tid":4, "ts":1796639923251668, "dur":169, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.GraphicsStateCollectionSerializerModule.dll" }}
-,{ "pid":12345, "tid":4, "ts":1796639923251839, "dur":396, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.UnityConnectModule.dll" }}
-,{ "pid":12345, "tid":4, "ts":1796639923251838, "dur":398, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.UnityConnectModule.dll" }}
-,{ "pid":12345, "tid":4, "ts":1796639923252248, "dur":146, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.UnityConnectModule.dll" }}
-,{ "pid":12345, "tid":4, "ts":1796639923252397, "dur":2785, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.AnimationModule.dll" }}
-,{ "pid":12345, "tid":4, "ts":1796639923252396, "dur":2787, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.AnimationModule.dll" }}
-,{ "pid":12345, "tid":4, "ts":1796639923255200, "dur":216, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.AnimationModule.dll" }}
-,{ "pid":12345, "tid":4, "ts":1796639923255419, "dur":50, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.ManagedKernelModule.dll" }}
-,{ "pid":12345, "tid":4, "ts":1796639923255418, "dur":52, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.ManagedKernelModule.dll" }}
-,{ "pid":12345, "tid":4, "ts":1796639923255490, "dur":147, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.ManagedKernelModule.dll" }}
-,{ "pid":12345, "tid":4, "ts":1796639923255639, "dur":295, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.TLSModule.dll" }}
-,{ "pid":12345, "tid":4, "ts":1796639923255638, "dur":297, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.TLSModule.dll" }}
-,{ "pid":12345, "tid":4, "ts":1796639923255948, "dur":151, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.TLSModule.dll" }}
-,{ "pid":12345, "tid":4, "ts":1796639923256102, "dur":4973, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.VectorGraphicsModule.dll" }}
-,{ "pid":12345, "tid":4, "ts":1796639923256101, "dur":4975, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.VectorGraphicsModule.dll" }}
-,{ "pid":12345, "tid":4, "ts":1796639923261093, "dur":268, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.VectorGraphicsModule.dll" }}
-,{ "pid":12345, "tid":4, "ts":1796639923261365, "dur":1864, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.ScriptingModule.dll" }}
-,{ "pid":12345, "tid":4, "ts":1796639923261363, "dur":1867, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.ScriptingModule.dll" }}
-,{ "pid":12345, "tid":4, "ts":1796639923263247, "dur":186, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.ScriptingModule.dll" }}
-,{ "pid":12345, "tid":4, "ts":1796639923263436, "dur":3782, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/System.ServiceModel.Internals.dll" }}
-,{ "pid":12345, "tid":4, "ts":1796639923263435, "dur":3790, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/System.ServiceModel.Internals.dll" }}
-,{ "pid":12345, "tid":4, "ts":1796639923267265, "dur":161, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":4, "ts":1796639923267431, "dur":326, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/System.ServiceModel.Internals.dll" }}
-,{ "pid":12345, "tid":4, "ts":1796639923267769, "dur":2037, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/System.Core.dll" }}
-,{ "pid":12345, "tid":4, "ts":1796639923269810, "dur":456, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.CrashReportingModule.dll" }}
-,{ "pid":12345, "tid":4, "ts":1796639923269809, "dur":459, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.CrashReportingModule.dll" }}
-,{ "pid":12345, "tid":4, "ts":1796639923270613, "dur":92, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":4, "ts":1796639923270286, "dur":428, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.CrashReportingModule.dll" }}
-,{ "pid":12345, "tid":4, "ts":1796639923270717, "dur":6434, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/System.Xml.dll" }}
-,{ "pid":12345, "tid":4, "ts":1796639923270715, "dur":6437, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/System.Xml.dll" }}
-,{ "pid":12345, "tid":4, "ts":1796639923277167, "dur":2666, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/System.Xml.dll" }}
-,{ "pid":12345, "tid":4, "ts":1796639923279933, "dur":142, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/System.Memory.dll" }}
-,{ "pid":12345, "tid":4, "ts":1796639923280090, "dur":365, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/Mono.Security.dll" }}
-,{ "pid":12345, "tid":4, "ts":1796639923280457, "dur":71181, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":5, "ts":1796639923233848, "dur":4520, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":5, "ts":1796639923238371, "dur":435, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":5, "ts":1796639923238807, "dur":324, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":5, "ts":1796639923239132, "dur":301, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":5, "ts":1796639923239434, "dur":6653, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":5, "ts":1796639923246168, "dur":70, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/MonoBleedingEdge/x86_64/libMonoPosixHelper.so" }}
-,{ "pid":12345, "tid":5, "ts":1796639923246281, "dur":105, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/globalgamemanagers" }}
-,{ "pid":12345, "tid":5, "ts":1796639923246495, "dur":76, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/MonoBleedingEdge/etc/mono/4.5/machine.config" }}
-,{ "pid":12345, "tid":5, "ts":1796639923246660, "dur":1994, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":5, "ts":1796639923248659, "dur":1146, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/System.Numerics.dll" }}
-,{ "pid":12345, "tid":5, "ts":1796639923248658, "dur":1147, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/System.Numerics.dll" }}
-,{ "pid":12345, "tid":5, "ts":1796639923249823, "dur":253, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/System.Numerics.dll" }}
-,{ "pid":12345, "tid":5, "ts":1796639923250079, "dur":737, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/System.EnterpriseServices.dll" }}
-,{ "pid":12345, "tid":5, "ts":1796639923250077, "dur":740, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/System.EnterpriseServices.dll" }}
-,{ "pid":12345, "tid":5, "ts":1796639923250831, "dur":908, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/System.EnterpriseServices.dll" }}
-,{ "pid":12345, "tid":5, "ts":1796639923251742, "dur":3591, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.CoreModule.dll" }}
-,{ "pid":12345, "tid":5, "ts":1796639923251741, "dur":3593, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.CoreModule.dll" }}
-,{ "pid":12345, "tid":5, "ts":1796639923255347, "dur":829, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.CoreModule.dll" }}
-,{ "pid":12345, "tid":5, "ts":1796639923256178, "dur":4729, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/System.Reflection.Metadata.dll" }}
-,{ "pid":12345, "tid":5, "ts":1796639923256177, "dur":4732, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/System.Reflection.Metadata.dll" }}
-,{ "pid":12345, "tid":5, "ts":1796639923269192, "dur":53, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":5, "ts":1796639923260948, "dur":8308, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/System.Reflection.Metadata.dll" }}
-,{ "pid":12345, "tid":5, "ts":1796639923269261, "dur":1077, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.TextRenderingModule.dll" }}
-,{ "pid":12345, "tid":5, "ts":1796639923269259, "dur":1081, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.TextRenderingModule.dll" }}
-,{ "pid":12345, "tid":5, "ts":1796639923270351, "dur":324, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.TextRenderingModule.dll" }}
-,{ "pid":12345, "tid":5, "ts":1796639923270677, "dur":182, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.IdentifiersModule.dll" }}
-,{ "pid":12345, "tid":5, "ts":1796639923270676, "dur":184, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.IdentifiersModule.dll" }}
-,{ "pid":12345, "tid":5, "ts":1796639923270876, "dur":149, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.IdentifiersModule.dll" }}
-,{ "pid":12345, "tid":5, "ts":1796639923271205, "dur":53, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":5, "ts":1796639923271098, "dur":186, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/Unity.InternalAPIEngineBridge.004.dll" }}
-,{ "pid":12345, "tid":5, "ts":1796639923271286, "dur":3005, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/Unity.TextMeshPro.dll" }}
-,{ "pid":12345, "tid":5, "ts":1796639923271285, "dur":3007, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/Unity.TextMeshPro.dll" }}
-,{ "pid":12345, "tid":5, "ts":1796639923274307, "dur":348, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/Unity.TextMeshPro.dll" }}
-,{ "pid":12345, "tid":5, "ts":1796639923274658, "dur":844, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.TerrainModule.dll" }}
-,{ "pid":12345, "tid":5, "ts":1796639923274657, "dur":846, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.TerrainModule.dll" }}
-,{ "pid":12345, "tid":5, "ts":1796639923275516, "dur":1318, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.TerrainModule.dll" }}
-,{ "pid":12345, "tid":5, "ts":1796639923276848, "dur":798, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/System.Runtime.Serialization.dll" }}
-,{ "pid":12345, "tid":5, "ts":1796639923277649, "dur":381, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.SubsystemsModule.dll" }}
-,{ "pid":12345, "tid":5, "ts":1796639923277648, "dur":384, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.SubsystemsModule.dll" }}
-,{ "pid":12345, "tid":5, "ts":1796639923278047, "dur":144, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.SubsystemsModule.dll" }}
-,{ "pid":12345, "tid":5, "ts":1796639923278194, "dur":1711, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.TextCoreTextEngineModule.dll" }}
-,{ "pid":12345, "tid":5, "ts":1796639923278193, "dur":1713, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll" }}
-,{ "pid":12345, "tid":5, "ts":1796639923279922, "dur":318, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll" }}
-,{ "pid":12345, "tid":5, "ts":1796639923280262, "dur":266, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.ClothModule.dll" }}
-,{ "pid":12345, "tid":5, "ts":1796639923280529, "dur":71100, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":6, "ts":1796639923233851, "dur":4528, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":6, "ts":1796639923238382, "dur":619, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":6, "ts":1796639923239001, "dur":338, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":6, "ts":1796639923239340, "dur":138, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":6, "ts":1796639923239478, "dur":6606, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":6, "ts":1796639923246204, "dur":64, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/UnityPlayer.so" }}
-,{ "pid":12345, "tid":6, "ts":1796639923246276, "dur":77, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/globalgamemanagers.assets" }}
-,{ "pid":12345, "tid":6, "ts":1796639923246363, "dur":172, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/MonoBleedingEdge/x86_64/libmonobdwgc-2.0.so" }}
-,{ "pid":12345, "tid":6, "ts":1796639923246535, "dur":71, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/MonoBleedingEdge/x86_64/libmonobdwgc-2.0.so" }}
-,{ "pid":12345, "tid":6, "ts":1796639923246624, "dur":87, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/MonoBleedingEdge/etc/mono/4.0/machine.config" }}
-,{ "pid":12345, "tid":6, "ts":1796639923246716, "dur":1954, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":6, "ts":1796639923248672, "dur":647, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/Unity.Scripting.dll" }}
-,{ "pid":12345, "tid":6, "ts":1796639923248672, "dur":648, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/Unity.Scripting.dll" }}
-,{ "pid":12345, "tid":6, "ts":1796639923249343, "dur":254, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/Unity.Scripting.dll" }}
-,{ "pid":12345, "tid":6, "ts":1796639923249599, "dur":181, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/System.Buffers.dll" }}
-,{ "pid":12345, "tid":6, "ts":1796639923249598, "dur":183, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/System.Buffers.dll" }}
-,{ "pid":12345, "tid":6, "ts":1796639923249794, "dur":142, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/System.Buffers.dll" }}
-,{ "pid":12345, "tid":6, "ts":1796639923249939, "dur":1973, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/System.Drawing.dll" }}
-,{ "pid":12345, "tid":6, "ts":1796639923249938, "dur":1976, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/System.Drawing.dll" }}
-,{ "pid":12345, "tid":6, "ts":1796639923251929, "dur":543, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/System.Drawing.dll" }}
-,{ "pid":12345, "tid":6, "ts":1796639923252475, "dur":2611, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.Physics2DModule.dll" }}
-,{ "pid":12345, "tid":6, "ts":1796639923252473, "dur":2614, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.Physics2DModule.dll" }}
-,{ "pid":12345, "tid":6, "ts":1796639923255126, "dur":246, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.Physics2DModule.dll" }}
-,{ "pid":12345, "tid":6, "ts":1796639923255375, "dur":7581, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/System.dll" }}
-,{ "pid":12345, "tid":6, "ts":1796639923255374, "dur":7583, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/System.dll" }}
-,{ "pid":12345, "tid":6, "ts":1796639923264514, "dur":106, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":6, "ts":1796639923262971, "dur":1677, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/System.dll" }}
-,{ "pid":12345, "tid":6, "ts":1796639923264652, "dur":668, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.ClusterRendererModule.dll" }}
-,{ "pid":12345, "tid":6, "ts":1796639923264650, "dur":672, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.ClusterRendererModule.dll" }}
-,{ "pid":12345, "tid":6, "ts":1796639923265339, "dur":1278, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.ClusterRendererModule.dll" }}
-,{ "pid":12345, "tid":6, "ts":1796639923266620, "dur":574, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.GameCenterModule.dll" }}
-,{ "pid":12345, "tid":6, "ts":1796639923266619, "dur":576, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.GameCenterModule.dll" }}
-,{ "pid":12345, "tid":6, "ts":1796639923267259, "dur":154, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":6, "ts":1796639923267417, "dur":273, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.GameCenterModule.dll" }}
-,{ "pid":12345, "tid":6, "ts":1796639923267709, "dur":3379, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/System.Data.dll" }}
-,{ "pid":12345, "tid":6, "ts":1796639923271091, "dur":389, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.InputForUIModule.dll" }}
-,{ "pid":12345, "tid":6, "ts":1796639923271090, "dur":391, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.InputForUIModule.dll" }}
-,{ "pid":12345, "tid":6, "ts":1796639923271492, "dur":146, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.InputForUIModule.dll" }}
-,{ "pid":12345, "tid":6, "ts":1796639923271641, "dur":533, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.UmbraModule.dll" }}
-,{ "pid":12345, "tid":6, "ts":1796639923271640, "dur":535, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.UmbraModule.dll" }}
-,{ "pid":12345, "tid":6, "ts":1796639923272188, "dur":158, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.UmbraModule.dll" }}
-,{ "pid":12345, "tid":6, "ts":1796639923272348, "dur":337, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.ImageConversionModule.dll" }}
-,{ "pid":12345, "tid":6, "ts":1796639923272347, "dur":339, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.ImageConversionModule.dll" }}
-,{ "pid":12345, "tid":6, "ts":1796639923272694, "dur":62, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":6, "ts":1796639923272779, "dur":868, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.ImageConversionModule.dll" }}
-,{ "pid":12345, "tid":6, "ts":1796639923273667, "dur":7418, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/System.Runtime.CompilerServices.Unsafe.dll" }}
-,{ "pid":12345, "tid":6, "ts":1796639923281087, "dur":70536, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":7, "ts":1796639923233900, "dur":4486, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":7, "ts":1796639923238388, "dur":196, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":7, "ts":1796639923238585, "dur":432, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":7, "ts":1796639923239018, "dur":335, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":7, "ts":1796639923239353, "dur":127, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":7, "ts":1796639923239480, "dur":6617, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":7, "ts":1796639923246125, "dur":185, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser" }}
-,{ "pid":12345, "tid":7, "ts":1796639923246400, "dur":274, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/MonoBleedingEdge/etc/mono/mconfig/config.xml" }}
-,{ "pid":12345, "tid":7, "ts":1796639923246709, "dur":1968, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":7, "ts":1796639923248680, "dur":541, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.UnityWebRequestAssetBundleModule.dll" }}
-,{ "pid":12345, "tid":7, "ts":1796639923248679, "dur":543, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll" }}
-,{ "pid":12345, "tid":7, "ts":1796639923249358, "dur":183, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll" }}
-,{ "pid":12345, "tid":7, "ts":1796639923249544, "dur":1811, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.UI.dll" }}
-,{ "pid":12345, "tid":7, "ts":1796639923249543, "dur":1813, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.UI.dll" }}
-,{ "pid":12345, "tid":7, "ts":1796639923251367, "dur":635, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.UI.dll" }}
-,{ "pid":12345, "tid":7, "ts":1796639923252004, "dur":980, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.HierarchyModule.dll" }}
-,{ "pid":12345, "tid":7, "ts":1796639923252003, "dur":982, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.HierarchyModule.dll" }}
-,{ "pid":12345, "tid":7, "ts":1796639923252998, "dur":245, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.HierarchyModule.dll" }}
-,{ "pid":12345, "tid":7, "ts":1796639923253246, "dur":1032, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.GIModule.dll" }}
-,{ "pid":12345, "tid":7, "ts":1796639923253245, "dur":1034, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.GIModule.dll" }}
-,{ "pid":12345, "tid":7, "ts":1796639923254293, "dur":206, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.GIModule.dll" }}
-,{ "pid":12345, "tid":7, "ts":1796639923254514, "dur":6429, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/System.Collections.Immutable.dll" }}
-,{ "pid":12345, "tid":7, "ts":1796639923260946, "dur":1317, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.InputLegacyModule.dll" }}
-,{ "pid":12345, "tid":7, "ts":1796639923260945, "dur":1320, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.InputLegacyModule.dll" }}
-,{ "pid":12345, "tid":7, "ts":1796639923262281, "dur":428, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.InputLegacyModule.dll" }}
-,{ "pid":12345, "tid":7, "ts":1796639923262713, "dur":414, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.GridModule.dll" }}
-,{ "pid":12345, "tid":7, "ts":1796639923262712, "dur":417, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.GridModule.dll" }}
-,{ "pid":12345, "tid":7, "ts":1796639923263145, "dur":194, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.GridModule.dll" }}
-,{ "pid":12345, "tid":7, "ts":1796639923263342, "dur":7859, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/mscorlib.dll" }}
-,{ "pid":12345, "tid":7, "ts":1796639923263341, "dur":7861, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/mscorlib.dll" }}
-,{ "pid":12345, "tid":7, "ts":1796639923271207, "dur":60, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":7, "ts":1796639923271271, "dur":1821, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/mscorlib.dll" }}
-,{ "pid":12345, "tid":7, "ts":1796639923273094, "dur":984, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.MultiplayerModule.dll" }}
-,{ "pid":12345, "tid":7, "ts":1796639923273093, "dur":986, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.MultiplayerModule.dll" }}
-,{ "pid":12345, "tid":7, "ts":1796639923274094, "dur":195, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.MultiplayerModule.dll" }}
-,{ "pid":12345, "tid":7, "ts":1796639923274292, "dur":1317, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.UIModule.dll" }}
-,{ "pid":12345, "tid":7, "ts":1796639923274291, "dur":1320, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.UIModule.dll" }}
-,{ "pid":12345, "tid":7, "ts":1796639923275626, "dur":675, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.UIModule.dll" }}
-,{ "pid":12345, "tid":7, "ts":1796639923276304, "dur":2000, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.MathematicsModule.dll" }}
-,{ "pid":12345, "tid":7, "ts":1796639923276303, "dur":2002, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.MathematicsModule.dll" }}
-,{ "pid":12345, "tid":7, "ts":1796639923278311, "dur":287, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":7, "ts":1796639923278601, "dur":821, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.MathematicsModule.dll" }}
-,{ "pid":12345, "tid":7, "ts":1796639923279456, "dur":196, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.AdaptivePerformanceModule.dll" }}
-,{ "pid":12345, "tid":7, "ts":1796639923279654, "dur":284, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.HotReloadModule.dll" }}
-,{ "pid":12345, "tid":7, "ts":1796639923279653, "dur":293, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.HotReloadModule.dll" }}
-,{ "pid":12345, "tid":7, "ts":1796639923280015, "dur":198, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.HotReloadModule.dll" }}
-,{ "pid":12345, "tid":7, "ts":1796639923280246, "dur":229, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/System.Configuration.dll" }}
-,{ "pid":12345, "tid":7, "ts":1796639923280476, "dur":71144, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":8, "ts":1796639923233916, "dur":4477, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":8, "ts":1796639923238394, "dur":409, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":8, "ts":1796639923238803, "dur":372, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":8, "ts":1796639923239176, "dur":198, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":8, "ts":1796639923239383, "dur":6707, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":8, "ts":1796639923246110, "dur":67, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx" }}
-,{ "pid":12345, "tid":8, "ts":1796639923246186, "dur":134, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern.x86_64" }}
-,{ "pid":12345, "tid":8, "ts":1796639923246360, "dur":72, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Resources/UnityPlayer.png" }}
-,{ "pid":12345, "tid":8, "ts":1796639923246433, "dur":55, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Resources/UnityPlayer.png" }}
-,{ "pid":12345, "tid":8, "ts":1796639923246506, "dur":72, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" }}
-,{ "pid":12345, "tid":8, "ts":1796639923246579, "dur":114, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" }}
-,{ "pid":12345, "tid":8, "ts":1796639923246700, "dur":1944, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":8, "ts":1796639923248652, "dur":1732, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/System.Net.Http.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923248646, "dur":1739, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/System.Net.Http.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923250420, "dur":249, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/System.Net.Http.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923250671, "dur":525, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.TextCoreFontEngineModule.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923250670, "dur":527, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923251211, "dur":150, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923251363, "dur":2026, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.PhysicsCore2DModule.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923251362, "dur":2028, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.PhysicsCore2DModule.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923253405, "dur":332, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.PhysicsCore2DModule.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923253740, "dur":1513, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.ContentLoadModule.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923253739, "dur":1515, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.ContentLoadModule.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923255269, "dur":161, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.ContentLoadModule.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923255433, "dur":6839, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.UIElementsModule.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923255432, "dur":6841, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.UIElementsModule.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923264273, "dur":329, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":8, "ts":1796639923262313, "dur":2301, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.UIElementsModule.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923264618, "dur":2477, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.BurstModule.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923264616, "dur":2480, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.BurstModule.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923267113, "dur":353, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.BurstModule.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923267468, "dur":701, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/netstandard.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923267467, "dur":703, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/netstandard.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923268182, "dur":2711, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/netstandard.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923270895, "dur":487, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.UnityWebRequestWWWModule.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923270894, "dur":489, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923271394, "dur":155, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923271559, "dur":757, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.SubstanceModule.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923271558, "dur":759, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.SubstanceModule.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923272331, "dur":264, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.SubstanceModule.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923272598, "dur":3853, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.ParticleSystemModule.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923272597, "dur":3856, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.ParticleSystemModule.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923276526, "dur":481, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.ParticleSystemModule.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923277021, "dur":165, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/System.IO.Compression.FileSystem.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923277188, "dur":634, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.RenderAs2DModule.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923277187, "dur":636, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.RenderAs2DModule.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923278309, "dur":272, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":8, "ts":1796639923277835, "dur":754, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.RenderAs2DModule.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923278593, "dur":374, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.TerrainPhysicsModule.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923278591, "dur":378, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.TerrainPhysicsModule.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923279388, "dur":185, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.TerrainPhysicsModule.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923279575, "dur":347, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.ShaderVariantAnalyticsModule.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923279574, "dur":350, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.ShaderVariantAnalyticsModule.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923280007, "dur":167, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.ShaderVariantAnalyticsModule.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923280178, "dur":334, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/ManagedStripped/UnityEngine.VideoModule.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923280176, "dur":338, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.VideoModule.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923280545, "dur":181, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/spirit-build/SpiritLantern_Data/Managed/UnityEngine.VideoModule.dll" }}
-,{ "pid":12345, "tid":8, "ts":1796639923280727, "dur":70942, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":0, "ts":1796639923352987, "dur":339, "ph":"X", "name": "ProfilerWriteOutput" }
+,{ "pid":12345, "tid":0, "ts":1796674226730020, "dur":31246, "ph":"X", "name": "DriverInitData",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1796674226761272, "dur":190, "ph":"X", "name": "RemoveStaleOutputs",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1796674226761518, "dur":274, "ph":"X", "name": "BuildQueueInit",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1796674226767015, "dur":60, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles /home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/UnityEngine.ContentLoadModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796674226767219, "dur":55, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles /home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/UnityEngine.IMGUIModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796674226767317, "dur":61, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles /home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/UnityEngine.InputLegacyModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796674226767600, "dur":55, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles /home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/UnityEngine.SpriteShapeModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796674226767939, "dur":62, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles /home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/UnityEngine.UIModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1796674226768573, "dur":57, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"WriteFile /home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/res/values/strings.xml" }}
+,{ "pid":12345, "tid":0, "ts":1796674226768694, "dur":56, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles /home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/res/values/freeformwindow.xml" }}
+,{ "pid":12345, "tid":0, "ts":1796674226768988, "dur":58, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"Link libunity Library/Bee/artifacts/Android/libunity/arm64-v8a/unstripped/libunity.so" }}
+,{ "pid":12345, "tid":0, "ts":1796674226769087, "dur":58, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"ClassRegistrationGenerator /home/phronesis/SpiritLantern/Library/Bee/artifacts/Android/il2cppOutput/UnityClassRegistration.cpp" }}
+,{ "pid":12345, "tid":0, "ts":1796674226761815, "dur":7624, "ph":"X", "name": "EnqueueRequestedNodes",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1796674226769444, "dur":11910991, "ph":"X", "name": "WaitForBuildFinished", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1796674238680446, "dur":65, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1796674238680512, "dur":58, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1796674238680570, "dur":62, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1796674238680687, "dur":3296, "ph":"X", "name": "Tundra",  "args": { "detail":"Write AllBuiltNodes" }}
+,{ "pid":12345, "tid":0, "ts":1796674238683984, "dur":919, "ph":"X", "name": "Tundra",  "args": { "detail":"SaveScanCache" }}
+,{ "pid":12345, "tid":1, "ts":1796674226761613, "dur":7845, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796674226769684, "dur":93, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"../Unity/Hub/Editor/6000.6.11f1/Editor/Data/PlaybackEngines/AndroidPlayer" }}
+,{ "pid":12345, "tid":1, "ts":1796674226769778, "dur":168, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"../Unity/Hub/Editor/6000.6.11f1/Editor/Data/Tools/BuildPipeline" }}
+,{ "pid":12345, "tid":1, "ts":1796674226769946, "dur":64, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"/home/phronesis/Unity/Hub/Editor/6000.6.11f1/Editor/Data/PlaybackEngines/AndroidPlayer" }}
+,{ "pid":12345, "tid":1, "ts":1796674226770011, "dur":246, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"/home/phronesis/Unity/Hub/Editor/6000.6.11f1/Editor/Data/PlaybackEngines/AndroidPlayer/Apk" }}
+,{ "pid":12345, "tid":1, "ts":1796674226770316, "dur":76, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"/home/phronesis/Unity/Hub/Editor/6000.6.11f1/Editor/Data/PlaybackEngines/AndroidPlayer/Source/GameActivity" }}
+,{ "pid":12345, "tid":1, "ts":1796674226770412, "dur":130, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"/home/phronesis/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Tools/BuildPipeline" }}
+,{ "pid":12345, "tid":1, "ts":1796674226770542, "dur":887, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"/home/phronesis/Unity/Hub/Editor/6000.6.11f1/Editor/Data/il2cpp/build/deploy" }}
+,{ "pid":12345, "tid":1, "ts":1796674226771429, "dur":1027, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"/home/phronesis/Unity/Hub/Editor/6000.6.11f1/Editor/Data/il2cpp/external/icu/icu/icu4c/source/common" }}
+,{ "pid":12345, "tid":1, "ts":1796674226772456, "dur":1072, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"/home/phronesis/Unity/Hub/Editor/6000.6.11f1/Editor/Data/il2cpp/external/icu/icu/icu4c/source/i18n" }}
+,{ "pid":12345, "tid":1, "ts":1796674226773583, "dur":77, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"/home/phronesis/Unity/Hub/Editor/6000.6.11f1/Editor/Data/il2cpp/external/zlib-unity" }}
+,{ "pid":12345, "tid":1, "ts":1796674226773660, "dur":3635, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"/home/phronesis/Unity/Hub/Editor/6000.6.11f1/Editor/Data/il2cpp/libil2cpp" }}
+,{ "pid":12345, "tid":1, "ts":1796674226777374, "dur":136, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"/home/phronesis/Unity/Hub/Editor/6000.6.11f1/Editor/Data/il2cpp/libil2cpp/os/ClassLibraryPAL/brotli/enc" }}
+,{ "pid":12345, "tid":1, "ts":1796674226777541, "dur":100, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"Library/PlayerDataCache/Android/Data" }}
+,{ "pid":12345, "tid":1, "ts":1796674226769461, "dur":8187, "ph":"X", "name": "CheckDagSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796674226777649, "dur":351, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"UnityLinker /home/phronesis/SpiritLantern/Library/Bee/artifacts/unitylinker_xy1a.traceevents" }}
+,{ "pid":12345, "tid":1, "ts":1796674226778000, "dur":85, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"UnityLinker /home/phronesis/SpiritLantern/Library/Bee/artifacts/unitylinker_xy1a.traceevents" }}
+,{ "pid":12345, "tid":1, "ts":1796674226778907, "dur":73, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/Android/ManagedStripped/Assembly-CSharp.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796674226779072, "dur":128, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/Android/ManagedStripped/System.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796674226779216, "dur":50, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/Android/ManagedStripped/Unity.Scripting.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796674226779267, "dur":280, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/Android/ManagedStripped/Unity.TextMeshPro.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796674226779674, "dur":59, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/Android/ManagedStripped/UnityEngine.PropertiesModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796674226779822, "dur":173, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/Android/ManagedStripped/UnityEngine.TextCoreTextEngineModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796674226780046, "dur":233, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/Android/ManagedStripped/UnityEngine.U2DRuntimeModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796674226780281, "dur":190, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/Android/ManagedStripped/UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796674226780472, "dur":947, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/Android/ManagedStripped/UnityEngine.UIElementsModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796674226781421, "dur":65, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/Android/ManagedStripped/UnityEngine.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796674226781487, "dur":1905, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/Android/ManagedStripped/mscorlib.dll" }}
+,{ "pid":12345, "tid":1, "ts":1796674226778805, "dur":4590, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"IL2CPP_CodeGen /home/phronesis/SpiritLantern/Library/Bee/artifacts/il2cpp_conv_r2sg.traceevents" }}
+,{ "pid":12345, "tid":1, "ts":1796674226784705, "dur":11894230, "ph":"X", "name": "IL2CPP_CodeGen",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/artifacts/il2cpp_conv_r2sg.traceevents" }}
+,{ "pid":12345, "tid":2, "ts":1796674226761671, "dur":7797, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796674226769471, "dur":640, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796674226770112, "dur":345, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796674226770457, "dur":171, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796674226770628, "dur":269, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796674226770897, "dur":568, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796674226771465, "dur":6201, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796674226777699, "dur":54, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"WriteFile Library/Bee/artifacts/csharpactions/UnityClassRegistration.cpp_l0j9.info" }}
+,{ "pid":12345, "tid":2, "ts":1796674226778531, "dur":511, "ph":"X", "name": "WriteFile",  "args": { "detail":"Library/Bee/artifacts/csharpactions/UnityEngine.TextCoreTextEngineModule-FeaturesChecked.txt_el85.info" }}
+,{ "pid":12345, "tid":2, "ts":1796674226779078, "dur":138, "ph":"X", "name": "WriteFile",  "args": { "detail":"Library/Bee/artifacts/csharpactions/Unity.InternalAPIEngineBridge.004-FeaturesChecked.txt_re5z.info" }}
+,{ "pid":12345, "tid":2, "ts":1796674226779244, "dur":233, "ph":"X", "name": "WriteFile",  "args": { "detail":"Library/Bee/artifacts/csharpactions/System.Core-FeaturesChecked.txt_k2yd.info" }}
+,{ "pid":12345, "tid":2, "ts":1796674226779494, "dur":87, "ph":"X", "name": "WriteFile",  "args": { "detail":"Library/Bee/artifacts/csharpactions/System.Configuration-FeaturesChecked.txt_vfp9.info" }}
+,{ "pid":12345, "tid":2, "ts":1796674226779610, "dur":121, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796674226779866, "dur":197839, "ph":"X", "name": "ExtractUsedFeatures",  "args": { "detail":"Library/Bee/artifacts/Android/Features/System.Runtime.CompilerServices.Unsafe-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":2, "ts":1796674226977875, "dur":180365, "ph":"X", "name": "ExtractUsedFeatures",  "args": { "detail":"Library/Bee/artifacts/Android/Features/UnityEngine.ContentLoadModule-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":2, "ts":1796674227158416, "dur":187181, "ph":"X", "name": "ExtractUsedFeatures",  "args": { "detail":"Library/Bee/artifacts/Android/Features/System-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":2, "ts":1796674227581370, "dur":67, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796674227345801, "dur":235650, "ph":"X", "name": "ExtractUsedFeatures",  "args": { "detail":"Library/Bee/artifacts/Android/Features/UnityEngine.AudioModule-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":2, "ts":1796674227581641, "dur":231444, "ph":"X", "name": "ExtractUsedFeatures",  "args": { "detail":"Library/Bee/artifacts/Android/Features/UnityEngine.TextRenderingModule-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":2, "ts":1796674228168581, "dur":153, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796674227813272, "dur":355485, "ph":"X", "name": "ExtractUsedFeatures",  "args": { "detail":"Library/Bee/artifacts/Android/Features/UnityEngine.UI-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":2, "ts":1796674228168971, "dur":210400, "ph":"X", "name": "ExtractUsedFeatures",  "args": { "detail":"Library/Bee/artifacts/Android/Features/UnityEngine.HierarchyCoreModule-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":2, "ts":1796674228379566, "dur":672, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/UnityLinkerToEditorData.json" }}
+,{ "pid":12345, "tid":2, "ts":1796674228380399, "dur":148, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/System.Xml.dll" }}
+,{ "pid":12345, "tid":2, "ts":1796674228380676, "dur":309, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/UnityEngine.TextCoreTextEngineModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1796674228381000, "dur":868, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/Unity.TextMeshPro.dll" }}
+,{ "pid":12345, "tid":2, "ts":1796674228381873, "dur":2057, "ph":"X", "name": "CheckPristineOutputSignature",  "args": { "detail":"CopyFiles /home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/assets/bin/Data/176c4bea64cf1fe1cba5df59002d679d" }}
+,{ "pid":12345, "tid":2, "ts":1796674228384003, "dur":2351, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/mscorlib.dll" }}
+,{ "pid":12345, "tid":2, "ts":1796674228386357, "dur":176745, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796674228563176, "dur":58362, "ph":"X", "name": "Stripping",  "args": { "detail":"Library/Bee/artifacts/Android/libunity/arm64-v8a/unstripped/libunity.so -> Library/Bee/artifacts/Android/libunity/arm64-v8a/stripped/libunity.so Library/Bee/artifacts/Android/libunity/arm64-v8a/stripped/libunity.so" }}
+,{ "pid":12345, "tid":2, "ts":1796674228621569, "dur":10058816, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796674226761683, "dur":7793, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796674226769479, "dur":323, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796674226769803, "dur":438, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796674226770241, "dur":263, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796674226770505, "dur":245, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796674226770750, "dur":499, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796674226771249, "dur":226, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796674226771475, "dur":6201, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796674226778064, "dur":86, "ph":"X", "name": "WriteFile",  "args": { "detail":"Library/Bee/artifacts/csharpactions/UnityEngine.UIElementsModule-FeaturesChecked.txt_aabo.info" }}
+,{ "pid":12345, "tid":3, "ts":1796674226778164, "dur":74, "ph":"X", "name": "WriteFile",  "args": { "detail":"Library/Bee/artifacts/csharpactions/UnityEngine.PhysicsModule-FeaturesChecked.txt_2l1t.info" }}
+,{ "pid":12345, "tid":3, "ts":1796674226778250, "dur":261, "ph":"X", "name": "WriteFile",  "args": { "detail":"Library/Bee/artifacts/csharpactions/UnityEngine.JSONSerializeModule-FeaturesChecked.txt_vjsc.info" }}
+,{ "pid":12345, "tid":3, "ts":1796674226778570, "dur":327, "ph":"X", "name": "WriteFile",  "args": { "detail":"Library/Bee/artifacts/csharpactions/UnityEngine.GridModule-FeaturesChecked.txt_5p9t.info" }}
+,{ "pid":12345, "tid":3, "ts":1796674226778901, "dur":52, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"ClassRegistrationGenerator /home/phronesis/SpiritLantern/Library/Bee/artifacts/Android/il2cppOutput/UnityClassRegistration.cpp" }}
+,{ "pid":12345, "tid":3, "ts":1796674227138027, "dur":132, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796674226779021, "dur":359154, "ph":"X", "name": "ClassRegistrationGenerator",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/artifacts/Android/il2cppOutput/UnityClassRegistration.cpp" }}
+,{ "pid":12345, "tid":3, "ts":1796674227138320, "dur":61, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"Compile UnityClassRegistration Library/Bee/artifacts/Android/libunity/arm64-v8a/UnityClassRegistration.o" }}
+,{ "pid":12345, "tid":3, "ts":1796674227182279, "dur":132, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796674227139082, "dur":43343, "ph":"X", "name": "Compile",  "args": { "detail":"UnityClassRegistration Library/Bee/artifacts/Android/libunity/arm64-v8a/UnityClassRegistration.o" }}
+,{ "pid":12345, "tid":3, "ts":1796674227375547, "dur":85, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796674227182496, "dur":193145, "ph":"X", "name": "ExtractUsedFeatures",  "args": { "detail":"Library/Bee/artifacts/Android/Features/UnityEngine.TextCoreFontEngineModule-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":3, "ts":1796674227375796, "dur":242620, "ph":"X", "name": "ExtractUsedFeatures",  "args": { "detail":"Library/Bee/artifacts/Android/Features/UnityEngine.Physics2DModule-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":3, "ts":1796674227834196, "dur":85, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796674227618653, "dur":215642, "ph":"X", "name": "ExtractUsedFeatures",  "args": { "detail":"Library/Bee/artifacts/Android/Features/UnityEngine.TilemapModule-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":3, "ts":1796674228040694, "dur":592, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796674227834728, "dur":206575, "ph":"X", "name": "ExtractUsedFeatures",  "args": { "detail":"Library/Bee/artifacts/Android/Features/UnityEngine.UIModule-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":3, "ts":1796674228267826, "dur":1979, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796674228041495, "dur":228328, "ph":"X", "name": "ExtractUsedFeatures",  "args": { "detail":"Library/Bee/artifacts/Android/Features/UnityEngine.UIElementsModule-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":3, "ts":1796674228269971, "dur":70, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/phronesis/Unity/Hub/Editor/6000.6.11f1/Editor/Data/PlaybackEngines/AndroidPlayer/Modules/moduleResources.json" }}
+,{ "pid":12345, "tid":3, "ts":1796674228269967, "dur":85, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"ActionCollectModuleResources Library/Bee/artifacts/Android/moduleResources.json" }}
+,{ "pid":12345, "tid":3, "ts":1796674228517099, "dur":1060, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796674228270074, "dur":248108, "ph":"X", "name": "ActionCollectModuleResources",  "args": { "detail":"Library/Bee/artifacts/Android/moduleResources.json" }}
+,{ "pid":12345, "tid":3, "ts":1796674228518256, "dur":10162117, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796674226761733, "dur":7752, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796674226769489, "dur":878, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796674226770367, "dur":210, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796674226770578, "dur":245, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796674226770824, "dur":427, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796674226771251, "dur":218, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796674226771469, "dur":6211, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796674226778358, "dur":93, "ph":"X", "name": "WriteFile",  "args": { "detail":"Library/Bee/artifacts/csharpactions/UnityEngine.U2DRuntimeModule-FeaturesChecked.txt_0lm7.info" }}
+,{ "pid":12345, "tid":4, "ts":1796674226778487, "dur":101, "ph":"X", "name": "WriteFile",  "args": { "detail":"Library/Bee/artifacts/csharpactions/UnityEngine.IMGUIModule-FeaturesChecked.txt_ufk2.info" }}
+,{ "pid":12345, "tid":4, "ts":1796674226778621, "dur":331, "ph":"X", "name": "WriteFile",  "args": { "detail":"Library/Bee/artifacts/csharpactions/UnityEngine.BurstModule-FeaturesChecked.txt_rmhn.info" }}
+,{ "pid":12345, "tid":4, "ts":1796674226778984, "dur":257, "ph":"X", "name": "WriteFile",  "args": { "detail":"Library/Bee/artifacts/csharpactions/mscorlib-FeaturesChecked.txt_pwj8.info" }}
+,{ "pid":12345, "tid":4, "ts":1796674226779263, "dur":84, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796674226779349, "dur":210, "ph":"X", "name": "WriteFile",  "args": { "detail":"Library/Bee/artifacts/csharpactions/System.Runtime.CompilerServices.Unsafe-FeaturesChecked.txt_it0y.info" }}
+,{ "pid":12345, "tid":4, "ts":1796674226779568, "dur":51, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796674226779621, "dur":73, "ph":"X", "name": "WriteFile",  "args": { "detail":"Library/Bee/artifacts/csharpactions/Unity.Scripting-FeaturesChecked.txt_k2ts.info" }}
+,{ "pid":12345, "tid":4, "ts":1796674226970873, "dur":69, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796674226779898, "dur":191061, "ph":"X", "name": "ExtractUsedFeatures",  "args": { "detail":"Library/Bee/artifacts/Android/Features/UnityEngine.AnimationModule-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":4, "ts":1796674226971143, "dur":199585, "ph":"X", "name": "ExtractUsedFeatures",  "args": { "detail":"Library/Bee/artifacts/Android/Features/System.Core-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":4, "ts":1796674227170897, "dur":263497, "ph":"X", "name": "ExtractUsedFeatures",  "args": { "detail":"Library/Bee/artifacts/Android/Features/Assembly-CSharp-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":4, "ts":1796674227638131, "dur":312, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796674227434622, "dur":203835, "ph":"X", "name": "ExtractUsedFeatures",  "args": { "detail":"Library/Bee/artifacts/Android/Features/UnityEngine.U2DRuntimeModule-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":4, "ts":1796674227638649, "dur":474059, "ph":"X", "name": "ExtractUsedFeatures",  "args": { "detail":"Library/Bee/artifacts/Android/Features/Unity.TextMeshPro-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":4, "ts":1796674228112897, "dur":239760, "ph":"X", "name": "ExtractUsedFeatures",  "args": { "detail":"Library/Bee/artifacts/Android/Features/UnityEngine-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":4, "ts":1796674228353063, "dur":324, "ph":"X", "name": "WriteFile",  "args": { "detail":"Library/Bee/artifacts/csharpactions/IntermediateLauncherManifestDiag.txt_4oyd.info" }}
+,{ "pid":12345, "tid":4, "ts":1796674228353590, "dur":292, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"AddBootConfigGUID Library/Bee/artifacts/Android/boot.config" }}
+,{ "pid":12345, "tid":4, "ts":1796674228354036, "dur":4876, "ph":"X", "name": "WriteFile",  "args": { "detail":"Library/Bee/artifacts/csharpactions/unity_app_guid_8im2.info" }}
+,{ "pid":12345, "tid":4, "ts":1796674228359078, "dur":600, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/assets/bin/Data/globalgamemanagers.assets" }}
+,{ "pid":12345, "tid":4, "ts":1796674228359842, "dur":155, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/UnityEngine.JSONSerializeModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796674228360040, "dur":327, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/UnityEngine.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796674228360385, "dur":2265, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/UnityEngine.TextRenderingModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796674228362670, "dur":178, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/UnityEngine.ContentLoadModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796674228362865, "dur":188, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/UnityEngine.IMGUIModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796674228363096, "dur":170, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/UnityEngine.TilemapModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796674228363283, "dur":130, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/Unity.InternalAPIEngineBridge.004.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796674228363461, "dur":192, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/assets/bin/Data/level0" }}
+,{ "pid":12345, "tid":4, "ts":1796674228363688, "dur":135, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/System.Configuration.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796674228363857, "dur":141, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/UnityEngine.ScriptingModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796674228364037, "dur":149, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/UnityEngine.AnimationModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796674228364201, "dur":149, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/UnityEngine.InputForUIModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796674228364530, "dur":2057, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796674228364365, "dur":2234, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/UnityEngine.AndroidJNIModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796674228367796, "dur":2098, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796674228366623, "dur":3284, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/UnityEngine.UIElementsModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796674228369928, "dur":315, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/UnityEngine.PropertiesModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796674228370262, "dur":181, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/UnityEngine.U2DRuntimeModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796674228370470, "dur":160, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/UnityEngine.AudioModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796674228370645, "dur":1580, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/UnityEngine.BurstModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796674228372269, "dur":183, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796674228373872, "dur":79, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796674228372460, "dur":1503, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796674228373985, "dur":236, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/UnityEngine.InputLegacyModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796674228374236, "dur":132, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/UnityEngine.SpriteShapeModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796674228374382, "dur":135, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/UnityEngine.MathematicsModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796674228375213, "dur":546, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796674228374530, "dur":1241, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/UnityEngine.UIModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796674228376537, "dur":312, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796674228375792, "dur":1142, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/UnityEngine.CoreModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796674228376977, "dur":413, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/UnityEngine.GridModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796674228378097, "dur":1077, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796674228377409, "dur":1774, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/Assembly-CSharp.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796674228379221, "dur":634, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/System.Core.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796674228380351, "dur":394, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796674228379871, "dur":882, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/Mono.Security.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796674228380800, "dur":592, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/UnityEngine.TextCoreFontEngineModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796674228381396, "dur":749, "ph":"X", "name": "CheckPristineOutputSignature",  "args": { "detail":"CopyFiles /home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/assets/bin/Data/ef511e26e4abd0d5d9b1928b82e8b6e5" }}
+,{ "pid":12345, "tid":4, "ts":1796674228382192, "dur":1169, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/UnityEngine.PhysicsModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796674228383388, "dur":236, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/UnityEngine.HierarchyCoreModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1796674228385532, "dur":104687, "ph":"X", "name": "GuidGenerator",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/assets/bin/Data/unity_app_guid" }}
+,{ "pid":12345, "tid":4, "ts":1796674228490388, "dur":10190006, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1796674226761749, "dur":7745, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1796674226769496, "dur":424, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1796674226769921, "dur":326, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1796674226770248, "dur":226, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1796674226770474, "dur":348, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1796674226770822, "dur":405, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1796674226771227, "dur":256, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1796674226771483, "dur":6196, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1796674226777925, "dur":75, "ph":"X", "name": "WriteFile",  "args": { "detail":"Library/Bee/artifacts/csharpactions/UnityEngine.UI-FeaturesChecked.txt_v0bu.info" }}
+,{ "pid":12345, "tid":5, "ts":1796674226778014, "dur":86, "ph":"X", "name": "WriteFile",  "args": { "detail":"Library/Bee/artifacts/csharpactions/UnityEngine.SpriteShapeModule-FeaturesChecked.txt_zrrh.info" }}
+,{ "pid":12345, "tid":5, "ts":1796674226778121, "dur":70, "ph":"X", "name": "WriteFile",  "args": { "detail":"Library/Bee/artifacts/csharpactions/UnityEngine-FeaturesChecked.txt_x1ug.info" }}
+,{ "pid":12345, "tid":5, "ts":1796674226778202, "dur":104, "ph":"X", "name": "WriteFile",  "args": { "detail":"Library/Bee/artifacts/csharpactions/UnityEngine.MathematicsModule-FeaturesChecked.txt_11bs.info" }}
+,{ "pid":12345, "tid":5, "ts":1796674226778327, "dur":147, "ph":"X", "name": "WriteFile",  "args": { "detail":"Library/Bee/artifacts/csharpactions/UnityEngine.InputLegacyModule-FeaturesChecked.txt_y5my.info" }}
+,{ "pid":12345, "tid":5, "ts":1796674226778480, "dur":54, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1796674226778536, "dur":342, "ph":"X", "name": "WriteFile",  "args": { "detail":"Library/Bee/artifacts/csharpactions/UnityEngine.HierarchyCoreModule-FeaturesChecked.txt_rzjr.info" }}
+,{ "pid":12345, "tid":5, "ts":1796674226778885, "dur":70, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/Android/ManagedStripped/UnityEngine.AndroidJNIModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1796674226779079, "dur":310, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/Android/ManagedStripped/UnityEngine.CoreModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1796674226779440, "dur":67, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/Android/ManagedStripped/UnityEngine.IMGUIModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1796674226779671, "dur":62, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/Android/ManagedStripped/UnityEngine.PropertiesModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1796674226779812, "dur":183, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/Android/ManagedStripped/UnityEngine.TextCoreTextEngineModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1796674226780088, "dur":864, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/artifacts/Android/ManagedStripped/UnityEngine.UIElementsModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1796674226780981, "dur":304, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/phronesis/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Tools/BuildPipeline/InternalCallRegistrationWriter/InternalCallRegistrationWriter.exe" }}
+,{ "pid":12345, "tid":5, "ts":1796674226778882, "dur":2404, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"ICallRegistrationGenerator /home/phronesis/SpiritLantern/Library/Bee/artifacts/Android/il2cppOutput/UnityICallRegistration.cpp" }}
+,{ "pid":12345, "tid":5, "ts":1796674226781367, "dur":439131, "ph":"X", "name": "ICallRegistrationGenerator",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/artifacts/Android/il2cppOutput/UnityICallRegistration.cpp" }}
+,{ "pid":12345, "tid":5, "ts":1796674227221610, "dur":205, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/artifacts/Android/il2cppOutput/UnityICallRegistration.cpp" }}
+,{ "pid":12345, "tid":5, "ts":1796674227220512, "dur":1306, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"Compile UnityICallRegistration Library/Bee/artifacts/Android/libunity/arm64-v8a/UnityICallRegistration.o" }}
+,{ "pid":12345, "tid":5, "ts":1796674227221910, "dur":109627, "ph":"X", "name": "Compile",  "args": { "detail":"UnityICallRegistration Library/Bee/artifacts/Android/libunity/arm64-v8a/UnityICallRegistration.o" }}
+,{ "pid":12345, "tid":5, "ts":1796674227331675, "dur":1231381, "ph":"X", "name": "Link",  "args": { "detail":"libunity Library/Bee/artifacts/Android/libunity/arm64-v8a/unstripped/libunity.so" }}
+,{ "pid":12345, "tid":5, "ts":1796674228563107, "dur":105267, "ph":"X", "name": "Generate",  "args": { "detail":"Library/Bee/artifacts/Android/libunity/arm64-v8a/libunity.dbg.so from Library/Bee/artifacts/Android/libunity/arm64-v8a/unstripped/libunity.so Library/Bee/artifacts/Android/libunity/arm64-v8a/libunity.dbg.so" }}
+,{ "pid":12345, "tid":5, "ts":1796674228668436, "dur":107164, "ph":"X", "name": "Generate",  "args": { "detail":"Library/Bee/artifacts/Android/libunity/arm64-v8a/libunity.sym.so from Library/Bee/artifacts/Android/libunity/arm64-v8a/libunity.dbg.so Library/Bee/artifacts/Android/libunity/arm64-v8a/libunity.sym.so" }}
+,{ "pid":12345, "tid":5, "ts":1796674228775659, "dur":32731, "ph":"X", "name": "Adding",  "args": { "detail":"note Library/Bee/artifacts/Android/libunity/arm64-v8a/stripped/libunity.so -> /home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/jniLibs/arm64-v8a/libunity.so /home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/jniLibs/arm64-v8a/libunity.so" }}
+,{ "pid":12345, "tid":5, "ts":1796674228808407, "dur":9871975, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796674226761774, "dur":7727, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796674226769502, "dur":211, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796674226769714, "dur":329, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796674226770043, "dur":251, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796674226770294, "dur":298, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796674226770592, "dur":267, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796674226770860, "dur":427, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796674226771287, "dur":161, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796674226771474, "dur":6196, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796674226777834, "dur":87, "ph":"X", "name": "WriteFile",  "args": { "detail":"Library/Bee/artifacts/csharpactions/UnityEngine.UIModule-FeaturesChecked.txt_zatd.info" }}
+,{ "pid":12345, "tid":6, "ts":1796674226777935, "dur":110, "ph":"X", "name": "WriteFile",  "args": { "detail":"Library/Bee/artifacts/csharpactions/UnityEngine.TextCoreFontEngineModule-FeaturesChecked.txt_4rfo.info" }}
+,{ "pid":12345, "tid":6, "ts":1796674226778070, "dur":90, "ph":"X", "name": "WriteFile",  "args": { "detail":"Library/Bee/artifacts/csharpactions/UnityEngine.ScriptingModule-FeaturesChecked.txt_ym60.info" }}
+,{ "pid":12345, "tid":6, "ts":1796674226778173, "dur":155, "ph":"X", "name": "WriteFile",  "args": { "detail":"Library/Bee/artifacts/csharpactions/UnityEngine.Physics2DModule-FeaturesChecked.txt_45hf.info" }}
+,{ "pid":12345, "tid":6, "ts":1796674226778341, "dur":183, "ph":"X", "name": "WriteFile",  "args": { "detail":"Library/Bee/artifacts/csharpactions/UnityEngine.InputForUIModule-FeaturesChecked.txt_awp5.info" }}
+,{ "pid":12345, "tid":6, "ts":1796674226778543, "dur":58, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796674226778604, "dur":463, "ph":"X", "name": "WriteFile",  "args": { "detail":"Library/Bee/artifacts/csharpactions/UnityEngine.CoreModule-FeaturesChecked.txt_uimb.info" }}
+,{ "pid":12345, "tid":6, "ts":1796674226779086, "dur":196, "ph":"X", "name": "WriteFile",  "args": { "detail":"Library/Bee/artifacts/csharpactions/System-FeaturesChecked.txt_v90b.info" }}
+,{ "pid":12345, "tid":6, "ts":1796674226779298, "dur":220, "ph":"X", "name": "WriteFile",  "args": { "detail":"Library/Bee/artifacts/csharpactions/System.Xml-FeaturesChecked.txt_wnnz.info" }}
+,{ "pid":12345, "tid":6, "ts":1796674226779566, "dur":88, "ph":"X", "name": "WriteFile",  "args": { "detail":"Library/Bee/artifacts/csharpactions/UnityEngine.AndroidJNIModule-FeaturesChecked.txt_x3ln.info" }}
+,{ "pid":12345, "tid":6, "ts":1796674226779783, "dur":232842, "ph":"X", "name": "ExtractUsedFeatures",  "args": { "detail":"Library/Bee/artifacts/Android/Features/System.Configuration-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":6, "ts":1796674227012788, "dur":733, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"ExtractUsedFeatures Library/Bee/artifacts/Android/Features/Mono.Security-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":6, "ts":1796674227243980, "dur":153, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796674227013595, "dur":230549, "ph":"X", "name": "ExtractUsedFeatures",  "args": { "detail":"Library/Bee/artifacts/Android/Features/Mono.Security-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":6, "ts":1796674227469938, "dur":842, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796674227244313, "dur":226483, "ph":"X", "name": "ExtractUsedFeatures",  "args": { "detail":"Library/Bee/artifacts/Android/Features/UnityEngine.ScriptingModule-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":6, "ts":1796674227710233, "dur":255, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796674227470985, "dur":239521, "ph":"X", "name": "ExtractUsedFeatures",  "args": { "detail":"Library/Bee/artifacts/Android/Features/UnityEngine.BurstModule-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":6, "ts":1796674227976120, "dur":121, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796674227710725, "dur":265532, "ph":"X", "name": "ExtractUsedFeatures",  "args": { "detail":"Library/Bee/artifacts/Android/Features/System.Xml-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":6, "ts":1796674228206418, "dur":255, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796674227976451, "dur":230529, "ph":"X", "name": "ExtractUsedFeatures",  "args": { "detail":"Library/Bee/artifacts/Android/Features/UnityEngine.PhysicsModule-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":6, "ts":1796674228207160, "dur":539, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796674228207720, "dur":254630, "ph":"X", "name": "ExtractUsedFeatures",  "args": { "detail":"Library/Bee/artifacts/Android/Features/UnityEngine.SpriteShapeModule-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":6, "ts":1796674228462491, "dur":10217887, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796674226761796, "dur":7711, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796674226769510, "dur":304, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796674226769815, "dur":337, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796674226770152, "dur":197, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796674226770349, "dur":421, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796674226770771, "dur":248, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796674226771020, "dur":356, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796674226771376, "dur":121, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796674226771498, "dur":6185, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796674226778489, "dur":102, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796674226778201, "dur":397, "ph":"X", "name": "WriteFile",  "args": { "detail":"Library/Bee/artifacts/csharpactions/UnityEngine.TilemapModule-FeaturesChecked.txt_xct4.info" }}
+,{ "pid":12345, "tid":7, "ts":1796674226778612, "dur":511, "ph":"X", "name": "WriteFile",  "args": { "detail":"Library/Bee/artifacts/csharpactions/UnityEngine.PropertiesModule-FeaturesChecked.txt_m9z5.info" }}
+,{ "pid":12345, "tid":7, "ts":1796674226779139, "dur":183, "ph":"X", "name": "WriteFile",  "args": { "detail":"Library/Bee/artifacts/csharpactions/Mono.Security-FeaturesChecked.txt_pcel.info" }}
+,{ "pid":12345, "tid":7, "ts":1796674226779337, "dur":70, "ph":"X", "name": "WriteFile",  "args": { "detail":"Library/Bee/artifacts/csharpactions/UnityEngine.ContentLoadModule-FeaturesChecked.txt_23ys.info" }}
+,{ "pid":12345, "tid":7, "ts":1796674226779440, "dur":246, "ph":"X", "name": "WriteFile",  "args": { "detail":"Library/Bee/artifacts/csharpactions/UnityEngine.AnimationModule-FeaturesChecked.txt_3sdh.info" }}
+,{ "pid":12345, "tid":7, "ts":1796674226779690, "dur":80, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"ExtractUsedFeatures Library/Bee/artifacts/Android/Features/UnityEngine.AndroidJNIModule-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":7, "ts":1796674226779805, "dur":232899, "ph":"X", "name": "ExtractUsedFeatures",  "args": { "detail":"Library/Bee/artifacts/Android/Features/UnityEngine.AndroidJNIModule-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":7, "ts":1796674227012896, "dur":230445, "ph":"X", "name": "ExtractUsedFeatures",  "args": { "detail":"Library/Bee/artifacts/Android/Features/UnityEngine.PropertiesModule-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":7, "ts":1796674227426140, "dur":112, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796674227243522, "dur":182749, "ph":"X", "name": "ExtractUsedFeatures",  "args": { "detail":"Library/Bee/artifacts/Android/Features/UnityEngine.MathematicsModule-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":7, "ts":1796674227635890, "dur":74, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796674227426470, "dur":209510, "ph":"X", "name": "ExtractUsedFeatures",  "args": { "detail":"Library/Bee/artifacts/Android/Features/UnityEngine.InputLegacyModule-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":7, "ts":1796674227916262, "dur":87, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796674227636152, "dur":280218, "ph":"X", "name": "ExtractUsedFeatures",  "args": { "detail":"Library/Bee/artifacts/Android/Features/Unity.InternalAPIEngineBridge.004-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":7, "ts":1796674227916586, "dur":256160, "ph":"X", "name": "ExtractUsedFeatures",  "args": { "detail":"Library/Bee/artifacts/Android/Features/UnityEngine.IMGUIModule-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":7, "ts":1796674228378668, "dur":181, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796674228172916, "dur":205945, "ph":"X", "name": "ExtractUsedFeatures",  "args": { "detail":"Library/Bee/artifacts/Android/Features/UnityEngine.GridModule-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":7, "ts":1796674228379049, "dur":590, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/analytics.json" }}
+,{ "pid":12345, "tid":7, "ts":1796674228379680, "dur":816, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/System.Runtime.CompilerServices.Unsafe.dll" }}
+,{ "pid":12345, "tid":7, "ts":1796674228380590, "dur":534, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/assets/bin/Data/fe5c3a736e2a3afbeb958798d2e7b994.resource" }}
+,{ "pid":12345, "tid":7, "ts":1796674228381166, "dur":3269, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/assets/bin/Data/sharedassets0.assets" }}
+,{ "pid":12345, "tid":7, "ts":1796674228384455, "dur":206, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/Unity.Scripting.dll" }}
+,{ "pid":12345, "tid":7, "ts":1796674228385027, "dur":186, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/UnityEngine.Physics2DModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1796674228385235, "dur":857, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/phronesis/SpiritLantern/Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/Managed/System.dll" }}
+,{ "pid":12345, "tid":7, "ts":1796674228386126, "dur":29577, "ph":"X", "name": "ComputeLeafInputSignature",  "args": { "detail":"Lib_Android_arm64 Library/Bee/artifacts/Android/87lik/il2cpp.a" }}
+,{ "pid":12345, "tid":7, "ts":1796674228415722, "dur":10264679, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796674226761797, "dur":7717, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796674226769514, "dur":537, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796674226770052, "dur":262, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796674226770315, "dur":367, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796674226770682, "dur":312, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796674226770994, "dur":455, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796674226771449, "dur":6210, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796674226778418, "dur":234, "ph":"X", "name": "WriteFile",  "args": { "detail":"Library/Bee/artifacts/csharpactions/UnityEngine.TextRenderingModule-FeaturesChecked.txt_ighi.info" }}
+,{ "pid":12345, "tid":8, "ts":1796674226778662, "dur":441, "ph":"X", "name": "WriteFile",  "args": { "detail":"Library/Bee/artifacts/csharpactions/Assembly-CSharp-FeaturesChecked.txt_ki5r.info" }}
+,{ "pid":12345, "tid":8, "ts":1796674226779131, "dur":248, "ph":"X", "name": "WriteFile",  "args": { "detail":"Library/Bee/artifacts/csharpactions/Unity.TextMeshPro-FeaturesChecked.txt_c7od.info" }}
+,{ "pid":12345, "tid":8, "ts":1796674226779388, "dur":238, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796674226779628, "dur":156, "ph":"X", "name": "WriteFile",  "args": { "detail":"Library/Bee/artifacts/csharpactions/UnityEngine.AudioModule-FeaturesChecked.txt_tbfa.info" }}
+,{ "pid":12345, "tid":8, "ts":1796674226779828, "dur":233150, "ph":"X", "name": "ExtractUsedFeatures",  "args": { "detail":"Library/Bee/artifacts/Android/Features/Unity.Scripting-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":8, "ts":1796674227200963, "dur":110, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796674227013132, "dur":187956, "ph":"X", "name": "ExtractUsedFeatures",  "args": { "detail":"Library/Bee/artifacts/Android/Features/UnityEngine.InputForUIModule-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":8, "ts":1796674227375113, "dur":482, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796674227201293, "dur":174317, "ph":"X", "name": "ExtractUsedFeatures",  "args": { "detail":"Library/Bee/artifacts/Android/Features/UnityEngine.JSONSerializeModule-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":8, "ts":1796674227375842, "dur":243153, "ph":"X", "name": "ExtractUsedFeatures",  "args": { "detail":"Library/Bee/artifacts/Android/Features/UnityEngine.TextCoreTextEngineModule-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":8, "ts":1796674227825643, "dur":245, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796674227619220, "dur":206682, "ph":"X", "name": "ExtractUsedFeatures",  "args": { "detail":"Library/Bee/artifacts/Android/Features/UnityEngine.CoreModule-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":8, "ts":1796674227826093, "dur":726664, "ph":"X", "name": "ExtractUsedFeatures",  "args": { "detail":"Library/Bee/artifacts/Android/Features/mscorlib-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":8, "ts":1796674228552896, "dur":10127474, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1796674238689162, "dur":1353, "ph":"X", "name": "ProfilerWriteOutput" }
 ,

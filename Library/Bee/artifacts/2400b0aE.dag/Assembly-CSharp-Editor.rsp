@@ -457,6 +457,7 @@
 -analyzer:"/home/phronesis/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Tools/BuildPipeline/Unity.SourceGenerators/Unity.Properties.SourceGenerator.dll"
 -analyzer:"/home/phronesis/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Tools/BuildPipeline/Unity.SourceGenerators/Unity.SourceGenerators.dll"
 -analyzer:"/home/phronesis/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Tools/BuildPipeline/Unity.SourceGenerators/Unity.UIToolkit.SourceGenerator.dll"
+"Assets/Editor/AndroidBuildScript.cs"
 "Assets/Scripts/Editor/BuildScript.cs"
 -langversion:9.0
 /deterministic

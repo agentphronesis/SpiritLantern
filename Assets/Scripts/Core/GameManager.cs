@@ -68,6 +68,17 @@ namespace SpiritLantern.Core
             OnScoreChanged?.Invoke(CurrentScore);
             OnMovesChanged?.Invoke(MovesLeft);
 
+            // Initialise l'affichage du plateau
+            var boardView = FindObjectOfType<SpiritLantern.UI.BoardView>();
+            if (boardView != null)
+            {
+                boardView.Initialize(Board);
+            }
+            else
+            {
+                Debug.LogWarning("[GameManager] BoardView non trouvé dans la scène");
+            }
+
             Debug.Log($"[GameManager] Niveau {level.LevelId} démarré : {level.LevelName}");
         }
 

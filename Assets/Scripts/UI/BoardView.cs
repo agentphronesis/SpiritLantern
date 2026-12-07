@@ -2,6 +2,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using SpiritLantern.Core;
 using SpiritLantern.Data;
+using SpiritLantern.Utils;
 
 namespace SpiritLantern.UI
 {
@@ -67,10 +68,44 @@ namespace SpiritLantern.UI
             _camera = Camera.main;
             _tileObjects = new GameObject[_board.Width, _board.Height];
 
+            // Génère les sprites s'ils ne sont pas assignés (mode runtime sans prefab)
+            EnsureSprites();
+
             // Configure la caméra pour le mode portrait téléphone
             SetupPortraitCamera();
 
             CreateBoardVisuals();
+        }
+
+        /// <summary>
+        /// Génère tous les sprites via SpriteGenerator si non assignés dans l'inspecteur.
+        /// Rend BoardView autonome — aucun prefab requis.
+        /// </summary>
+        private void EnsureSprites()
+        {
+            if (GemSprites == null || GemSprites.Length == 0 || GemSprites[0] == null)
+            {
+                GemSprites = new Sprite[6];
+                for (int i = 0; i < 6; i++)
+                    GemSprites[i] = SpriteGenerator.CreateGemSprite(GemColors[i]);
+            }
+
+            if (LineHSprite == null) LineHSprite = SpriteGenerator.CreateLineSprite(Color.white, true);
+            if (LineVSprite == null) LineVSprite = SpriteGenerator.CreateLineSprite(Color.white, false);
+            if (BombSprite == null) BombSprite = SpriteGenerator.CreateBombSprite(new Color(1f, 0.27f, 0f));
+            if (ColorBombSprite == null) ColorBombSprite = SpriteGenerator.CreateBombSprite(new Color(0.54f, 0.17f, 0.89f));
+            if (MegaBombSprite == null) MegaBombSprite = SpriteGenerator.CreateBombSprite(Color.red);
+            if (BlockSprite == null) BlockSprite = SpriteGenerator.CreateBarrierSprite();
+            if (BarrierSprite == null) BarrierSprite = SpriteGenerator.CreateBarrierSprite();
+            if (IceSprite == null) IceSprite = SpriteGenerator.CreateGemSprite(new Color(0.7f, 0.9f, 1f));
+            if (StoneSprite == null) StoneSprite = SpriteGenerator.CreateGemSprite(new Color(0.5f, 0.5f, 0.5f));
+            if (MonsterSprite == null) MonsterSprite = SpriteGenerator.CreateMonsterSprite(new Color(0.3f, 0.8f, 0.3f), 64, 1, 1);
+            if (BossSprite == null) BossSprite = SpriteGenerator.CreateBossSprite(new Color(0.8f, 0.2f, 0.2f));
+            if (MonsterSmallSprite == null) MonsterSmallSprite = MonsterSprite;
+            if (MonsterMediumSprite == null) MonsterMediumSprite = MonsterSprite;
+            if (MonsterLargeSprite == null) MonsterLargeSprite = BossSprite;
+            if (MonsterWideSprite == null) MonsterWideSprite = MonsterSprite;
+            if (MonsterTallSprite == null) MonsterTallSprite = MonsterSprite;
         }
 
         private void SetupPortraitCamera()

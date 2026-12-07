@@ -1,0 +1,8 @@
+/home/phronesis/SpiritLantern/.utmp/RelWithDebInfo/672i4324/arm64-v8a/CMakeFiles/edit_cache.dir
+/home/phronesis/SpiritLantern/.utmp/RelWithDebInfo/672i4324/arm64-v8a/CMakeFiles/rebuild_cache.dir
+/home/phronesis/SpiritLantern/.utmp/RelWithDebInfo/672i4324/arm64-v8a/GameActivity/CMakeFiles/game.dir
+/home/phronesis/SpiritLantern/.utmp/RelWithDebInfo/672i4324/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+/home/phronesis/SpiritLantern/.utmp/RelWithDebInfo/672i4324/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir
+/home/phronesis/SpiritLantern/.utmp/RelWithDebInfo/672i4324/arm64-v8a/FramePacing/CMakeFiles/swappywrapper.dir
+/home/phronesis/SpiritLantern/.utmp/RelWithDebInfo/672i4324/arm64-v8a/FramePacing/CMakeFiles/edit_cache.dir
+/home/phronesis/SpiritLantern/.utmp/RelWithDebInfo/672i4324/arm64-v8a/FramePacing/CMakeFiles/rebuild_cache.dir

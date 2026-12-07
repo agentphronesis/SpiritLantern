@@ -1,7 +1,7 @@
 using UnityEngine;
 using System.Collections.Generic;
 
-namespace SpiritLantern
+namespace SpiritLantern.Core
 {
     /// <summary>
     /// Gestionnaire audio — utilise les 18 fichiers audio récupérés de l'APK original.

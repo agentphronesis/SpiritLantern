@@ -1,63 +1,46 @@
 using UnityEngine;
 using SpiritLantern.Core;
 using SpiritLantern.UI;
-using SpiritLantern.Audio;
 
 namespace SpiritLantern.Core
 {
     /// <summary>
-    /// Initialise le jeu au démarrage.
+    /// Initialise le jeu au démarrage — 100% code, aucun prefab requis.
+    /// Crée les managers, la caméra, la lumière, le plateau et l'UI.
     /// </summary>
     public class GameBootstrap : MonoBehaviour
     {
-        [Header("Prefabs")]
-        public GameObject GameManagerPrefab;
-        public GameObject LevelManagerPrefab;
-        public GameObject AudioManagerPrefab;
-        public GameObject UIManagerPrefab;
-        public GameObject BoardViewPrefab;
-        public GameObject InputControllerPrefab;
-
-        [Header("Configuration")]
         public bool AutoStartLevel = true;
         public int StartLevelIndex = 0;
 
         private void Awake()
         {
-            // Initialise les managers dans l'ordre
-            if (GameManager.Instance == null && GameManagerPrefab != null)
-            {
-                Instantiate(GameManagerPrefab);
-            }
+            // Caméra principale
+            EnsureCamera();
 
-            if (LevelManager.Instance == null && LevelManagerPrefab != null)
-            {
-                Instantiate(LevelManagerPrefab);
-            }
+            // Lumière
+            EnsureLight();
 
-            if (AudioManager.Instance == null && AudioManagerPrefab != null)
-            {
-                Instantiate(AudioManagerPrefab);
-            }
+            // Managers (créés par code, pas de prefabs)
+            EnsureManager<GameManager>("GameManager");
+            EnsureManager<LevelManager>("LevelManager");
+            EnsureManager<AudioManager>("AudioManager");
 
-            // Crée le BoardView
-            if (BoardViewPrefab != null)
-            {
-                var boardView = Instantiate(BoardViewPrefab);
-                // Le BoardView sera initialisé quand le niveau démarre
-            }
+            // BoardView
+            var boardGO = new GameObject("BoardView");
+            boardGO.AddComponent<BoardView>();
 
-            // Crée l'InputController
-            if (InputControllerPrefab != null)
-            {
-                Instantiate(InputControllerPrefab);
-            }
+            // InputController
+            var inputGO = new GameObject("InputController");
+            inputGO.AddComponent<InputController>();
 
-            // Crée l'UIManager
-            if (UIManagerPrefab != null)
-            {
-                Instantiate(UIManagerPrefab);
-            }
+            // UIManager (HUD + sorts)
+            var uiGO = new GameObject("UIManager");
+            uiGO.AddComponent<UIManager>();
+
+            // PortraitUIGenerator (UI mobile)
+            var portraitGO = new GameObject("PortraitUIGenerator");
+            portraitGO.AddComponent<PortraitUIGenerator>();
         }
 
         private void Start()
@@ -68,19 +51,61 @@ namespace SpiritLantern.Core
                 LevelManager.Instance.GenerateLevels();
             }
 
-            // Démarre le premier niveau si configuré
+            // Démarre le premier niveau
             if (AutoStartLevel && LevelManager.Instance != null)
             {
                 LevelManager.Instance.StartLevel(StartLevelIndex);
             }
 
-            // Joue la musique du menu
+            // Musique
             if (AudioManager.Instance != null)
             {
                 AudioManager.Instance.PlayMenuMusic();
             }
 
-            Debug.Log("[GameBootstrap] Spirit Lantern initialisé");
+            Debug.Log("[GameBootstrap] ✅ Spirit Lantern initialisé");
+        }
+
+        void EnsureCamera()
+        {
+            var cam = Camera.main;
+            if (cam == null)
+            {
+                var camGO = new GameObject("Main Camera");
+                camGO.tag = "MainCamera";
+                cam = camGO.AddComponent<Camera>();
+            }
+
+            cam.clearFlags = CameraClearFlags.SolidColor;
+            cam.backgroundColor = new Color(0.05f, 0.05f, 0.12f); // Fond sombre
+            cam.orthographic = true;
+            cam.orthographicSize = 10f;
+            cam.transform.position = new Vector3(3.5f, 3.5f, -10f);
+
+            // Ajoute un AudioListener si absent
+            if (cam.GetComponent<AudioListener>() == null)
+                cam.gameObject.AddComponent<AudioListener>();
+        }
+
+        void EnsureLight()
+        {
+            if (FindObjectOfType<Light>() != null) return;
+
+            var lightGO = new GameObject("Directional Light");
+            var light = lightGO.AddComponent<Light>();
+            light.type = LightType.Directional;
+            light.color = Color.white;
+            light.intensity = 1f;
+            lightGO.transform.rotation = Quaternion.Euler(50f, -30f, 0f);
+        }
+
+        T EnsureManager<T>(string name) where T : MonoBehaviour
+        {
+            var existing = FindObjectOfType<T>();
+            if (existing != null) return existing;
+
+            var go = new GameObject(name);
+            return go.AddComponent<T>();
         }
     }
 }
