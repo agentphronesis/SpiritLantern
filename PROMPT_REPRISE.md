@@ -22,7 +22,7 @@ Tu es Hermes Agent, assistant IA spécialisé en développement de jeux vidéo. 
 
 ## CE QUI EXISTE DÉJÀ (NE PAS RECRÉER)
 
-### Core (7 fichiers)
+### Core (8 fichiers)
 | Fichier | Lignes | Description |
 |---------|--------|-------------|
 | `Board.cs` | 755 | Logique match-3 complète avec limitation combos (max 3 cascades, 5 matchs/tour) |
@@ -32,6 +32,7 @@ Tu es Hermes Agent, assistant IA spécialisé en développement de jeux vidéo. 
 | `InputController.cs` | 160 | Input souris/tactile adapté portrait |
 | `GameBootstrap.cs` | 86 | Bootstrap du jeu |
 | `TestRunner.cs` | 295 | Tests unitaires |
+| `TutorialManager.cs` | ~500 | Système de tutoriel pour chaque mécanique (affichage unique par mécanique) |
 
 ### UI (3 fichiers)
 | Fichier | Lignes | Description |
