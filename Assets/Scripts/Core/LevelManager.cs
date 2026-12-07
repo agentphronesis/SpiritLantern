@@ -171,8 +171,11 @@ namespace SpiritLantern.Core
 
         private ObjectiveType CalculateObjective(int level)
         {
+            // Objectifs variés selon le niveau
             if (level % 10 == 0) return ObjectiveType.DefeatBoss;
+            if (level % 8 == 0) return ObjectiveType.SurviveTurns;
             if (level % 7 == 0) return ObjectiveType.DefeatMonsters;
+            if (level % 6 == 0) return ObjectiveType.CollectItems;
             if (level % 5 == 0) return ObjectiveType.ClearTiles;
             return ObjectiveType.Score;
         }

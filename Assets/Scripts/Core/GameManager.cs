@@ -107,6 +107,9 @@ namespace SpiritLantern.Core
 
             IsResolving = false;
 
+            // Incrémente le compteur de tours survécus
+            IncrementTurnsSurvived();
+
             // Vérifie les conditions de fin
             CheckLevelEnd();
 
@@ -154,11 +157,20 @@ namespace SpiritLantern.Core
                 case ObjectiveType.Score:
                     objectiveComplete = CurrentScore >= CurrentLevel.TargetScore;
                     break;
+                case ObjectiveType.ClearTiles:
+                    objectiveComplete = CountClearedTiles() >= CurrentLevel.ObjectiveValue;
+                    break;
                 case ObjectiveType.DefeatMonsters:
                     objectiveComplete = CountRemainingMonsters() == 0;
                     break;
                 case ObjectiveType.DefeatBoss:
                     objectiveComplete = !HasBossAlive();
+                    break;
+                case ObjectiveType.CollectItems:
+                    objectiveComplete = CountCollectedItems() >= CurrentLevel.ObjectiveValue;
+                    break;
+                case ObjectiveType.SurviveTurns:
+                    objectiveComplete = TurnsSurvived >= CurrentLevel.ObjectiveValue;
                     break;
             }
 
@@ -195,6 +207,37 @@ namespace SpiritLantern.Core
                     if (Board.Tiles[x, y] == TileType.Boss)
                         return true;
             return false;
+        }
+
+        private int CountClearedTiles()
+        {
+            // Compte les tuiles détruites du type objectif
+            int count = 0;
+            for (int x = 0; x < Board.Width; x++)
+            {
+                for (int y = 0; y < Board.Height; y++)
+                {
+                    if (Board.Tiles[x, y] == TileType.Empty)
+                    {
+                        // On pourrait ajouter un compteur par type de tuile
+                        count++;
+                    }
+                }
+            }
+            return count;
+        }
+
+        private int CountCollectedItems()
+        {
+            // Compte les items collectés (à implémenter avec un système d'items)
+            return Player.Level; // Placeholder
+        }
+
+        public int TurnsSurvived { get; private set; }
+
+        private void IncrementTurnsSurvived()
+        {
+            TurnsSurvived++;
         }
 
         private void CalculateStars()

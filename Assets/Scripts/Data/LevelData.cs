@@ -142,4 +142,5 @@ namespace SpiritLantern.Data
         BossAttaque,    // Attaque du boss
         BossInvocation  // Invocation du boss
     }
+
 }
