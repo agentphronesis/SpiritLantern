@@ -229,15 +229,94 @@ namespace SpiritLantern.Core
             if (skill == null)
                 return false;
 
-            // Applique l'effet du sort
-            var affected = Board.ActivateSpecial(target, skill.EffectTile);
-
-            foreach (var pos in affected)
+            // Applique l'effet du sort selon son type
+            switch (skill.Kind)
             {
-                if (Board.Tiles[pos.x, pos.y] != TileType.Barrier)
-                {
-                    Board.Tiles[pos.x, pos.y] = TileType.Empty;
-                }
+                case SkillKind.SoinSacre:
+                    Player.Heal(10);
+                    Debug.Log($"[GameManager] Soin sacré : +10 PV");
+                    break;
+
+                case SkillKind.Vritra:
+                    // Attaque puissante sur une zone
+                    var vritraAffected = Board.ActivateSpecial(target, TileType.Bomb);
+                    ApplyDamageToTiles(vritraAffected);
+                    Debug.Log($"[GameManager] Vritra : attaque puissante à {target}");
+                    break;
+
+                case SkillKind.DoubleSlash:
+                    // Attaque en ligne
+                    var slashAffected = Board.ActivateSpecial(target, TileType.LineH);
+                    ApplyDamageToTiles(slashAffected);
+                    Debug.Log($"[GameManager] Double Slash : attaque en ligne à {target}");
+                    break;
+
+                case SkillKind.Incineration:
+                    // Brûle une zone (dégâts sur la durée)
+                    var incinAffected = Board.ActivateSpecial(target, TileType.Bomb);
+                    ApplyDamageToTiles(incinAffected);
+                    ApplyBurnEffect(target);
+                    Debug.Log($"[GameManager] Incinération : brûlure à {target}");
+                    break;
+
+                case SkillKind.Cataclysme:
+                    // Attaque en croix
+                    var catAffected = GetCrossArea(target);
+                    ApplyDamageToTiles(catAffected);
+                    Debug.Log($"[GameManager] Cataclysme : attaque en croix à {target}");
+                    break;
+
+                case SkillKind.ArmeeDeFlammes:
+                    // Attaque en chaîne
+                    var chainAffected = GetChainArea(target);
+                    ApplyDamageToTiles(chainAffected);
+                    Debug.Log($"[GameManager] Armée de flammes : attaque en chaîne à {target}");
+                    break;
+
+                case SkillKind.PluieDExplosions:
+                    // Attaque aléatoire multiple
+                    for (int i = 0; i < 5; i++)
+                    {
+                        var randomTarget = new Vector2Int(Random.Range(0, Board.Width), Random.Range(0, Board.Height));
+                        var expAffected = Board.ActivateSpecial(randomTarget, TileType.Bomb);
+                        ApplyDamageToTiles(expAffected);
+                    }
+                    Debug.Log($"[GameManager] Pluie d'explosions : 5 explosions aléatoires");
+                    break;
+
+                case SkillKind.PurificationTotale:
+                    // Nettoie le plateau (détruit toutes les gemmes)
+                    for (int x = 0; x < Board.Width; x++)
+                    {
+                        for (int y = 0; y < Board.Height; y++)
+                        {
+                            if (Board.Tiles[x, y] != TileType.Barrier && Board.Tiles[x, y] != TileType.Monster && Board.Tiles[x, y] != TileType.Boss)
+                            {
+                                Board.Tiles[x, y] = TileType.Empty;
+                            }
+                        }
+                    }
+                    Debug.Log($"[GameManager] Purification totale : plateau nettoyé");
+                    break;
+
+                case SkillKind.Invocation:
+                    // Invoque des alliés (transforme des gemmes en spéciales)
+                    for (int i = 0; i < 3; i++)
+                    {
+                        var randomTarget = new Vector2Int(Random.Range(0, Board.Width), Random.Range(0, Board.Height));
+                        if (Board.Tiles[randomTarget.x, randomTarget.y] == TileType.Empty)
+                        {
+                            Board.Tiles[randomTarget.x, randomTarget.y] = TileType.Seeker;
+                        }
+                    }
+                    Debug.Log($"[GameManager] Invocation : 3 chasseuses invoquées");
+                    break;
+
+                case SkillKind.GrandeAumone:
+                    // XP x2
+                    Player.GainXP(100);
+                    Debug.Log($"[GameManager] Grande aumône : +100 XP");
+                    break;
             }
 
             Player.ConsumeMana(skillIndex);
@@ -246,6 +325,65 @@ namespace SpiritLantern.Core
 
             Debug.Log($"[GameManager] Sort {skill.Name} utilisé à {target}");
             return true;
+        }
+
+        private void ApplyDamageToTiles(List<Vector2Int> tiles)
+        {
+            foreach (var pos in tiles)
+            {
+                if (Board.Tiles[pos.x, pos.y] != TileType.Barrier)
+                {
+                    Board.Tiles[pos.x, pos.y] = TileType.Empty;
+                }
+            }
+        }
+
+        private void ApplyBurnEffect(Vector2Int target)
+        {
+            // Applique un effet de brûlure (à implémenter avec un système de DoT)
+            Debug.Log($"[GameManager] Effet de brûlure appliqué à {target}");
+        }
+
+        private List<Vector2Int> GetCrossArea(Vector2Int center)
+        {
+            var area = new List<Vector2Int>();
+            
+            // Ligne horizontale
+            for (int x = 0; x < Board.Width; x++)
+            {
+                if (Board.IsValidPosition(new Vector2Int(x, center.y)))
+                    area.Add(new Vector2Int(x, center.y));
+            }
+            
+            // Ligne verticale
+            for (int y = 0; y < Board.Height; y++)
+            {
+                if (Board.IsValidPosition(new Vector2Int(center.x, y)))
+                    area.Add(new Vector2Int(center.x, y));
+            }
+            
+            return area;
+        }
+
+        private List<Vector2Int> GetChainArea(Vector2Int start)
+        {
+            var area = new List<Vector2Int>();
+            var current = start;
+            
+            // Chaîne de 5 cases dans une direction aléatoire
+            var dirs = new[] { Vector2Int.up, Vector2Int.down, Vector2Int.left, Vector2Int.right };
+            var dir = dirs[Random.Range(0, 4)];
+            
+            for (int i = 0; i < 5; i++)
+            {
+                if (Board.IsValidPosition(current))
+                {
+                    area.Add(current);
+                    current += dir;
+                }
+            }
+            
+            return area;
         }
 
         /// <summary>
@@ -505,9 +643,16 @@ namespace SpiritLantern.Core
 
         public List<SkillData> Skills = new List<SkillData>
         {
-            new SkillData { Name = "Soin sacré", ManaCost = 30, EffectTile = TileType.Empty },
-            new SkillData { Name = "Vritra", ManaCost = 50, EffectTile = TileType.Bomb },
-            new SkillData { Name = "Double Slash", ManaCost = 40, EffectTile = TileType.LineH }
+            new SkillData { Name = "Soin sacré", ManaCost = 30, EffectTile = TileType.Empty, Kind = SkillKind.SoinSacre },
+            new SkillData { Name = "Vritra", ManaCost = 50, EffectTile = TileType.Bomb, Kind = SkillKind.Vritra },
+            new SkillData { Name = "Double Slash", ManaCost = 40, EffectTile = TileType.LineH, Kind = SkillKind.DoubleSlash },
+            new SkillData { Name = "Incinération", ManaCost = 45, EffectTile = TileType.Bomb, Kind = SkillKind.Incineration },
+            new SkillData { Name = "Cataclysme", ManaCost = 60, EffectTile = TileType.Bomb, Kind = SkillKind.Cataclysme },
+            new SkillData { Name = "Armée de flammes", ManaCost = 55, EffectTile = TileType.Bomb, Kind = SkillKind.ArmeeDeFlammes },
+            new SkillData { Name = "Pluie d'explosions", ManaCost = 50, EffectTile = TileType.Bomb, Kind = SkillKind.PluieDExplosions },
+            new SkillData { Name = "Purification totale", ManaCost = 70, EffectTile = TileType.Empty, Kind = SkillKind.PurificationTotale },
+            new SkillData { Name = "Invocation", ManaCost = 40, EffectTile = TileType.Empty, Kind = SkillKind.Invocation },
+            new SkillData { Name = "Grande aumône", ManaCost = 35, EffectTile = TileType.Empty, Kind = SkillKind.GrandeAumone }
         };
 
         public void TakeDamage(int damage)
@@ -574,5 +719,6 @@ namespace SpiritLantern.Core
         public string Name;
         public int ManaCost;
         public TileType EffectTile;
+        public SkillKind Kind;
     }
 }

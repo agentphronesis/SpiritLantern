@@ -116,4 +116,30 @@ namespace SpiritLantern.Data
         Preta,          // Boss affamé : vole les coups et l'or
         Asura           // Boss démon : attaque en chaîne
     }
+
+    /// <summary>Types de sorts disponibles.</summary>
+    public enum SkillKind
+    {
+        // Sorts de base
+        SoinSacre,      // Soigne le joueur
+        Vritra,         // Attaque puissante
+        DoubleSlash,    // Attaque en ligne
+        
+        // Nouveaux sorts
+        Incineration,   // Brûle une zone
+        Cataclysme,     // Attaque en croix
+        ArmeeDeFlammes, // Attaque en chaîne
+        PluieDExplosions, // Attaque aléatoire multiple
+        PurificationTotale, // Nettoie le plateau
+        Invocation,     // Invoque des alliés
+        GrandeAumone,   // XP x2
+        Respec,         // Réinitialise les talents
+        CarteSort,      // Pioche un sort
+        SacConsommables, // Ouvre le sac de consommables
+        
+        // Sorts de boss
+        BossSoin,       // Soigne le boss
+        BossAttaque,    // Attaque du boss
+        BossInvocation  // Invocation du boss
+    }
 }

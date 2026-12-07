@@ -244,17 +244,22 @@ namespace SpiritLantern.UI
             rect.sizeDelta = new Vector2(0, 150);
 
             // Boutons de sorts
-            string[] skillNames = { "Soin sacré", "Vritra", "Double Slash" };
-            int[] manaCosts = { 30, 50, 40 };
+            string[] skillNames = { "Soin sacré", "Vritra", "Double Slash", "Incinération", "Cataclysme", "Armée de flammes", "Pluie d'explosions", "Purification", "Invocation", "Grande aumône" };
+            int[] manaCosts = { 30, 50, 40, 45, 60, 55, 50, 70, 40, 35 };
 
-            for (int i = 0; i < 3; i++)
+            for (int i = 0; i < 10; i++)
             {
                 var button = CreateButton($"SkillButton_{i}", skillPanel.transform, skillNames[i], manaCosts[i]);
                 var buttonRect = button.GetComponent<RectTransform>();
-                buttonRect.anchorMin = new Vector2(i * 0.33f, 0);
-                buttonRect.anchorMax = new Vector2((i + 1) * 0.33f, 1);
+
+                // Disposition en 2 lignes de 5 sorts
+                int row = i / 5;
+                int col = i % 5;
+
+                buttonRect.anchorMin = new Vector2(col * 0.2f, row * 0.5f);
+                buttonRect.anchorMax = new Vector2((col + 1) * 0.2f, (row + 1) * 0.5f);
                 buttonRect.anchoredPosition = Vector2.zero;
-                buttonRect.sizeDelta = new Vector2(-20, -20);
+                buttonRect.sizeDelta = new Vector2(-10, -10);
 
                 int index = i;
                 button.onClick.AddListener(() => OnSkillButtonClicked(index));
