@@ -349,7 +349,7 @@ namespace SpiritLantern.Core
                         var randomTarget = new Vector2Int(Random.Range(0, Board.Width), Random.Range(0, Board.Height));
                         if (Board.Tiles[randomTarget.x, randomTarget.y] == TileType.Empty)
                         {
-                            Board.Tiles[randomTarget.x, randomTarget.y] = TileType.Seeker;
+                            Board.Tiles[randomTarget.x, randomTarget.y] = TileType.Bomb;
                         }
                     }
                     Debug.Log($"[GameManager] Invocation : 3 chasseuses invoquées");

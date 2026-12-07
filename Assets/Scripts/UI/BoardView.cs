@@ -24,10 +24,13 @@ namespace SpiritLantern.UI
         public Sprite[] GemSprites; // Red, Green, Blue, Yellow, Purple, White, Orange
         public Sprite LineHSprite;
         public Sprite LineVSprite;
-        public Sprite SeekerSprite;
+        public Sprite SeekerSprite; // legacy alias
         public Sprite BombSprite;
         public Sprite ColorBombSprite;
         public Sprite MegaBombSprite;
+        public Sprite BlockSprite;    // Dé blanc (obstacle original)
+        public Sprite MonsterSprite;  // Monstre 1x1
+        public Sprite BossSprite;     // Boss 3x3
         public Sprite BarrierSprite;
         public Sprite IceSprite;
         public Sprite StoneSprite;
@@ -48,15 +51,14 @@ namespace SpiritLantern.UI
         private Board _board;
         private Camera _camera;
 
-        // Couleurs AAA pour les gemmes
+        // Couleurs exactes de l'APK original (XML drawables tile_1..tile_6)
         private static readonly Color[] GemColors = {
-            new Color(1f, 0.3f, 0.3f),      // Red - Feu
-            new Color(0.3f, 1f, 0.4f),      // Green - Nature
-            new Color(0.3f, 0.6f, 1f),      // Blue - Eau
-            new Color(1f, 0.9f, 0.3f),      // Yellow - Foudre
-            new Color(0.8f, 0.4f, 1f),      // Purple - Ombre
-            new Color(1f, 1f, 1f),          // White - Lumière
-            new Color(1f, 0.6f, 0.2f)       // Orange - Terre
+            new Color(1.0f, 0.27f, 0.0f),      // OrangeRed #FF4500
+            new Color(0.12f, 0.56f, 1.0f),     // DodgerBlue #1E90FF
+            new Color(0.20f, 0.80f, 0.20f),    // LimeGreen #32CD32
+            new Color(1.0f, 0.84f, 0.0f),      // Gold #FFD700
+            new Color(1.0f, 0.41f, 0.71f),     // HotPink #FF69B4
+            new Color(0.54f, 0.17f, 0.89f)     // BlueViolet #8A2BE2
         };
 
         public void Initialize(Board board)
@@ -317,13 +319,15 @@ namespace SpiritLantern.UI
             {
                 case TileType.LineH: return LineHSprite;
                 case TileType.LineV: return LineVSprite;
-                case TileType.Seeker: return SeekerSprite;
                 case TileType.Bomb: return BombSprite;
                 case TileType.ColorBomb: return ColorBombSprite;
                 case TileType.MegaBomb: return MegaBombSprite;
                 case TileType.Barrier: return BarrierSprite;
                 case TileType.Ice: return IceSprite;
                 case TileType.Stone: return StoneSprite;
+                case TileType.Block: return BlockSprite;
+                case TileType.Monster: return MonsterSprite;
+                case TileType.Boss: return BossSprite;
                 default: return null;
             }
         }

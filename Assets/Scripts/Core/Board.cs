@@ -473,7 +473,7 @@ namespace SpiritLantern.Core
                 return TileType.Bomb;
             }
             if (match.Tiles.Count == 4)
-                return TileType.Seeker;
+                return TileType.Bomb;
 
             return TileType.Empty;
         }
@@ -652,22 +652,6 @@ namespace SpiritLantern.Core
                     for (int y = 0; y < Height; y++)
                         if (Tiles[pos.x, y] != TileType.Barrier)
                             affected.Add(new Vector2Int(pos.x, y));
-                    break;
-
-                case TileType.Seeker:
-                    // Chasseuse : 4 tuiles au hasard
-                    var randomTiles = new List<Vector2Int>();
-                    for (int x = 0; x < Width; x++)
-                        for (int y = 0; y < Height; y++)
-                            if (TileColors.IsGem(Tiles[x, y]))
-                                randomTiles.Add(new Vector2Int(x, y));
-
-                    for (int i = 0; i < 4 && randomTiles.Count > 0; i++)
-                    {
-                        int idx = _rng.Next(randomTiles.Count);
-                        affected.Add(randomTiles[idx]);
-                        randomTiles.RemoveAt(idx);
-                    }
                     break;
 
                 case TileType.Bomb:

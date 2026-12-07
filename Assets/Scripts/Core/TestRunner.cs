@@ -74,18 +74,18 @@ namespace SpiritLantern.Core
             var board = new Board(level, seed: 42);
 
             // Force un match horizontal
-            board.Tiles[0, 0] = TileType.Red;
-            board.Tiles[1, 0] = TileType.Red;
-            board.Tiles[2, 0] = TileType.Red;
+            board.Tiles[0, 0] = TileType.OrangeRed;
+            board.Tiles[1, 0] = TileType.OrangeRed;
+            board.Tiles[2, 0] = TileType.OrangeRed;
 
             Assert(board.HasMatchAt(new Vector2Int(0, 0)), "Match horizontal détecté");
             Assert(board.HasMatchAt(new Vector2Int(1, 0)), "Match horizontal détecté (centre)");
             Assert(board.HasMatchAt(new Vector2Int(2, 0)), "Match horizontal détecté (fin)");
 
             // Force un match vertical
-            board.Tiles[5, 5] = TileType.Blue;
-            board.Tiles[5, 6] = TileType.Blue;
-            board.Tiles[5, 7] = TileType.Blue;
+            board.Tiles[5, 5] = TileType.DodgerBlue;
+            board.Tiles[5, 6] = TileType.DodgerBlue;
+            board.Tiles[5, 7] = TileType.DodgerBlue;
 
             Assert(board.HasMatchAt(new Vector2Int(5, 5)), "Match vertical détecté");
         }
@@ -98,10 +98,10 @@ namespace SpiritLantern.Core
             var board = new Board(level, seed: 42);
 
             // Prépare un swap valide
-            board.Tiles[0, 0] = TileType.Red;
-            board.Tiles[1, 0] = TileType.Red;
-            board.Tiles[2, 0] = TileType.Blue;
-            board.Tiles[2, 1] = TileType.Red;
+            board.Tiles[0, 0] = TileType.OrangeRed;
+            board.Tiles[1, 0] = TileType.OrangeRed;
+            board.Tiles[2, 0] = TileType.DodgerBlue;
+            board.Tiles[2, 1] = TileType.OrangeRed;
 
             // Swap (2,0) avec (2,1) devrait créer un match
             bool canSwap = board.TrySwap(new Vector2Int(2, 0), new Vector2Int(2, 1));
@@ -121,7 +121,7 @@ namespace SpiritLantern.Core
 
             // Test bombe (match 5)
             for (int i = 0; i < 5; i++)
-                board.Tiles[i, 0] = TileType.Red;
+                board.Tiles[i, 0] = TileType.OrangeRed;
 
             var results = board.ResolveMatches();
             Assert(results.Count > 0, "Match 5 résolu");
@@ -129,7 +129,7 @@ namespace SpiritLantern.Core
             // Test chasseuse (match 4)
             board = new Board(level, seed: 42);
             for (int i = 0; i < 4; i++)
-                board.Tiles[i, 0] = TileType.Blue;
+                board.Tiles[i, 0] = TileType.DodgerBlue;
 
             results = board.ResolveMatches();
             Assert(results.Count > 0, "Match 4 résolu");
@@ -148,9 +148,9 @@ namespace SpiritLantern.Core
             Assert(board.TileHP[4, 4] == 5, "PV du monstre corrects");
 
             // Crée un match adjacent au monstre
-            board.Tiles[3, 3] = TileType.Red;
-            board.Tiles[3, 4] = TileType.Red;
-            board.Tiles[3, 5] = TileType.Red;
+            board.Tiles[3, 3] = TileType.OrangeRed;
+            board.Tiles[3, 4] = TileType.OrangeRed;
+            board.Tiles[3, 5] = TileType.OrangeRed;
 
             var results = board.ResolveMatches();
             Assert(results.Count > 0, "Match résolu");
@@ -212,9 +212,9 @@ namespace SpiritLantern.Core
             // Crée une situation de cascade
             for (int i = 0; i < 10; i++)
             {
-                board.Tiles[i % 8, i / 8] = TileType.Red;
-                board.Tiles[(i + 1) % 8, i / 8] = TileType.Red;
-                board.Tiles[(i + 2) % 8, i / 8] = TileType.Red;
+                board.Tiles[i % 8, i / 8] = TileType.OrangeRed;
+                board.Tiles[(i + 1) % 8, i / 8] = TileType.OrangeRed;
+                board.Tiles[(i + 2) % 8, i / 8] = TileType.OrangeRed;
             }
 
             var results = board.ResolveMatches();
