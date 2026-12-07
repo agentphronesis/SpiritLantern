@@ -1,0 +1,21 @@
+
+Server arguments:
+  --memory-size 1073741824
+  --shared-postfix 677bdb6d3d66bf9d0c968ff058bc5d07
+  --working-directory Library/DataStore
+  --silent-console
+  --shutdown-grace 0
+  --client-process-check 0
+  --uds-log-file /home/phronesis/SpiritLantern/Logs/UDS-Service.log
+  --debug-log 2
+
+Initialising UDS system complete:
+  - System type: Service
+  - Resource namespace: 677bdb6d3d66bf9d0c968ff058bc5d07
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052624
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+Starting Unity Data Store Application
+Unity Data Store Application Complete
+Shut down UDS service system complete

@@ -1,0 +1,28 @@
+{
+    "Version": 2,
+    "BuildContentOptions": [
+        "None"
+    ],
+    "BuildManifestHash": "00000000000000000000000000000000",
+    "BuildName": "SpiritLantern",
+    "BuildOptions": [
+        "None"
+    ],
+    "BuildProfilePath": "",
+    "BuildResult": 1,
+    "BuildResultName": "Succeeded",
+    "BuildSessionGUID": "f9131362db83c41c29ca771c7c283895",
+    "BuildStartedAt": "2026-12-07T10:38:18.6000740Z",
+    "BuildType": 1,
+    "BuildTypeName": "Player",
+    "ContentSourceBuildSessionGUID": "00000000000000000000000000000000",
+    "OutputPath": "/home/phronesis/spirit-build/SpiritLantern.x86_64",
+    "Platform": 24,
+    "PlatformName": "StandaloneLinux64",
+    "Subtarget": 2,
+    "SubtargetName": "Player",
+    "TotalErrors": 0,
+    "TotalSizeBytes": 94303433,
+    "TotalTimeMs": 25520,
+    "TotalWarnings": 3
+}

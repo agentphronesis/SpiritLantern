@@ -1,0 +1,133 @@
+using UnityEngine;
+using SpiritLantern.Core;
+using SpiritLantern.UI;
+using SpiritLantern.Audio;
+using SpiritLantern.Utils;
+
+namespace SpiritLantern.Core
+{
+    /// <summary>
+    /// Initialise la scène de jeu avec tous les composants nécessaires.
+    /// </summary>
+    public class SceneInitializer : MonoBehaviour
+    {
+        [Header("Configuration")]
+        public bool GenerateSprites = true;
+        public bool CreateManagers = true;
+        public bool CreateUI = true;
+
+        private void Awake()
+        {
+            if (GenerateSprites)
+            {
+                GenerateAllSprites();
+            }
+
+            if (CreateManagers)
+            {
+                CreateAllManagers();
+            }
+
+            if (CreateUI)
+            {
+                CreateAllUI();
+            }
+        }
+
+        private void GenerateAllSprites()
+        {
+            // Génère les sprites de gemmes
+            var gemColors = new Color[]
+            {
+                new Color(1f, 0.3f, 0.3f),      // Red
+                new Color(0.3f, 1f, 0.4f),      // Green
+                new Color(0.3f, 0.6f, 1f),      // Blue
+                new Color(1f, 0.9f, 0.3f),      // Yellow
+                new Color(0.8f, 0.4f, 1f),      // Purple
+                new Color(1f, 1f, 1f),          // White
+                new Color(1f, 0.6f, 0.2f)       // Orange
+            };
+
+            for (int i = 0; i < gemColors.Length; i++)
+            {
+                var sprite = SpriteGenerator.CreateGemSprite(gemColors[i]);
+                // Sauvegarde dans Resources pour y accéder plus tard
+                SaveSprite(sprite, $"Gem_{i}");
+            }
+
+            // Génère les sprites spéciaux
+            SaveSprite(SpriteGenerator.CreateLineSprite(Color.white, true), "LineH");
+            SaveSprite(SpriteGenerator.CreateLineSprite(Color.white, false), "LineV");
+            SaveSprite(SpriteGenerator.CreateBombSprite(Color.red), "Bomb");
+            SaveSprite(SpriteGenerator.CreateBombSprite(Color.magenta), "ColorBomb");
+            SaveSprite(SpriteGenerator.CreateMonsterSprite(Color.green), "Monster");
+            SaveSprite(SpriteGenerator.CreateBossSprite(Color.red), "Boss");
+            SaveSprite(SpriteGenerator.CreateBarrierSprite(), "Barrier");
+            SaveSprite(SpriteGenerator.CreateStarSprite(Color.yellow), "Star");
+
+            Debug.Log("[SceneInitializer] Sprites générés");
+        }
+
+        private void SaveSprite(Sprite sprite, string name)
+        {
+            // Dans un vrai projet, on sauvegarderait dans Assets/Resources
+            // Pour l'instant, on garde en mémoire
+            Debug.Log($"[SceneInitializer] Sprite créé : {name}");
+        }
+
+        private void CreateAllManagers()
+        {
+            // GameManager
+            if (GameManager.Instance == null)
+            {
+                var go = new GameObject("GameManager");
+                go.AddComponent<GameManager>();
+            }
+
+            // LevelManager
+            if (LevelManager.Instance == null)
+            {
+                var go = new GameObject("LevelManager");
+                go.AddComponent<LevelManager>();
+            }
+
+            // AudioManager
+            if (AudioManager.Instance == null)
+            {
+                var go = new GameObject("AudioManager");
+                go.AddComponent<AudioManager>();
+            }
+
+            // InputController
+            var inputGo = new GameObject("InputController");
+            inputGo.AddComponent<InputController>();
+
+            Debug.Log("[SceneInitializer] Managers créés");
+        }
+
+        private void CreateAllUI()
+        {
+            // BoardView
+            var boardGo = new GameObject("BoardView");
+            var boardView = boardGo.AddComponent<BoardView>();
+
+            // UIManager (sera lié à un Canvas dans l'éditeur)
+            var uiGo = new GameObject("UIManager");
+            uiGo.AddComponent<UIManager>();
+
+            Debug.Log("[SceneInitializer] UI créée");
+        }
+
+        private void Start()
+        {
+            // Génère les niveaux
+            if (LevelManager.Instance != null)
+            {
+                LevelManager.Instance.GenerateLevels();
+
+                // Démarre le premier niveau
+                LevelManager.Instance.StartLevel(0);
+            }
+        }
+    }
+}
