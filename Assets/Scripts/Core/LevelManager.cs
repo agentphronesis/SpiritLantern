@@ -107,13 +107,15 @@ namespace SpiritLantern.Core
 
         private LayoutKind CalculateLayout(int level)
         {
-            // Variété de layouts
-            if (level % 20 == 0) return LayoutKind.Diamond;
-            if (level % 15 == 0) return LayoutKind.Cross;
-            if (level % 12 == 0) return LayoutKind.CentralWell;
-            if (level % 10 == 0) return LayoutKind.Pillars;
-            if (level % 8 == 0) return LayoutKind.Holes;
-            return LayoutKind.Full;
+            // Variété de layouts avec plus de diversité
+            if (level % 25 == 0) return LayoutKind.Spiral; // Tous les 25 niveaux : spirale
+            if (level % 20 == 0) return LayoutKind.Diamond; // Tous les 20 niveaux : diamant
+            if (level % 15 == 0) return LayoutKind.Cross; // Tous les 15 niveaux : croix
+            if (level % 12 == 0) return LayoutKind.CentralWell; // Tous les 12 niveaux : puits central
+            if (level % 10 == 0) return LayoutKind.Pillars; // Tous les 10 niveaux : piliers
+            if (level % 8 == 0) return LayoutKind.Holes; // Tous les 8 niveaux : trous
+            if (level % 6 == 0) return LayoutKind.Barriers; // Tous les 6 niveaux : barrières
+            return LayoutKind.Full; // Par défaut : plein
         }
 
         private int CalculateBossHP(int level)
@@ -171,13 +173,13 @@ namespace SpiritLantern.Core
 
         private ObjectiveType CalculateObjective(int level)
         {
-            // Objectifs variés selon le niveau
-            if (level % 10 == 0) return ObjectiveType.DefeatBoss;
-            if (level % 8 == 0) return ObjectiveType.SurviveTurns;
-            if (level % 7 == 0) return ObjectiveType.DefeatMonsters;
-            if (level % 6 == 0) return ObjectiveType.CollectItems;
-            if (level % 5 == 0) return ObjectiveType.ClearTiles;
-            return ObjectiveType.Score;
+            // Objectifs variés selon le niveau avec plus de diversité
+            if (level % 20 == 0) return ObjectiveType.SurviveTurns; // Tous les 20 niveaux : survie
+            if (level % 15 == 0) return ObjectiveType.CollectItems; // Tous les 15 niveaux : collecte
+            if (level % 10 == 0) return ObjectiveType.DefeatBoss; // Tous les 10 niveaux : boss
+            if (level % 8 == 0) return ObjectiveType.DefeatMonsters; // Tous les 8 niveaux : monstres
+            if (level % 5 == 0) return ObjectiveType.ClearTiles; // Tous les 5 niveaux : clear tiles
+            return ObjectiveType.Score; // Par défaut : score
         }
 
         private int CalculateObjectiveValue(int level)
