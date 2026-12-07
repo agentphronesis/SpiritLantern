@@ -13,8 +13,8 @@ Tu es Hermes Agent, assistant IA spécialisé en développement de jeux vidéo. 
 - Git : `/home/phronesis/SpiritLantern/.git`
 
 **État du projet (à vérifier avec `git log --oneline`) :**
-- 3 commits : `0291664` (SG1), `e8ec772` (SG2), `1764533` (SG3)
-- 14 fichiers C#, 4016 lignes de code
+- 5 commits : `0291664` (SG1), `e8ec772` (SG2), `1764533` (SG3), `c1da1a2` (SG4), `fcb1128` (SG5)
+- 15 fichiers C#, ~6000 lignes de code
 - Build Linux fonctionnel
 - Code sain, modulaire, PAS besoin de reprise à zéro
 
@@ -33,11 +33,12 @@ Tu es Hermes Agent, assistant IA spécialisé en développement de jeux vidéo. 
 | `GameBootstrap.cs` | 86 | Bootstrap du jeu |
 | `TestRunner.cs` | 295 | Tests unitaires |
 
-### UI (2 fichiers)
+### UI (3 fichiers)
 | Fichier | Lignes | Description |
 |---------|--------|-------------|
 | `BoardView.cs` | 628 | Affichage plateau, monstres multi-cases, caméra portrait, animations |
-| `UIManager.cs` | 364 | HUD, sorts, draft, menus |
+| `UIManager.cs` | 364 | HUD, sorts, draft, menus (ancien, à remplacer) |
+| `PortraitUIGenerator.cs` | ~600 | UI complète pour portrait téléphone (HUD, sorts, draft, menus, level complete/failed) |
 
 ### Data (2 fichiers)
 | Fichier | Lignes | Description |
@@ -64,7 +65,7 @@ Tu es Hermes Agent, assistant IA spécialisé en développement de jeux vidéo. 
 
 ## CE QUI RESTE À FAIRE (par ordre de priorité)
 
-1. **UI complète** : Canvas Unity avec panels, boutons, textes pour le portrait (1080x1920)
+1. **Contenu** : Ajouter plus de monstres, sorts, niveaux avec objectifs variés
 2. **Assets graphiques** : Remplacer les sprites procéduraux par de vrais assets
 3. **Musique/SFX** : Intégrer les fichiers audio du téléphone dans le projet
 4. **Build Android** : Générer l'APK pour le téléphone
@@ -114,13 +115,14 @@ cd /home/phronesis/SpiritLantern && /home/phronesis/Unity/Hub/Editor/6000.6.11f1
 
 ## PROCHAINE TÂCHE (à faire maintenant)
 
-**Implémenter l'UI complète pour le mode portrait téléphone :**
+**Ajouter du contenu au jeu :**
 
-1. Créer un Canvas Unity avec les panels (HUD, sorts, draft, menus)
-2. Ajouter les boutons et textes avec TextMeshPro
-3. Adapter l'UI pour le portrait (1080x1920)
-4. Tester sur le build Linux
-5. Commit avec message descriptif
+1. Plus de monstres avec comportements variés (au-delà des 5 types actuels)
+2. Plus de sorts avec effets différents (au-delà des 3 actuels)
+3. Niveaux avec objectifs variés (ClearTiles, CollectItems, SurviveTurns)
+4. Améliorer l'UX/UI avec plus de feedback visuel
+5. Tester sur le build Linux
+6. Commit avec message descriptif
 
 ---
 
