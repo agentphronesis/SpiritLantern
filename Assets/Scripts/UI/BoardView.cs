@@ -78,34 +78,88 @@ namespace SpiritLantern.UI
         }
 
         /// <summary>
-        /// Génère tous les sprites via SpriteGenerator si non assignés dans l'inspecteur.
-        /// Rend BoardView autonome — aucun prefab requis.
+        /// Charge les vraies textures de l'APK original depuis Resources/Sprites/Tiles/.
+        /// Fallback sur génération procédurale si Resources indisponible.
         /// </summary>
         private void EnsureSprites()
         {
-            if (GemSprites == null || GemSprites.Length == 0 || GemSprites[0] == null)
-            {
-                GemSprites = new Sprite[6];
-                for (int i = 0; i < 6; i++)
-                    GemSprites[i] = SpriteGenerator.CreateGemSprite(GemColors[i]);
-            }
+            // Charge depuis Resources (textures récupérées de l'APK original)
+            var loaded = LoadSpritesFromResources();
+            if (loaded) return;
 
-            if (LineHSprite == null) LineHSprite = SpriteGenerator.CreateLineSprite(Color.white, true);
-            if (LineVSprite == null) LineVSprite = SpriteGenerator.CreateLineSprite(Color.white, false);
-            if (BombSprite == null) BombSprite = SpriteGenerator.CreateBombSprite(new Color(1f, 0.27f, 0f));
-            if (ColorBombSprite == null) ColorBombSprite = SpriteGenerator.CreateBombSprite(new Color(0.54f, 0.17f, 0.89f));
-            if (MegaBombSprite == null) MegaBombSprite = SpriteGenerator.CreateBombSprite(Color.red);
-            if (BlockSprite == null) BlockSprite = SpriteGenerator.CreateBarrierSprite();
-            if (BarrierSprite == null) BarrierSprite = SpriteGenerator.CreateBarrierSprite();
-            if (IceSprite == null) IceSprite = SpriteGenerator.CreateGemSprite(new Color(0.7f, 0.9f, 1f));
-            if (StoneSprite == null) StoneSprite = SpriteGenerator.CreateGemSprite(new Color(0.5f, 0.5f, 0.5f));
-            if (MonsterSprite == null) MonsterSprite = SpriteGenerator.CreateMonsterSprite(new Color(0.3f, 0.8f, 0.3f), 64, 1, 1);
-            if (BossSprite == null) BossSprite = SpriteGenerator.CreateBossSprite(new Color(0.8f, 0.2f, 0.2f));
-            if (MonsterSmallSprite == null) MonsterSmallSprite = MonsterSprite;
-            if (MonsterMediumSprite == null) MonsterMediumSprite = MonsterSprite;
-            if (MonsterLargeSprite == null) MonsterLargeSprite = BossSprite;
-            if (MonsterWideSprite == null) MonsterWideSprite = MonsterSprite;
-            if (MonsterTallSprite == null) MonsterTallSprite = MonsterSprite;
+            // Fallback: génération procédurale
+            Debug.LogWarning("[BoardView] Resources sprites non trouvés, fallback procédural");
+            GenerateSpritesProcedurally();
+        }
+
+        private bool LoadSpritesFromResources()
+        {
+            try
+            {
+                // Gemmes: Red, Green, Blue, Gold/Yellow, Purple, White
+                GemSprites = new Sprite[6];
+                GemSprites[0] = Resources.Load<Sprite>("Sprites/Tiles/tile_red");
+                GemSprites[1] = Resources.Load<Sprite>("Sprites/Tiles/tile_green");
+                GemSprites[2] = Resources.Load<Sprite>("Sprites/Tiles/tile_blue");
+                GemSprites[3] = Resources.Load<Sprite>("Sprites/Tiles/tile_gold");
+                GemSprites[4] = Resources.Load<Sprite>("Sprites/Tiles/tile_purple");
+                GemSprites[5] = Resources.Load<Sprite>("Sprites/Tiles/tile_red"); // White→Red fallback
+
+                // Bloc/obstacle
+                BlockSprite = Resources.Load<Sprite>("Sprites/Tiles/tile_block");
+                BarrierSprite = BlockSprite;
+
+                // Vérifie qu'au moins une gemme a été chargée
+                if (GemSprites[0] == null) return false;
+
+                // Sprites spéciaux: fallback procédural (pas dans l'APK original sous forme d'images)
+                if (LineHSprite == null) LineHSprite = SpriteGenerator.CreateLineSprite(Color.white, true);
+                if (LineVSprite == null) LineVSprite = SpriteGenerator.CreateLineSprite(Color.white, false);
+                if (BombSprite == null) BombSprite = SpriteGenerator.CreateBombSprite(new Color(1f, 0.27f, 0f));
+                if (ColorBombSprite == null) ColorBombSprite = SpriteGenerator.CreateBombSprite(new Color(0.54f, 0.17f, 0.89f));
+                if (MegaBombSprite == null) MegaBombSprite = SpriteGenerator.CreateBombSprite(Color.red);
+                if (IceSprite == null) IceSprite = SpriteGenerator.CreateGemSprite(new Color(0.7f, 0.9f, 1f));
+                if (StoneSprite == null) StoneSprite = SpriteGenerator.CreateGemSprite(new Color(0.5f, 0.5f, 0.5f));
+                if (MonsterSprite == null) MonsterSprite = SpriteGenerator.CreateMonsterSprite(new Color(0.3f, 0.8f, 0.3f), 64, 1, 1);
+                if (BossSprite == null) BossSprite = SpriteGenerator.CreateBossSprite(new Color(0.8f, 0.2f, 0.2f));
+                MonsterSmallSprite = MonsterSprite;
+                MonsterMediumSprite = MonsterSprite;
+                MonsterLargeSprite = BossSprite;
+                MonsterWideSprite = MonsterSprite;
+                MonsterTallSprite = MonsterSprite;
+
+                Debug.Log("[BoardView] ✅ Sprites chargés depuis Resources/Sprites/Tiles/");
+                return true;
+            }
+            catch (System.Exception e)
+            {
+                Debug.LogWarning($"[BoardView] Erreur chargement Resources: {e.Message}");
+                return false;
+            }
+        }
+
+        private void GenerateSpritesProcedurally()
+        {
+            GemSprites = new Sprite[6];
+            for (int i = 0; i < 6; i++)
+                GemSprites[i] = SpriteGenerator.CreateGemSprite(GemColors[i]);
+
+            LineHSprite = SpriteGenerator.CreateLineSprite(Color.white, true);
+            LineVSprite = SpriteGenerator.CreateLineSprite(Color.white, false);
+            BombSprite = SpriteGenerator.CreateBombSprite(new Color(1f, 0.27f, 0f));
+            ColorBombSprite = SpriteGenerator.CreateBombSprite(new Color(0.54f, 0.17f, 0.89f));
+            MegaBombSprite = SpriteGenerator.CreateBombSprite(Color.red);
+            BlockSprite = SpriteGenerator.CreateBarrierSprite();
+            BarrierSprite = BlockSprite;
+            IceSprite = SpriteGenerator.CreateGemSprite(new Color(0.7f, 0.9f, 1f));
+            StoneSprite = SpriteGenerator.CreateGemSprite(new Color(0.5f, 0.5f, 0.5f));
+            MonsterSprite = SpriteGenerator.CreateMonsterSprite(new Color(0.3f, 0.8f, 0.3f), 64, 1, 1);
+            BossSprite = SpriteGenerator.CreateBossSprite(new Color(0.8f, 0.2f, 0.2f));
+            MonsterSmallSprite = MonsterSprite;
+            MonsterMediumSprite = MonsterSprite;
+            MonsterLargeSprite = BossSprite;
+            MonsterWideSprite = MonsterSprite;
+            MonsterTallSprite = MonsterSprite;
         }
 
         private void SetupPortraitCamera()
