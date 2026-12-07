@@ -275,38 +275,207 @@ namespace SpiritLantern.Core
 
         private void ProcessMonsterAction(Vector2Int pos)
         {
-            // Comportement de base : le monstre attaque le joueur
-            int damage = 1;
-            Player.TakeDamage(damage);
+            // Trouve le monstre à cette position
+            var monster = Board.Monsters.Find(m => m.ContainsCell(pos));
+            if (monster == null || !monster.IsAlive)
+                return;
 
-            Debug.Log($"[GameManager] Monstre à {pos} attaque pour {damage} dégâts");
+            // Comportement selon le type de monstre
+            int damage = 1;
+            switch (monster.Kind)
+            {
+                case MonsterKind.Contagion:
+                    // Propage des malus : transforme des gemmes adjacentes en obstacles
+                    SpreadContagion(monster);
+                    damage = 1;
+                    break;
+
+                case MonsterKind.Gloutonnerie:
+                    // Mange une tuile spéciale si présente
+                    EatSpecialTile(monster);
+                    damage = 1;
+                    break;
+
+                case MonsterKind.Entrave:
+                    // Bloque une colonne : ajoute des barrières temporaires
+                    BlockColumn(monster);
+                    damage = 1;
+                    break;
+
+                case MonsterKind.Malediction:
+                    // Réduit les dégâts du prochain match
+                    ApplyMalediction(monster);
+                    damage = 1;
+                    break;
+
+                case MonsterKind.Sanglot:
+                    // Vole un coup au joueur
+                    StealMove(monster);
+                    damage = 0; // Pas de dégâts directs
+                    break;
+            }
+
+            Player.TakeDamage(damage);
+            Debug.Log($"[GameManager] {monster.Kind} à {pos} attaque pour {damage} dégâts");
         }
 
         private void ProcessBossAction(Vector2Int pos)
         {
-            // Comportement du boss : attaque plus forte + effet spécial
-            int damage = 2;
-            Player.TakeDamage(damage);
+            // Trouve le boss à cette position
+            var boss = Board.Monsters.Find(m => m.ContainsCell(pos) && m.IsBoss);
+            if (boss == null || !boss.IsAlive)
+                return;
 
-            // Le boss invoque des monstres ou applique des malus
-            if (Random.value < 0.3f)
+            // Comportement du boss selon son type
+            int damage = 2;
+            switch (boss.Kind)
             {
-                // Invoque un monstre adjacent
+                case MonsterKind.MorPhi:
+                    // Fantôme thaï : attaque en zone + peur
+                    AreaAttack(boss);
+                    damage = 2;
+                    break;
+
+                case MonsterKind.KhruBa:
+                    // Moine thaï : soin des monstres + malédiction
+                    HealMonsters(boss);
+                    ApplyMalediction(boss);
+                    damage = 1;
+                    break;
+
+                case MonsterKind.MhoPhee:
+                    // Esprit thaï : invocation + attaque rapide
+                    SummonMinions(boss);
+                    damage = 3;
+                    break;
+            }
+
+            Player.TakeDamage(damage);
+            Debug.Log($"[GameManager] Boss {boss.Kind} à {pos} attaque pour {damage} dégâts");
+        }
+
+        private void SpreadContagion(MonsterEntity monster)
+        {
+            // Propage la contagion : transforme une gemme adjacente en obstacle
+            foreach (var cell in monster.OccupiedCells)
+            {
                 var dirs = new[] { Vector2Int.up, Vector2Int.down, Vector2Int.left, Vector2Int.right };
                 foreach (var dir in dirs)
                 {
-                    var np = pos + dir;
-                    if (Board.IsValidPosition(np) && Board.Tiles[np.x, np.y] == TileType.Empty)
+                    var np = cell + dir;
+                    if (Board.IsValidPosition(np) && TileColors.IsGem(Board.Tiles[np.x, np.y]))
                     {
-                        Board.Tiles[np.x, np.y] = TileType.Monster;
-                        Board.TileHP[np.x, np.y] = 5;
-                        Debug.Log($"[GameManager] Boss invoque un monstre à {np}");
-                        break;
+                        if (Random.value < 0.3f)
+                        {
+                            Board.Tiles[np.x, np.y] = TileType.Stone;
+                            Board.TileHP[np.x, np.y] = 2;
+                            Debug.Log($"[GameManager] Contagion transforme {np} en pierre");
+                            return;
+                        }
                     }
                 }
             }
+        }
 
-            Debug.Log($"[GameManager] Boss à {pos} attaque pour {damage} dégâts");
+        private void EatSpecialTile(MonsterEntity monster)
+        {
+            // Mange une tuile spéciale adjacente
+            foreach (var cell in monster.OccupiedCells)
+            {
+                var dirs = new[] { Vector2Int.up, Vector2Int.down, Vector2Int.left, Vector2Int.right };
+                foreach (var dir in dirs)
+                {
+                    var np = cell + dir;
+                    if (Board.IsValidPosition(np) && TileColors.IsSpecial(Board.Tiles[np.x, np.y]))
+                    {
+                        Board.Tiles[np.x, np.y] = TileType.Empty;
+                        Debug.Log($"[GameManager] Gloutonnerie mange la spéciale à {np}");
+                        return;
+                    }
+                }
+            }
+        }
+
+        private void BlockColumn(MonsterEntity monster)
+        {
+            // Bloque une colonne aléatoire
+            int column = Random.Range(0, Board.Width);
+            for (int y = 0; y < Board.Height; y++)
+            {
+                if (Board.Tiles[column, y] == TileType.Empty)
+                {
+                    Board.Tiles[column, y] = TileType.Barrier;
+                    Debug.Log($"[GameManager] Entrave bloque la colonne {column}");
+                    break;
+                }
+            }
+        }
+
+        private void ApplyMalediction(MonsterEntity monster)
+        {
+            // Réduit les dégâts du prochain match (à implémenter avec un debuff)
+            Debug.Log($"[GameManager] Malédiction appliquée par {monster.Kind}");
+        }
+
+        private void StealMove(MonsterEntity monster)
+        {
+            // Vole un coup au joueur
+            MovesLeft = Mathf.Max(0, MovesLeft - 1);
+            OnMovesChanged?.Invoke(MovesLeft);
+            Debug.Log($"[GameManager] Sanglot vole 1 coup (reste {MovesLeft})");
+        }
+
+        private void AreaAttack(MonsterEntity boss)
+        {
+            // Attaque en zone : détruit des gemmes autour du boss
+            foreach (var cell in boss.OccupiedCells)
+            {
+                var dirs = new[] { Vector2Int.up, Vector2Int.down, Vector2Int.left, Vector2Int.right };
+                foreach (var dir in dirs)
+                {
+                    var np = cell + dir;
+                    if (Board.IsValidPosition(np) && TileColors.IsGem(Board.Tiles[np.x, np.y]))
+                    {
+                        Board.Tiles[np.x, np.y] = TileType.Empty;
+                    }
+                }
+            }
+            Debug.Log($"[GameManager] Attaque en zone du boss");
+        }
+
+        private void HealMonsters(MonsterEntity boss)
+        {
+            // Soigne les autres monstres
+            foreach (var monster in Board.Monsters)
+            {
+                if (monster != boss && monster.IsAlive)
+                {
+                    monster.HP = Mathf.Min(monster.MaxHP, monster.HP + 2);
+                }
+            }
+            Debug.Log($"[GameManager] Boss soigne les monstres");
+        }
+
+        private void SummonMinions(MonsterEntity boss)
+        {
+            // Invoque des petits monstres autour du boss
+            int summoned = 0;
+            foreach (var cell in boss.OccupiedCells)
+            {
+                var dirs = new[] { Vector2Int.up, Vector2Int.down, Vector2Int.left, Vector2Int.right };
+                foreach (var dir in dirs)
+                {
+                    var np = cell + dir;
+                    if (Board.IsValidPosition(np) && Board.Tiles[np.x, np.y] == TileType.Empty)
+                    {
+                        Board.Tiles[np.x, np.y] = TileType.Monster;
+                        Board.TileHP[np.x, np.y] = 3;
+                        summoned++;
+                        if (summoned >= 2) return;
+                    }
+                }
+            }
+            Debug.Log($"[GameManager] Boss invoque {summoned} monstres");
         }
     }
 

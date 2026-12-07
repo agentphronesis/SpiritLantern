@@ -68,6 +68,19 @@ namespace SpiritLantern.Data
         public int Y;
         public int HP = 10;
         public MonsterKind Kind = MonsterKind.Contagion;
+        public MonsterSize Size = MonsterSize.Size1x1;
+    }
+
+    /// <summary>Taille d'un monstre sur le plateau (en cases).</summary>
+    public enum MonsterSize
+    {
+        Size1x1 = 1,    // Petit monstre : 1 case
+        Size2x2 = 2,    // Moyen monstre : 4 cases (2x2)
+        Size3x3 = 3,    // Gros monstre : 9 cases (3x3)
+        Size2x1 = 4,    // Large : 2 cases horizontales
+        Size1x2 = 5,    // Haut : 2 cases verticales
+        Size3x1 = 6,    // Très large : 3 cases horizontales
+        Size1x3 = 7     // Très haut : 3 cases verticales
     }
 
     public enum MonsterKind

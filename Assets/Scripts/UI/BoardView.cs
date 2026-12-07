@@ -10,9 +10,10 @@ namespace SpiritLantern.UI
     /// </summary>
     public class BoardView : MonoBehaviour
     {
-        [Header("Configuration")]
-        public float TileSize = 1.0f;
-        public Vector2 BoardOffset = new Vector2(-3.5f, -3.5f);
+        [Header("Configuration Portrait")]
+        public float TileSize = 0.8f; // Plus petit pour téléphone portrait
+        public Vector2 BoardOffset = new Vector2(-2.8f, -2.8f); // Ajusté pour 8x8
+        public float BoardScale = 0.8f; // Échelle globale pour petit écran
 
         [Header("Prefabs")]
         public GameObject TilePrefab;
@@ -31,10 +32,17 @@ namespace SpiritLantern.UI
         public Sprite IceSprite;
         public Sprite StoneSprite;
 
+        [Header("Monstres Multi-cases")]
+        public Sprite MonsterSmallSprite;   // 1x1
+        public Sprite MonsterMediumSprite;  // 2x2
+        public Sprite MonsterLargeSprite;   // 3x3
+        public Sprite MonsterWideSprite;    // 2x1 ou 3x1
+        public Sprite MonsterTallSprite;    // 1x2 ou 1x3
+
         [Header("Animations")]
-        public float SwapDuration = 0.2f;
-        public float FallDuration = 0.3f;
-        public float MatchFlashDuration = 0.15f;
+        public float SwapDuration = 0.15f; // Plus rapide pour mobile
+        public float FallDuration = 0.25f;
+        public float MatchFlashDuration = 0.12f;
 
         private GameObject[,] _tileObjects;
         private Board _board;
@@ -57,7 +65,48 @@ namespace SpiritLantern.UI
             _camera = Camera.main;
             _tileObjects = new GameObject[_board.Width, _board.Height];
 
+            // Configure la caméra pour le mode portrait téléphone
+            SetupPortraitCamera();
+
             CreateBoardVisuals();
+        }
+
+        private void SetupPortraitCamera()
+        {
+            if (_camera == null)
+                _camera = Camera.main;
+
+            if (_camera == null)
+                return;
+
+            // Mode portrait : résolution de référence 1080x1920 (téléphone typique)
+            // On ajuste l'orthographicSize pour que le plateau 8x8 tienne dans l'écran
+            float boardWidth = _board.Width * TileSize;
+            float boardHeight = _board.Height * TileSize;
+
+            // Aspect ratio portrait : 9:16 (0.5625)
+            float aspectRatio = 9f / 16f;
+
+            // Calcule l'orthographicSize pour que le plateau tienne en largeur
+            // La largeur visible = orthographicSize * 2 * aspectRatio
+            // On veut boardWidth <= orthographicSize * 2 * aspectRatio * 0.9 (marge)
+            float requiredSize = boardWidth / (2f * aspectRatio * 0.9f);
+
+            // On veut aussi que la hauteur tienne : boardHeight <= orthographicSize * 2 * 0.9
+            float requiredSizeHeight = boardHeight / (2f * 0.9f);
+
+            _camera.orthographicSize = Mathf.Max(requiredSize, requiredSizeHeight);
+            _camera.orthographic = true;
+
+            // Centre la caméra sur le plateau
+            float centerX = BoardOffset.x + (_board.Width - 1) * TileSize / 2f;
+            float centerY = BoardOffset.y + (_board.Height - 1) * TileSize / 2f;
+            _camera.transform.position = new Vector3(centerX, centerY, -10f);
+
+            // Fond sombre pour un contraste AAA
+            _camera.backgroundColor = new Color(0.1f, 0.05f, 0.15f); // Violet foncé (ambiance esprit)
+
+            Debug.Log($"[BoardView] Caméra portrait configurée : size={_camera.orthographicSize}, aspect={aspectRatio}");
         }
 
         private void CreateBoardVisuals()
@@ -78,13 +127,20 @@ namespace SpiritLantern.UI
 
             GameObject tileObj;
 
-            if (tileType == TileType.Monster)
+            if (tileType == TileType.Monster || tileType == TileType.Boss)
             {
-                tileObj = Instantiate(MonsterPrefab, position, Quaternion.identity, transform);
-            }
-            else if (tileType == TileType.Boss)
-            {
-                tileObj = Instantiate(BossPrefab, position, Quaternion.identity, transform);
+                // Trouve le monstre qui occupe cette case
+                var monster = FindMonsterAt(x, y);
+                if (monster != null && monster.Anchor == new Vector2Int(x, y))
+                {
+                    // Crée un seul objet pour tout le monstre (ancré au coin supérieur gauche)
+                    tileObj = CreateMonsterObject(monster);
+                }
+                else
+                {
+                    // Case secondaire du monstre : pas d'objet (le monstre est déjà affiché)
+                    return;
+                }
             }
             else
             {
@@ -94,8 +150,149 @@ namespace SpiritLantern.UI
                 renderer.color = GetColorForTile(tileType);
             }
 
-            tileObj.name = $"Tile_{x}_{y}";
-            _tileObjects[x, y] = tileObj;
+            if (tileObj != null)
+            {
+                tileObj.name = $"Tile_{x}_{y}";
+                _tileObjects[x, y] = tileObj;
+            }
+        }
+
+        private GameObject CreateMonsterObject(MonsterEntity monster)
+        {
+            var position = GetMonsterWorldPosition(monster);
+            var tileObj = Instantiate(monster.IsBoss ? BossPrefab : MonsterPrefab, position, Quaternion.identity, transform);
+
+            var renderer = tileObj.GetComponent<SpriteRenderer>();
+            if (renderer != null)
+            {
+                renderer.sprite = GetMonsterSprite(monster);
+                renderer.color = monster.IsBoss ? Color.red : Color.white;
+
+                // Ajuste la taille du sprite selon la taille du monstre
+                AdjustMonsterSpriteSize(tileObj, monster);
+            }
+
+            // Ajoute une barre de PV au-dessus du monstre
+            CreateMonsterHPBar(tileObj, monster);
+
+            return tileObj;
+        }
+
+        private Vector3 GetMonsterWorldPosition(MonsterEntity monster)
+        {
+            // Centre du monstre selon sa taille
+            float centerX = monster.Anchor.x + (GetMonsterWidth(monster.Size) - 1) / 2f;
+            float centerY = monster.Anchor.y + (GetMonsterHeight(monster.Size) - 1) / 2f;
+
+            return new Vector3(
+                BoardOffset.x + centerX * TileSize,
+                BoardOffset.y + centerY * TileSize,
+                0
+            );
+        }
+
+        private int GetMonsterWidth(MonsterSize size)
+        {
+            return size switch
+            {
+                MonsterSize.Size1x1 => 1,
+                MonsterSize.Size2x2 => 2,
+                MonsterSize.Size3x3 => 3,
+                MonsterSize.Size2x1 => 2,
+                MonsterSize.Size1x2 => 1,
+                MonsterSize.Size3x1 => 3,
+                MonsterSize.Size1x3 => 1,
+                _ => 1
+            };
+        }
+
+        private int GetMonsterHeight(MonsterSize size)
+        {
+            return size switch
+            {
+                MonsterSize.Size1x1 => 1,
+                MonsterSize.Size2x2 => 2,
+                MonsterSize.Size3x3 => 3,
+                MonsterSize.Size2x1 => 1,
+                MonsterSize.Size1x2 => 2,
+                MonsterSize.Size3x1 => 1,
+                MonsterSize.Size1x3 => 3,
+                _ => 1
+            };
+        }
+
+        private Sprite GetMonsterSprite(MonsterEntity monster)
+        {
+            if (monster.IsBoss)
+                return MonsterLargeSprite;
+
+            return monster.Size switch
+            {
+                MonsterSize.Size1x1 => MonsterSmallSprite,
+                MonsterSize.Size2x2 => MonsterMediumSprite,
+                MonsterSize.Size3x3 => MonsterLargeSprite,
+                MonsterSize.Size2x1 or MonsterSize.Size3x1 => MonsterWideSprite,
+                MonsterSize.Size1x2 or MonsterSize.Size1x3 => MonsterTallSprite,
+                _ => MonsterSmallSprite
+            };
+        }
+
+        private void AdjustMonsterSpriteSize(GameObject obj, MonsterEntity monster)
+        {
+            var renderer = obj.GetComponent<SpriteRenderer>();
+            if (renderer == null || renderer.sprite == null)
+                return;
+
+            // Calcule l'échelle nécessaire pour couvrir toutes les cases
+            float width = GetMonsterWidth(monster.Size) * TileSize;
+            float height = GetMonsterHeight(monster.Size) * TileSize;
+
+            float spriteWidth = renderer.sprite.bounds.size.x;
+            float spriteHeight = renderer.sprite.bounds.size.y;
+
+            obj.transform.localScale = new Vector3(
+                width / spriteWidth * 0.9f, // 90% pour laisser une marge
+                height / spriteHeight * 0.9f,
+                1f
+            );
+        }
+
+        private void CreateMonsterHPBar(GameObject parent, MonsterEntity monster)
+        {
+            // Crée une barre de PV simple au-dessus du monstre
+            var hpBarGo = new GameObject("HPBar");
+            hpBarGo.transform.SetParent(parent.transform, false);
+
+            float yOffset = GetMonsterHeight(monster.Size) * TileSize * 0.5f + 0.1f;
+            hpBarGo.transform.localPosition = new Vector3(0, yOffset, -0.1f);
+
+            // Fond de la barre (rouge foncé)
+            var bg = new GameObject("Background");
+            bg.transform.SetParent(hpBarGo.transform, false);
+            var bgRenderer = bg.AddComponent<SpriteRenderer>();
+            bgRenderer.sprite = null; // Rectangle simple
+            bgRenderer.color = new Color(0.3f, 0f, 0f, 0.8f);
+            bg.transform.localScale = new Vector3(TileSize * 0.8f, 0.05f, 1f);
+
+            // Barre de PV (vert)
+            var fill = new GameObject("Fill");
+            fill.transform.SetParent(hpBarGo.transform, false);
+            var fillRenderer = fill.AddComponent<SpriteRenderer>();
+            fillRenderer.sprite = null;
+            fillRenderer.color = Color.green;
+            fill.transform.localScale = new Vector3(TileSize * 0.8f * monster.HPPercent, 0.05f, 1f);
+            fill.transform.localPosition = new Vector3(-TileSize * 0.4f * (1f - monster.HPPercent), 0, -0.01f);
+        }
+
+        private MonsterEntity FindMonsterAt(int x, int y)
+        {
+            var pos = new Vector2Int(x, y);
+            foreach (var monster in _board.Monsters)
+            {
+                if (monster.ContainsCell(pos))
+                    return monster;
+            }
+            return null;
         }
 
         private Vector3 GetWorldPosition(int x, int y)

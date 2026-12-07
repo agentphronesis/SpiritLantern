@@ -60,10 +60,20 @@ namespace SpiritLantern.Core
             SaveSprite(SpriteGenerator.CreateLineSprite(Color.white, false), "LineV");
             SaveSprite(SpriteGenerator.CreateBombSprite(Color.red), "Bomb");
             SaveSprite(SpriteGenerator.CreateBombSprite(Color.magenta), "ColorBomb");
-            SaveSprite(SpriteGenerator.CreateMonsterSprite(Color.green), "Monster");
-            SaveSprite(SpriteGenerator.CreateBossSprite(Color.red), "Boss");
             SaveSprite(SpriteGenerator.CreateBarrierSprite(), "Barrier");
             SaveSprite(SpriteGenerator.CreateStarSprite(Color.yellow), "Star");
+
+            // Génère les sprites de monstres de différentes tailles
+            SaveSprite(SpriteGenerator.CreateMonsterSprite(Color.green, 64, 1, 1), "Monster_1x1");
+            SaveSprite(SpriteGenerator.CreateMonsterSprite(Color.green, 64, 2, 2), "Monster_2x2");
+            SaveSprite(SpriteGenerator.CreateMonsterSprite(Color.green, 64, 3, 3), "Monster_3x3");
+            SaveSprite(SpriteGenerator.CreateMonsterSprite(Color.green, 64, 2, 1), "Monster_2x1");
+            SaveSprite(SpriteGenerator.CreateMonsterSprite(Color.green, 64, 1, 2), "Monster_1x2");
+            SaveSprite(SpriteGenerator.CreateMonsterSprite(Color.green, 64, 3, 1), "Monster_3x1");
+            SaveSprite(SpriteGenerator.CreateMonsterSprite(Color.green, 64, 1, 3), "Monster_1x3");
+
+            // Boss (3x3)
+            SaveSprite(SpriteGenerator.CreateBossSprite(Color.red), "Boss_3x3");
 
             Debug.Log("[SceneInitializer] Sprites générés");
         }

@@ -43,7 +43,7 @@ ScriptsOnlyBuild:
   scriptHashData:
   - hash:
       serializedVersion: 2
-      Hash: 518a9b08917fbe8b441d91abdabf634d
+      Hash: 7f9e9aa86accf1309d08bbf07cf9d16c
     assemblyName: Assembly-CSharp
     namespaceName: SpiritLantern.Core
     className: GameManager
@@ -67,7 +67,7 @@ ScriptsOnlyBuild:
     className: EventTrigger
   - hash:
       serializedVersion: 2
-      Hash: c43e0707adcf2fb1d87f8a17fc6e4b62
+      Hash: 48e22968d9c06c015324543ec3337261
     assemblyName: Assembly-CSharp
     namespaceName: SpiritLantern.UI
     className: BoardView
@@ -271,7 +271,7 @@ ScriptsOnlyBuild:
     className: StandaloneInputModule
   - hash:
       serializedVersion: 2
-      Hash: 2828ac5109d6ade3f2db7bf84caac836
+      Hash: 8ea60599a2d6ce16d4ba3a0c505244a8
     assemblyName: Assembly-CSharp
     namespaceName: SpiritLantern.Core
     className: LevelManager

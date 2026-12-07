@@ -142,7 +142,7 @@ namespace SpiritLantern.Utils
         /// <summary>
         /// Crée un sprite de monstre.
         /// </summary>
-        public static Sprite CreateMonsterSprite(Color color, int size = 64)
+        public static Sprite CreateMonsterSprite(Color color, int size = 64, int width = 1, int height = 1)
         {
             var texture = new Texture2D(size, size, TextureFormat.RGBA32, false);
             texture.filterMode = FilterMode.Point;

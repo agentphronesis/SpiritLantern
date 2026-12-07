@@ -142,11 +142,22 @@ namespace SpiritLantern.Core
                     X = Random.Range(0, 8),
                     Y = Random.Range(0, 8),
                     HP = 5 + level / 2,
-                    Kind = GetMonsterKind(level, i)
+                    Kind = GetMonsterKind(level, i),
+                    Size = GetMonsterSize(level, i)
                 });
             }
 
             return monsters;
+        }
+
+        private MonsterSize GetMonsterSize(int level, int index)
+        {
+            // Petits monstres au début, plus gros plus tard
+            if (level < 10) return MonsterSize.Size1x1;
+            if (level < 20) return index % 2 == 0 ? MonsterSize.Size1x1 : MonsterSize.Size2x1;
+            if (level < 30) return (MonsterSize)(index % 4 + 1); // 1x1, 2x2, 3x3, 2x1
+            if (level < 50) return (MonsterSize)(index % 5 + 1); // + 1x2
+            return (MonsterSize)(index % 7 + 1); // Toutes les tailles
         }
 
         private MonsterKind GetMonsterKind(int level, int index)

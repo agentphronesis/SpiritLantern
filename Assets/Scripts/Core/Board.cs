@@ -141,23 +141,133 @@ namespace SpiritLantern.Core
 
         private void SpawnMonsters()
         {
+            Monsters = new List<MonsterEntity>();
+
             foreach (var spawn in _levelData.Monsters)
             {
                 if (spawn.X >= 0 && spawn.X < Width && spawn.Y >= 0 && spawn.Y < Height)
                 {
-                    Tiles[spawn.X, spawn.Y] = TileType.Monster;
-                    TileHP[spawn.X, spawn.Y] = spawn.HP;
+                    var monster = new MonsterEntity
+                    {
+                        Id = spawn.MonsterId,
+                        Kind = spawn.Kind,
+                        Size = spawn.Size,
+                        HP = spawn.HP,
+                        MaxHP = spawn.HP,
+                        Anchor = new Vector2Int(spawn.X, spawn.Y)
+                    };
+
+                    // Calcule les cases occupées selon la taille
+                    monster.OccupiedCells = GetOccupiedCells(spawn.X, spawn.Y, spawn.Size);
+
+                    // Vérifie que toutes les cases sont libres
+                    bool canPlace = true;
+                    foreach (var cell in monster.OccupiedCells)
+                    {
+                        if (!IsValidPosition(cell) || Tiles[cell.x, cell.y] != TileType.Empty)
+                        {
+                            canPlace = false;
+                            break;
+                        }
+                    }
+
+                    if (canPlace)
+                    {
+                        // Place le monstre sur toutes ses cases
+                        foreach (var cell in monster.OccupiedCells)
+                        {
+                            Tiles[cell.x, cell.y] = TileType.Monster;
+                            TileHP[cell.x, cell.y] = spawn.HP;
+                        }
+
+                        Monsters.Add(monster);
+                    }
                 }
             }
 
             if (_levelData.IsBossLevel)
             {
-                // Place le boss au centre
-                int bx = Width / 2, by = Height / 2;
-                Tiles[bx, by] = TileType.Boss;
-                TileHP[bx, by] = _levelData.BossHP;
+                // Place le boss au centre (3x3)
+                int bx = Width / 2 - 1, by = Height / 2 - 1;
+                var boss = new MonsterEntity
+                {
+                    Id = "boss",
+                    Kind = MonsterKind.MorPhi,
+                    Size = MonsterSize.Size3x3,
+                    HP = _levelData.BossHP,
+                    MaxHP = _levelData.BossHP,
+                    Anchor = new Vector2Int(bx, by),
+                    IsBoss = true
+                };
+
+                boss.OccupiedCells = GetOccupiedCells(bx, by, MonsterSize.Size3x3);
+
+                foreach (var cell in boss.OccupiedCells)
+                {
+                    if (IsValidPosition(cell))
+                    {
+                        Tiles[cell.x, cell.y] = TileType.Boss;
+                        TileHP[cell.x, cell.y] = _levelData.BossHP;
+                    }
+                }
+
+                Monsters.Add(boss);
             }
         }
+
+        /// <summary>
+        /// Retourne les cases occupées par un monstre selon sa taille.
+        /// </summary>
+        private List<Vector2Int> GetOccupiedCells(int x, int y, MonsterSize size)
+        {
+            var cells = new List<Vector2Int>();
+
+            switch (size)
+            {
+                case MonsterSize.Size1x1:
+                    cells.Add(new Vector2Int(x, y));
+                    break;
+
+                case MonsterSize.Size2x2:
+                    for (int dx = 0; dx < 2; dx++)
+                        for (int dy = 0; dy < 2; dy++)
+                            cells.Add(new Vector2Int(x + dx, y + dy));
+                    break;
+
+                case MonsterSize.Size3x3:
+                    for (int dx = 0; dx < 3; dx++)
+                        for (int dy = 0; dy < 3; dy++)
+                            cells.Add(new Vector2Int(x + dx, y + dy));
+                    break;
+
+                case MonsterSize.Size2x1:
+                    for (int dx = 0; dx < 2; dx++)
+                        cells.Add(new Vector2Int(x + dx, y));
+                    break;
+
+                case MonsterSize.Size1x2:
+                    for (int dy = 0; dy < 2; dy++)
+                        cells.Add(new Vector2Int(x, y + dy));
+                    break;
+
+                case MonsterSize.Size3x1:
+                    for (int dx = 0; dx < 3; dx++)
+                        cells.Add(new Vector2Int(x + dx, y));
+                    break;
+
+                case MonsterSize.Size1x3:
+                    for (int dy = 0; dy < 3; dy++)
+                        cells.Add(new Vector2Int(x, y + dy));
+                    break;
+            }
+
+            return cells;
+        }
+
+        /// <summary>
+        /// Liste des monstres sur le plateau.
+        /// </summary>
+        public List<MonsterEntity> Monsters { get; private set; }
 
         /// <summary>
         /// Tente un swap entre deux cases adjacentes.
@@ -606,5 +716,40 @@ namespace SpiritLantern.Core
         public List<Vector2Int> AffectedTiles = new List<Vector2Int>();
         public Dictionary<Vector2Int, TileType> SpecialTilesToCreate = new Dictionary<Vector2Int, TileType>();
         public Dictionary<Vector2Int, int> MonsterDamage = new Dictionary<Vector2Int, int>();
+    }
+
+    /// <summary>
+    /// Entité monstre sur le plateau (peut occuper plusieurs cases).
+    /// </summary>
+    public class MonsterEntity
+    {
+        public string Id;
+        public MonsterKind Kind;
+        public MonsterSize Size;
+        public int HP;
+        public int MaxHP;
+        public Vector2Int Anchor; // Position d'ancrage (coin supérieur gauche)
+        public List<Vector2Int> OccupiedCells = new List<Vector2Int>();
+        public bool IsBoss;
+        public bool IsAlive => HP > 0;
+
+        /// <summary>
+        /// Vérifie si une case appartient à ce monstre.
+        /// </summary>
+        public bool ContainsCell(Vector2Int cell) => OccupiedCells.Contains(cell);
+
+        /// <summary>
+        /// Applique des dégâts au monstre.
+        /// </summary>
+        public bool TakeDamage(int damage)
+        {
+            HP = Mathf.Max(0, HP - damage);
+            return HP <= 0;
+        }
+
+        /// <summary>
+        /// Retourne le pourcentage de PV restants.
+        /// </summary>
+        public float HPPercent => (float)HP / MaxHP;
     }
 }

@@ -110,8 +110,9 @@ namespace SpiritLantern.Core
             worldPos.z = 0;
 
             // Convertit la position monde en coordonnées de grille
-            float tileSize = 1.0f; // Doit correspondre à BoardView.TileSize
-            Vector2 boardOffset = new Vector2(-3.5f, -3.5f); // Doit correspondre à BoardView.BoardOffset
+            // Doit correspondre à BoardView.TileSize et BoardOffset
+            float tileSize = 0.8f; // Mode portrait
+            Vector2 boardOffset = new Vector2(-2.8f, -2.8f); // Mode portrait
 
             int x = Mathf.RoundToInt((worldPos.x - boardOffset.x) / tileSize);
             int y = Mathf.RoundToInt((worldPos.y - boardOffset.y) / tileSize);

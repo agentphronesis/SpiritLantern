@@ -30,6 +30,7 @@ namespace SpiritLantern.Core
             TestSwapValidation();
             TestSpecialTiles();
             TestMonsterDamage();
+            TestMonsterSizes();
             TestComboLimitation();
             TestLevelGeneration();
             TestPlayerProgression();
@@ -160,6 +161,41 @@ namespace SpiritLantern.Core
                 var killed = board.DamageMonsters(results[0].MonsterDamage);
                 Log($"Monstres tués : {killed.Count}");
             }
+        }
+
+        private void TestMonsterSizes()
+        {
+            Log("Test: Tailles de monstres");
+
+            var level = new LevelData { Width = 8, Height = 8 };
+            level.Monsters.Add(new MonsterSpawn { X = 0, Y = 0, HP = 5, Kind = MonsterKind.Contagion, Size = MonsterSize.Size1x1 });
+            level.Monsters.Add(new MonsterSpawn { X = 2, Y = 2, HP = 10, Kind = MonsterKind.Gloutonnerie, Size = MonsterSize.Size2x2 });
+            level.Monsters.Add(new MonsterSpawn { X = 5, Y = 5, HP = 15, Kind = MonsterKind.Entrave, Size = MonsterSize.Size3x3 });
+
+            var board = new Board(level, seed: 42);
+
+            Assert(board.Monsters.Count == 3, "3 monstres spawnés");
+
+            // Vérifie le 1x1
+            var small = board.Monsters.Find(m => m.Size == MonsterSize.Size1x1);
+            Assert(small != null, "Petit monstre trouvé");
+            Assert(small.OccupiedCells.Count == 1, "1 case occupée");
+
+            // Vérifie le 2x2
+            var medium = board.Monsters.Find(m => m.Size == MonsterSize.Size2x2);
+            Assert(medium != null, "Moyen monstre trouvé");
+            Assert(medium.OccupiedCells.Count == 4, "4 cases occupées");
+
+            // Vérifie le 3x3
+            var large = board.Monsters.Find(m => m.Size == MonsterSize.Size3x3);
+            Assert(large != null, "Gros monstre trouvé");
+            Assert(large.OccupiedCells.Count == 9, "9 cases occupées");
+
+            // Vérifie que les cases sont bien marquées
+            Assert(board.Tiles[0, 0] == TileType.Monster, "Case 1x1 marquée");
+            Assert(board.Tiles[2, 2] == TileType.Monster, "Case 2x2 marquée");
+            Assert(board.Tiles[5, 5] == TileType.Monster, "Case 3x3 marquée");
+            Assert(board.Tiles[6, 6] == TileType.Monster, "Case 3x3 (2) marquée");
         }
 
         private void TestComboLimitation()
