@@ -85,13 +85,35 @@ namespace SpiritLantern.Data
 
     public enum MonsterKind
     {
+        // Monstres de base (1x1)
         Contagion,      // Propage des malus
         Gloutonnerie,   // Mange les tuiles spéciales
         Entrave,        // Bloque une colonne
         Malediction,    // Réduit les dégâts
         Sanglot,        // Vole des coups
+        
+        // Nouveaux monstres
+        Venin,          // Empoisonne : dégâts sur la durée
+        Gel,            // Gèle une ligne ou colonne
+        Mirage,         // Crée des leurres (fausses gemmes)
+        Voleur,         // Vole de l'or ou des items
+        Berserker,      // Attaque plus fort quand ses PV sont bas
+        Soigneur,       // Soigne les autres monstres
+        Invocateur,     // Invoque des petits monstres
+        Parasite,       // Se multiplie si non tué rapidement
+        Fossoyeur,      // Transforme les gemmes en pierre
+        Tempete,        // Attaque en croix (ligne + colonne)
+        
+        // Boss thaï (3x3)
         MorPhi,         // Boss thaï : fantôme
         KhruBa,         // Boss thaï : moine
-        MhoPhee         // Boss thaï : esprit
+        MhoPhee,        // Boss thaï : esprit
+        
+        // Nouveaux boss
+        Naga,           // Boss serpent : attaque en ligne
+        Garuda,         // Boss oiseau : attaque en zone
+        Yaksha,         // Boss géant : très résistant
+        Preta,          // Boss affamé : vole les coups et l'or
+        Asura           // Boss démon : attaque en chaîne
     }
 }

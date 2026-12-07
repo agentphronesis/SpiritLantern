@@ -29,6 +29,60 @@ namespace SpiritLantern.UI
             CreateAllUI();
         }
 
+        private void Start()
+        {
+            // Abonne aux événements du TutorialManager
+            if (TutorialManager.Instance != null)
+            {
+                TutorialManager.Instance.OnTutorialShown += ShowTutorial;
+                TutorialManager.Instance.OnTutorialDismissed += HideTutorial;
+            }
+        }
+
+        private void ShowTutorial(string mechanicId)
+        {
+            var tutorialPanel = MainCanvas.transform.Find("TutorialPanel");
+            if (tutorialPanel == null)
+                return;
+
+            var content = TutorialManager.Instance.GetTutorialContent(mechanicId);
+            if (content == null)
+                return;
+
+            // Met à jour le titre et la description
+            var title = tutorialPanel.Find("TutorialTitle").GetComponent<UnityEngine.UI.Text>();
+            var description = tutorialPanel.Find("TutorialDescription").GetComponent<UnityEngine.UI.Text>();
+
+            if (title != null)
+                title.text = content.Title;
+
+            if (description != null)
+                description.text = content.Description;
+
+            // Affiche le panel
+            tutorialPanel.gameObject.SetActive(true);
+
+            // Cache le panel après la durée spécifiée
+            if (content.Duration > 0)
+            {
+                Invoke(nameof(HideTutorial), content.Duration);
+            }
+        }
+
+        private void HideTutorial(string mechanicId)
+        {
+            var tutorialPanel = MainCanvas.transform.Find("TutorialPanel");
+            if (tutorialPanel != null)
+            {
+                tutorialPanel.gameObject.SetActive(false);
+            }
+        }
+
+        private void HideTutorial()
+        {
+            HideTutorial(null);
+        }
+
         private void CreateMainCanvas()
         {
             var canvasGo = new GameObject("MainCanvas");
@@ -71,8 +125,58 @@ namespace SpiritLantern.UI
             CreateMenuPanel();
             CreateLevelCompletePanel();
             CreateLevelFailedPanel();
+            CreateTutorialPanel();
 
             Debug.Log("[PortraitUIGenerator] UI portrait créée");
+        }
+
+        private void CreateTutorialPanel()
+        {
+            var tutorialPanel = CreatePanel("TutorialPanel", MainCanvas.transform);
+            tutorialPanel.SetActive(false);
+
+            var rect = tutorialPanel.GetComponent<RectTransform>();
+            rect.anchorMin = Vector2.zero;
+            rect.anchorMax = Vector2.one;
+            rect.anchoredPosition = Vector2.zero;
+            rect.sizeDelta = Vector2.zero;
+
+            // Fond semi-transparent
+            var bg = tutorialPanel.AddComponent<Image>();
+            bg.color = new Color(0, 0, 0, 0.85f);
+
+            // Titre du tutoriel
+            var title = CreateText("TutorialTitle", tutorialPanel.transform, "TUTORIEL", 64, TextAnchor.MiddleCenter);
+            var titleRect = title.GetComponent<RectTransform>();
+            titleRect.anchorMin = new Vector2(0, 0.7f);
+            titleRect.anchorMax = new Vector2(1, 0.85f);
+            titleRect.anchoredPosition = Vector2.zero;
+            titleRect.sizeDelta = Vector2.zero;
+
+            // Description du tutoriel
+            var description = CreateText("TutorialDescription", tutorialPanel.transform, "Description du tutoriel", 36, TextAnchor.MiddleCenter);
+            var descRect = description.GetComponent<RectTransform>();
+            descRect.anchorMin = new Vector2(0.1f, 0.4f);
+            descRect.anchorMax = new Vector2(0.9f, 0.65f);
+            descRect.anchoredPosition = Vector2.zero;
+            descRect.sizeDelta = Vector2.zero;
+
+            // Bouton pour fermer
+            var closeButton = CreateButton("TutorialCloseButton", tutorialPanel.transform, "TOUCHEZ POUR FERMER", 0);
+            var closeRect = closeButton.GetComponent<RectTransform>();
+            closeRect.anchorMin = new Vector2(0.25f, 0.2f);
+            closeRect.anchorMax = new Vector2(0.75f, 0.3f);
+            closeRect.anchoredPosition = Vector2.zero;
+            closeRect.sizeDelta = Vector2.zero;
+            closeButton.onClick.AddListener(OnTutorialCloseButtonClicked);
+        }
+
+        private void OnTutorialCloseButtonClicked()
+        {
+            if (TutorialManager.Instance != null)
+            {
+                TutorialManager.Instance.DismissTutorial();
+            }
         }
 
         private void CreateHUDPanel()

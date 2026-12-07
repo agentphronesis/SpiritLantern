@@ -447,6 +447,7 @@
 "Assets/Scripts/Core/LevelManager.cs"
 "Assets/Scripts/Core/SceneInitializer.cs"
 "Assets/Scripts/Core/TestRunner.cs"
+"Assets/Scripts/Core/TutorialManager.cs"
 "Assets/Scripts/Data/LevelData.cs"
 "Assets/Scripts/Data/TileType.cs"
 "Assets/Scripts/UI/BoardView.cs"

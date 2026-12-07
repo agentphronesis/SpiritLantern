@@ -203,6 +203,12 @@ namespace SpiritLantern.Core
             CurrentLevelIndex = levelIndex;
             var level = Levels[levelIndex];
 
+            // Vérifie les mécaniques du niveau et affiche les tutoriels appropriés
+            if (TutorialManager.Instance != null)
+            {
+                TutorialManager.Instance.CheckLevelMechanics(level);
+            }
+
             GameManager.Instance.StartLevel(level);
         }
 

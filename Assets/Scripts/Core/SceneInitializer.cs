@@ -108,6 +108,13 @@ namespace SpiritLantern.Core
                 go.AddComponent<AudioManager>();
             }
 
+            // TutorialManager
+            if (TutorialManager.Instance == null)
+            {
+                var go = new GameObject("TutorialManager");
+                go.AddComponent<TutorialManager>();
+            }
+
             // InputController
             var inputGo = new GameObject("InputController");
             inputGo.AddComponent<InputController>();
