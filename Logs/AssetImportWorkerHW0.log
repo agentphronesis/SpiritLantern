@@ -8,7 +8,7 @@ Kernel version:          7.3.6-11-omarchy
 Architecture:            x86_64
 Window Protocol:         Wayland (XWayland)
 Available memory:        7834 MB
-Date:                    2026-12-07T15:36:58Z
+Date:                    2026-12-07T15:44:29Z
 Selected window backend: (null) 
 Desktop is 2880 x 1800 @ 60 Hz
 Initialize udev device monitor.
@@ -25,9 +25,9 @@ AssetImportWorkerHW0
 -logFile
 Logs/AssetImportWorkerHW0.log
 -srvPort
-34601
+41713
 -parentPid
-68541
+71201
 -analyticsCloudUserId
 anonymous
 -analyticsLocalProjectId
@@ -85,17 +85,16 @@ Successfully changed project path to: /home/phronesis/SpiritLantern
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [140705721699072]  Target information:
+Player connection [139877711887104]  Target information:
 
-Player connection [140705721699072]  * "[IP] 192.168.1.107 [Port] 0 [Flags] 2 [Guid] 3647923910 [EditorId] 3647923910 [Version] 1048832 [Id] LinuxEditor(16,192.168.1.107) [Debug] 1 [PackageName] LinuxEditor [ProjectName] Editor" 
+Player connection [139877711887104]  * "[IP] 192.168.1.107 [Port] 0 [Flags] 2 [Guid] 2990223786 [EditorId] 2990223786 [Version] 1048832 [Id] LinuxEditor(16,192.168.1.107) [Debug] 1 [PackageName] LinuxEditor [ProjectName] Editor" 
 
-Player connection [140705721699072] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [140705721699072] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [139877711887104] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [139877711887104] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 3
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
 [Physics::Module] Id: 0xdecafbad
-Library Redirect Path: Library/
 Initialising UDS system complete:
   - System type: Client
   - Resource namespace: 677bdb6d3d66bf9d0c968ff058bc5d07
@@ -105,6 +104,7 @@ Initialising UDS system complete:
   - Hashmap size: 4194304
   - Service connected: true
   - Service working directory: Library/DataStore/
+Library Redirect Path: Library/
 [Physics::Module] Selected backend (deferred post-plugins).
 [Physics::Module] Name: PhysX
 [Physics::Module] Id: 0xf2b8ea05
@@ -155,7 +155,7 @@ GfxDevice: creating device client; kGfxThreadingModeThreaded
 [vulkan] Loaded instance function vkEnumeratePhysicalDevices
 MESA-INTEL: warning: Haswell Vulkan support is incomplete
 [Vulkan init] SelectPhysicalDevice requestedDeviceIndex=-1 xrDevice=(nil)
-[Vulkan init] Physical Device 0x555e177d8770 [0]: "Intel(R) Iris(R) Pro Graphics P5200 (HSW GT3)" deviceType=1 vendorID=8086 deviceID=d26
+[Vulkan init] Physical Device 0x55639fd36880 [0]: "Intel(R) Iris(R) Pro Graphics P5200 (HSW GT3)" deviceType=1 vendorID=8086 deviceID=d26
 Vulkan detection: 2
 [Vulkan init] extensions: count=26
 [Vulkan init] extensions: name=VK_EXT_acquire_drm_display [enabled=0, external=0]
@@ -247,8 +247,8 @@ Vulkan detection: 2
 [vulkan] Loaded instance function vkCmdInsertDebugUtilsLabelEXT
 [Vulkan init] SelectPhysicalDevice requestedDeviceIndex=-1 xrDevice=(nil)
 MESA-INTEL: warning: Haswell Vulkan support is incomplete
-[Vulkan init] Physical Device 0x555e17779fc0 [0]: "Intel(R) Iris(R) Pro Graphics P5200 (HSW GT3)" deviceType=1 vendorID=8086 deviceID=d26
-[Vulkan init] Selected physical device 0x555e17779fc0
+[Vulkan init] Physical Device 0x55639fd30730 [0]: "Intel(R) Iris(R) Pro Graphics P5200 (HSW GT3)" deviceType=1 vendorID=8086 deviceID=d26
+[Vulkan init] Selected physical device 0x55639fd30730
 [Vulkan init] Graphics queue count=1
 [Vulkan init] extensions: count=118
 [Vulkan init] extensions: name=VK_EXT_4444_formats [enabled=1, external=0]
@@ -527,7 +527,7 @@ Mono path[0] = '/home/phronesis/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Managed
 Mono path[1] = '/home/phronesis/Unity/Hub/Editor/6000.6.11f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
 Mono path[2] = '/home/phronesis/Unity/Hub/Editor/6000.6.11f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-linux'
 Mono config path = '/home/phronesis/Unity/Hub/Editor/6000.6.11f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56822
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56499
 CodeReloadManager initialized
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
@@ -535,7 +535,7 @@ Register platform support module: /home/phronesis/Unity/Hub/Editor/6000.6.11f1/E
 Register platform support module: /home/phronesis/Unity/Hub/Editor/6000.6.11f1/Editor/Data/PlaybackEngines/MacStandaloneSupport/UnityEditor.OSXStandalone.Extensions.dll
 Register platform support module: /home/phronesis/Unity/Hub/Editor/6000.6.11f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
 Register platform support module: /home/phronesis/Unity/Hub/Editor/6000.6.11f1/Editor/Data/PlaybackEngines/LinuxStandaloneSupport/UnityEditor.LinuxStandalone.Extensions.dll
-Registered in 0,002245 seconds.
+Registered in 0,002539 seconds.
 Native extension for LinuxStandalone target not found
 Native extension for WindowsStandalone target not found
 Native extension for OSXStandalone target not found
@@ -549,35 +549,36 @@ Package Manager log level set to [2]
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:False
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  0,907 seconds
-Domain Reload Profiling: 1723ms
+- Finished resetting the current domain, in  0,915 seconds
+Domain Reload Profiling: 1777ms
 	BeginReloadAssembly (130ms)
-	RebuildCommonClasses (7ms)
-	RebuildNativeTypeToScriptingClass (18ms)
-	initialDomainReloadingComplete (95ms)
-	LoadAllAssembliesAndSetupDomain (564ms)
-		LoadAssemblies (129ms)
-		TypeCache.Refresh (396ms)
-			TypeCache.ScanAssembly (367ms)
+	RebuildCommonClasses (9ms)
+	RebuildNativeTypeToScriptingClass (21ms)
+	initialDomainReloadingComplete (97ms)
+	LoadAllAssembliesAndSetupDomain (602ms)
+		LoadAssemblies (128ms)
+		TypeCache.Refresh (421ms)
+			TypeCache.ScanAssembly (395ms)
 		AnalyzeDomain (1ms)
-	FinalizeReload (908ms)
+	FinalizeReload (917ms)
 		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
 			InitializePlatformSupportModulesInManaged (7ms)
-			BeforeProcessingInitializeOnLoad (233ms)
-			ProcessInitializeOnLoadAttributes (139ms)
+			BeforeProcessingInitializeOnLoad (234ms)
+			ProcessInitializeOnLoadAttributes (152ms)
 			ProcessInitializeOnLoadMethodAttributes (326ms)
 Initializing Unity extensions:
 [Licensing::Module] Connecting to the Unity Licensing Client...
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-phronesis" at "2026-12-07T15:37:00.307275Z"
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-phronesis" at "2026-12-07T15:44:31.807733Z"
 [SignatureVerifier] Application signature verification not supported on this platform.
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.19.0+4cc3dda
-  Session Id:              a805efb7064d4325aba4da245a4446c6
-  Correlation Id:          3bb5e84b6f32cfbb75587c8e89862bfb
-  External correlation Id: 6056910251715997050
+  Session Id:              88782b458d08476d97c5ea83efa0cc4e
+  Correlation Id:          e3651f6d8e7a3d88969835b666ccd127
+  External correlation Id: 7446614593540312108
   Machine Id:              q4GIQtt/cq2zccLMhDXHz0/a9KY=
 [Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-phronesis" (connect: 0.00s, validation: 0.00s, handshake: 0.00s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-phronesis-notifications" at "2026-12-07T15:37:00.308633Z"
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-phronesis-notifications" at "2026-12-07T15:44:31.808746Z"
 [Licensing::Module] The re-connection attempt was successful.
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
@@ -589,7 +590,6 @@ Initializing Unity extensions:
 Worker process is ready to serve import requests
 Import Worker Mode flag is 0x00
 Begin MonoManager ReloadAssembly
-Editor requested this worker to shutdown with reason: Editor is closing down
 Native extension for LinuxStandalone target not found
 Native extension for WindowsStandalone target not found
 Native extension for OSXStandalone target not found
@@ -598,35 +598,36 @@ Native extension for WebGL target not found
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:False
+Editor requested this worker to shutdown with reason: Editor is closing down
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  0,620 seconds
-Domain Reload Profiling: 1345ms
-	BeginReloadAssembly (274ms)
-		DisableScriptedObjects (18ms)
+- Finished resetting the current domain, in  0,642 seconds
+Domain Reload Profiling: 1363ms
+	BeginReloadAssembly (272ms)
+		DisableScriptedObjects (15ms)
 		CreateAndSetChildDomain (46ms)
 	RebuildCommonClasses (13ms)
 	RebuildNativeTypeToScriptingClass (19ms)
-	initialDomainReloadingComplete (55ms)
-	LoadAllAssembliesAndSetupDomain (363ms)
+	initialDomainReloadingComplete (54ms)
+	LoadAllAssembliesAndSetupDomain (361ms)
 		LoadAssemblies (247ms)
 		TypeCache.Refresh (38ms)
-			TypeCache.ScanAssembly (24ms)
+			TypeCache.ScanAssembly (23ms)
 		AnalyzeDomain (18ms)
 			BuildScriptInfoCaches (14ms)
-	FinalizeReload (622ms)
+	FinalizeReload (643ms)
 		SetupLoadedEditorAssemblies (0ms)
 			InitializePlatformSupportModulesInManaged (4ms)
-			BeforeProcessingInitializeOnLoad (162ms)
-			ProcessInitializeOnLoadAttributes (106ms)
+			BeforeProcessingInitializeOnLoad (168ms)
+			ProcessInitializeOnLoadAttributes (117ms)
 			ProcessInitializeOnLoadMethodAttributes (64ms)
-			AfterProcessingInitializeOnLoad (6ms)
-		AwakeInstancesAfterBackupRestoration (11ms)
+			AfterProcessingInitializeOnLoad (8ms)
+		AwakeInstancesAfterBackupRestoration (12ms)
 AcceleratorClientConnectionCallback - disconnected - :0
 AutoLocale: current locale expects 'C' but got 'fr_FR.UTF-8'Launched and connected shader compiler UnityShaderCompiler after 0.01 seconds
 Unloading 2 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 887 unused Assets / (439.5 KB). Loaded Objects now: 1635.
-Memory consumption went from 131.2 MB to 130.8 MB.
-Total: 9.154655 ms (FindLiveObjects: 0.297227 ms CreateObjectMapping: 0.128372 ms MarkObjects: 7.763654 ms  DeleteObjects: 0.819548 ms)
+Unloading 887 unused Assets / (0.6 MB). Loaded Objects now: 1635.
+Memory consumption went from 131.2 MB to 130.6 MB.
+Total: 9.056504 ms (FindLiveObjects: 0.240286 ms CreateObjectMapping: 0.097707 ms MarkObjects: 7.747294 ms  DeleteObjects: 0.848245 ms)
 
 AcceleratorClientConnectionCallback - disconnected - :0
 AssetImportWorker is now disconnected from the server
@@ -636,4 +637,5 @@ Process exiting
 SDL leaked 2 allocations
 Turn on UNITY_SDL_ALLOCATION_TRACKING for detailed information.
 Vulkan PSO: data extracted [new size=36, old size=36, incomplete=0]
-Vulkan PSO: Pipeline cache has not changed skipping save handle[17844430]
+Vulkan PSO: Pipeline cache has not changed skipping save handle[9fccde70]
+Curl error 42: Callback aborted
