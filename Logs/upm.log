@@ -1,8 +1,13 @@
-[2026-12-07T20:37:40.754Z][INFO] Command-line: /home/phronesis/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Resources/PackageManager/Server/UnityPackageManager server -s 119510 --ipc-path /tmp/Unity-Upm-119510.sock -l 2 --log-file /home/phronesis/SpiritLantern/Logs/upm.log
-[2026-12-07T20:37:40.783Z][INFO] IPC server started (IPC path=/tmp/Unity-Upm-119510.sock).
-[2026-12-07T20:37:40.783Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-119510.
-[2026-12-07T20:37:42.476Z][INFO] project:list-packages <-- Request received
+[2026-12-07T20:50:43.563Z][INFO] Command-line: /home/phronesis/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Resources/PackageManager/Server/UnityPackageManager server -s 124537 --ipc-path /tmp/Unity-Upm-124537.sock -l 2 --log-file /home/phronesis/SpiritLantern/Logs/upm.log
+[2026-12-07T20:50:43.588Z][INFO] IPC server started (IPC path=/tmp/Unity-Upm-124537.sock).
+[2026-12-07T20:50:43.588Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-124537.
+[2026-12-07T20:50:45.303Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-07T20:37:42.494Z][INFO] project:list-packages <-- Request received
+[2026-12-07T20:50:45.318Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-07T20:37:42.732Z][INFO] project:list-packages --> 200 (257 ms)
+[2026-12-07T20:50:45.564Z][INFO] project:list-packages --> 200 (261 ms)
+[2026-12-07T20:50:47.520Z][INFO] project:list-packages --> 200 (2202 ms)
+[2026-12-07T20:50:50.331Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-07T20:50:50.412Z][INFO] project:list-packages --> 200 (81 ms)
+[2026-12-07T20:52:08.673Z][INFO] Shutting down UnityPackageManager: parent process [124537] is no longer running.

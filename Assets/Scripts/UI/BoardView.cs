@@ -235,10 +235,14 @@ namespace SpiritLantern.UI
             }
             else
             {
-                tileObj = Instantiate(TilePrefab, position, Quaternion.identity, transform);
-                var renderer = tileObj.GetComponent<SpriteRenderer>();
+                // Crée un GameObject simple (pas de prefab requis)
+                tileObj = new GameObject($"Tile_{x}_{y}");
+                tileObj.transform.position = position;
+                tileObj.transform.SetParent(transform, true);
+                var renderer = tileObj.AddComponent<SpriteRenderer>();
                 renderer.sprite = GetSpriteForTile(tileType);
                 renderer.color = GetColorForTile(tileType);
+                renderer.sortingOrder = 1; // Au-dessus du fond
             }
 
             if (tileObj != null)
@@ -251,17 +255,19 @@ namespace SpiritLantern.UI
         private GameObject CreateMonsterObject(MonsterEntity monster)
         {
             var position = GetMonsterWorldPosition(monster);
-            var tileObj = Instantiate(monster.IsBoss ? BossPrefab : MonsterPrefab, position, Quaternion.identity, transform);
+            
+            // Crée un GameObject simple (pas de prefab requis)
+            var tileObj = new GameObject($"Monster_{monster.Anchor.x}_{monster.Anchor.y}");
+            tileObj.transform.position = position;
+            tileObj.transform.SetParent(transform, true);
+            
+            var renderer = tileObj.AddComponent<SpriteRenderer>();
+            renderer.sprite = GetMonsterSprite(monster);
+            renderer.color = monster.IsBoss ? Color.red : Color.white;
+            renderer.sortingOrder = 2; // Au-dessus des tuiles
 
-            var renderer = tileObj.GetComponent<SpriteRenderer>();
-            if (renderer != null)
-            {
-                renderer.sprite = GetMonsterSprite(monster);
-                renderer.color = monster.IsBoss ? Color.red : Color.white;
-
-                // Ajuste la taille du sprite selon la taille du monstre
-                AdjustMonsterSpriteSize(tileObj, monster);
-            }
+            // Ajuste la taille du sprite selon la taille du monstre
+            AdjustMonsterSpriteSize(tileObj, monster);
 
             // Ajoute une barre de PV au-dessus du monstre
             CreateMonsterHPBar(tileObj, monster);
