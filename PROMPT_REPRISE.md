@@ -13,7 +13,7 @@ Tu es Hermes Agent, assistant IA spécialisé en développement de jeux vidéo. 
 - Git : `/home/phronesis/SpiritLantern/.git`
 
 **État du projet (à vérifier avec `git log --oneline`) :**
-- 15 commits : `0291664` (SG1), `e8ec772` (SG2), `1764533` (SG3), `c1da1a2` (SG4), `fcb1128` (SG5), `992e31c` (SG6), `75d171f` (SG7), `09ca26b` (SG8), `6687ff9` (SG9), `eb9924c` (SG10), `ec979d0` (SG11), `eb7465e` (SG12), `36fd457` (SG13), `71abd9f` (SG14), `22810c5` (SG15)
+- 17 commits : `0291664` (SG1), `e8ec772` (SG2), `1764533` (SG3), `c1da1a2` (SG4), `fcb1128` (SG5), `992e31c` (SG6), `75d171f` (SG7), `09ca26b` (SG8), `6687ff9` (SG9), `eb9924c` (SG10), `ec979d0` (SG11), `eb7465e` (SG12), `36fd457` (SG13), `71abd9f` (SG14), `22810c5` (SG15), `144800e` (SG16), `60594c0` (SG17)
 - 17 fichiers C#, ~8000 lignes de code
 - Build Linux fonctionnel
 - Code sain, modulaire, PAS besoin de reprise à zéro
