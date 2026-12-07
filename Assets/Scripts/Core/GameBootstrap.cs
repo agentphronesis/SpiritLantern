@@ -41,6 +41,10 @@ namespace SpiritLantern.Core
             // PortraitUIGenerator (UI mobile)
             var portraitGO = new GameObject("PortraitUIGenerator");
             portraitGO.AddComponent<PortraitUIGenerator>();
+
+            // MainMenuManager (menu titre avec boutons)
+            var menuGO = new GameObject("MainMenuManager");
+            menuGO.AddComponent<SpiritLantern.UI.MainMenuManager>();
         }
 
         private void Start()
@@ -51,19 +55,17 @@ namespace SpiritLantern.Core
                 LevelManager.Instance.GenerateLevels();
             }
 
-            // Démarre le premier niveau
-            if (AutoStartLevel && LevelManager.Instance != null)
-            {
-                LevelManager.Instance.StartLevel(StartLevelIndex);
-            }
+            // Ne démarre PAS le niveau automatiquement — le menu le fera via JOUER
+            // if (AutoStartLevel && LevelManager.Instance != null)
+            //     LevelManager.Instance.StartLevel(StartLevelIndex);
 
-            // Musique
+            // Musique du menu
             if (AudioManager.Instance != null)
             {
                 AudioManager.Instance.PlayMenuMusic();
             }
 
-            Debug.Log("[GameBootstrap] ✅ Spirit Lantern initialisé");
+            Debug.Log("[GameBootstrap] ✅ Spirit Lantern initialisé — En attente du menu");
         }
 
         void EnsureCamera()

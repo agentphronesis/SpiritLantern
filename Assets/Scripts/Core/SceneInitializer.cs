@@ -132,6 +132,10 @@ namespace SpiritLantern.Core
             var uiGo = new GameObject("PortraitUIGenerator");
             uiGo.AddComponent<PortraitUIGenerator>();
 
+            // MainMenuManager (menu titre interactif)
+            var menuGo = new GameObject("MainMenuManager");
+            menuGo.AddComponent<MainMenuManager>();
+
             Debug.Log("[SceneInitializer] UI créée");
         }
 
@@ -141,10 +145,10 @@ namespace SpiritLantern.Core
             if (LevelManager.Instance != null)
             {
                 LevelManager.Instance.GenerateLevels();
-
-                // Démarre le premier niveau
-                LevelManager.Instance.StartLevel(0);
             }
+
+            // Ne démarre PAS le niveau — le MainMenuManager s'en charge via JOUER
+            Debug.Log("[SceneInitializer] Niveaux générés — En attente du menu");
         }
     }
 }
