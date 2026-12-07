@@ -1,13 +1,13 @@
-[2026-12-07T11:06:02.810Z][INFO] Command-line: /home/phronesis/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Resources/PackageManager/Server/UnityPackageManager server -s 35623 --ipc-path /tmp/Unity-Upm-35623.sock -l 2 --log-file /home/phronesis/SpiritLantern/Logs/upm.log
-[2026-12-07T11:06:02.846Z][INFO] IPC server started (IPC path=/tmp/Unity-Upm-35623.sock).
-[2026-12-07T11:06:02.846Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-35623.
-[2026-12-07T11:06:04.557Z][INFO] project:list-packages <-- Request received
+[2026-12-07T12:29:21.485Z][INFO] Command-line: /home/phronesis/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Resources/PackageManager/Server/UnityPackageManager server -s 45127 --ipc-path /tmp/Unity-Upm-45127.sock -l 2 --log-file /home/phronesis/SpiritLantern/Logs/upm.log
+[2026-12-07T12:29:21.516Z][INFO] IPC server started (IPC path=/tmp/Unity-Upm-45127.sock).
+[2026-12-07T12:29:21.517Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-45127.
+[2026-12-07T12:29:23.193Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-07T11:06:04.573Z][INFO] project:list-packages <-- Request received
+[2026-12-07T12:29:23.208Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-07T11:06:04.805Z][INFO] project:list-packages --> 200 (248 ms)
-[2026-12-07T11:06:06.037Z][INFO] project:list-packages --> 200 (1464 ms)
-[2026-12-07T11:06:08.687Z][INFO] project:list-packages <-- Request received
+[2026-12-07T12:29:23.403Z][INFO] project:list-packages --> 200 (210 ms)
+[2026-12-07T12:29:24.578Z][INFO] project:list-packages --> 200 (1370 ms)
+[2026-12-07T12:29:27.282Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-07T11:06:08.762Z][INFO] project:list-packages --> 200 (75 ms)
-[2026-12-07T11:06:26.870Z][INFO] Shutting down UnityPackageManager: parent process [35623] is no longer running.
+[2026-12-07T12:29:27.376Z][INFO] project:list-packages --> 200 (94 ms)
+[2026-12-07T12:29:45.574Z][INFO] Shutting down UnityPackageManager: parent process [45127] is no longer running.

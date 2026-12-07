@@ -450,6 +450,7 @@
 "Assets/Scripts/Data/LevelData.cs"
 "Assets/Scripts/Data/TileType.cs"
 "Assets/Scripts/UI/BoardView.cs"
+"Assets/Scripts/UI/PortraitUIGenerator.cs"
 "Assets/Scripts/UI/UIManager.cs"
 "Assets/Scripts/Utils/SpriteGenerator.cs"
 -langversion:9.0

@@ -121,9 +121,9 @@ namespace SpiritLantern.Core
             var boardGo = new GameObject("BoardView");
             var boardView = boardGo.AddComponent<BoardView>();
 
-            // UIManager (sera lié à un Canvas dans l'éditeur)
-            var uiGo = new GameObject("UIManager");
-            uiGo.AddComponent<UIManager>();
+            // PortraitUIGenerator (UI complète pour téléphone portrait)
+            var uiGo = new GameObject("PortraitUIGenerator");
+            uiGo.AddComponent<PortraitUIGenerator>();
 
             Debug.Log("[SceneInitializer] UI créée");
         }
