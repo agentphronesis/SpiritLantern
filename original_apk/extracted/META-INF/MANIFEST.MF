@@ -1,0 +1,142 @@
+Manifest-Version: 1.0
+Built-By: Signflinger
+Created-By: Android Gradle 7.4.2
+
+Name: AndroidManifest.xml
+SHA-256-Digest: b3jJY1efo2SI5ulstbnH0FA5nKss9siwPIgBXhlxjMs=
+
+Name: META-INF/com/android/build/gradle/app-metadata.properties
+SHA-256-Digest: pKhZciiDn8swt+/oEOgU3WaZ+rlFPYNU15keygYg8Tg=
+
+Name: assets/boss_music.mp3
+SHA-256-Digest: qQrpx9Ggih1GeQCU0mb6PqVqHW5dUtf1y0LR9/w7YKA=
+
+Name: assets/gameplay_music.mp3
+SHA-256-Digest: RwiENDWmfyXOqYjo3D4gRHrQSHYZPRL0r3kLRcMnoJg=
+
+Name: assets/menu_music.mp3
+SHA-256-Digest: QlHrbwypiSvfhq1w8hYWPhRbx7uQV5rooMJyXmWIodE=
+
+Name: assets/sfx_bomb.wav
+SHA-256-Digest: rJ0kX1OcLqUiVlsXEQfJIfXZk4g1O/+isJVXgZJxAJo=
+
+Name: assets/sfx_cascade.wav
+SHA-256-Digest: zld091wmwbNDWRR11eWuXZGp/s1oD+Gv95iobGx2nmo=
+
+Name: assets/sfx_click.wav
+SHA-256-Digest: HiF72UstQIpToD95wmA6C2GAH8Mb+MnFvHBvYFPOA/I=
+
+Name: assets/sfx_defeat.wav
+SHA-256-Digest: qKeLpzKgmG1pI9rb309hEvvkmHoqQxG4CVXnZS/a/Ug=
+
+Name: assets/sfx_drop.wav
+SHA-256-Digest: M4pP9ai7C83ZahBWpL7qHZrZ0wH45B+ziXaZnlVtQMo=
+
+Name: assets/sfx_fusion.wav
+SHA-256-Digest: 6aa4WapnOeHTbcQiO9vakzQR0Vq4f7UYzA5ghZaiow4=
+
+Name: assets/sfx_line.wav
+SHA-256-Digest: jbXI9Lp1RrIN+BN5Wt9goul0J/8zCWVLwGt+Ei67rmU=
+
+Name: assets/sfx_match.wav
+SHA-256-Digest: sUXKFQb/eMUkauXyDVIelcY8Sx39nfJoMy58Crx7eY0=
+
+Name: assets/sfx_monster_death.wav
+SHA-256-Digest: yM7Ka/5PtSTr4onyTASYCZR6m3Pp6WpCjFz8qYe825c=
+
+Name: assets/sfx_monster_hit.wav
+SHA-256-Digest: wP9vhQkRGFoLFWiyf6GfyQjHz9vpGhsdMUFHAawmOko=
+
+Name: assets/sfx_select.wav
+SHA-256-Digest: sRmNfVbyDBf6bMx3p1R9/E5VJq2wcaeuC3Axap6O0cw=
+
+Name: assets/sfx_special_create.wav
+SHA-256-Digest: W0FzavYndaCBH2VZnrwOSftmaDB+wXwsuKDxPekaY20=
+
+Name: assets/sfx_spell.wav
+SHA-256-Digest: dcnlGPm/qWThVM8coP3qxD00NtQ7vA3IduNXwI506hI=
+
+Name: assets/sfx_swap.wav
+SHA-256-Digest: 0OWWxAYNV0daEuc8vHPV91pIusT1CRsuWUSD6xnWrnU=
+
+Name: assets/sfx_victory.wav
+SHA-256-Digest: G6oPAFYAAtI7hNjMLlIayI+mkaTwtcQ92fi9g7Zjy3E=
+
+Name: classes.dex
+SHA-256-Digest: cdVnDfWVKOCwj8KSS7l1O2SnqHGD0lORSZzt0nwqHTs=
+
+Name: lib/arm64-v8a/libspirit_engine.so
+SHA-256-Digest: KKFDk94EEzL/bnoykyAugY2iAKMSQxHsxQ6cfmeiXx4=
+
+Name: lib/armeabi-v7a/libspirit_engine.so
+SHA-256-Digest: tQI+0D44K9FRVRcMb53ATJUqE3lqMZA/pTE6uvZMwG0=
+
+Name: lib/x86/libspirit_engine.so
+SHA-256-Digest: iyhppC96FBBqbR99I0SHbzziBAYk4x6V7QNa794sN3c=
+
+Name: lib/x86_64/libspirit_engine.so
+SHA-256-Digest: lC0tGe4fzPyvTCF/ObvXU+Prjyk4eHkj/dwwwxlttHk=
+
+Name: res/drawable/btn_bg.xml
+SHA-256-Digest: OhVKP/pPLSdN5V3yNB/mEUy8nX9e07l5rvdBXXUImmw=
+
+Name: res/drawable/horror.jpg
+SHA-256-Digest: okDcn4hFwXbsN80/nW9b05XADXDNLf5LT+FN9VKKQG0=
+
+Name: res/drawable/level_path.jpg
+SHA-256-Digest: a+BWq6B4rM8oHyV2Z9MBeH1vKzpDIUhNUE/z4BQ+6mg=
+
+Name: res/drawable/level_path_tile.xml
+SHA-256-Digest: 1lDpnV0qdsQzjYalKF7CfdJWRtSgt5uk0SUTYnksfhU=
+
+Name: res/drawable/options_bg.jpg
+SHA-256-Digest: 2XtFtPvMW7RUGoNUzwlxdWRjTp4rlWvspFGFZqzCf1I=
+
+Name: res/drawable/tile_1.xml
+SHA-256-Digest: mAFhhykTFpycxyGd5DzQsrp/LnXhDIZlMBd4Hb9Q4Vw=
+
+Name: res/drawable/tile_2.xml
+SHA-256-Digest: i5kVdQ6eeG6rDnW2O/4GBW0OQkGAj6YAy64YyFDNk+A=
+
+Name: res/drawable/tile_3.xml
+SHA-256-Digest: gC86nsn6aJ4mY+XrA/4uc6YEM4UE3hP/BB7UWiwvpYE=
+
+Name: res/drawable/tile_4.xml
+SHA-256-Digest: KJipdG7HhbqwmJk0rmzQ3Up52oIM20VkIdILysjqFg8=
+
+Name: res/drawable/tile_5.xml
+SHA-256-Digest: BLDw689wxTWQ29oy/tCAy2zdlYiXxK/cxxm+/J93qu0=
+
+Name: res/drawable/tile_6.xml
+SHA-256-Digest: +reSRGdK/nF0R5aU2dsYhLUAEhzGRQb4hxtevssMpk8=
+
+Name: res/layout/activity_game.xml
+SHA-256-Digest: muohT0hnuCftEu6nN6dnVEg5Xrs50bKDT6rc6TQZ2Ok=
+
+Name: res/layout/activity_level_select.xml
+SHA-256-Digest: N/9HYOvQ0jPLV/tdV5O2YmIrqGex+4Z53Cl/hNUqbb8=
+
+Name: res/layout/activity_main.xml
+SHA-256-Digest: owK0bIt/CQ6TU6x83QoyXx+nBz7qrr0TBkKzKsD2+kk=
+
+Name: res/layout/activity_options.xml
+SHA-256-Digest: kAIQYL6YklaMD3iT0NwE4jZKpTKRpOfXx+HrryEvYOk=
+
+Name: res/mipmap-hdpi-v4/ic_launcher.png
+SHA-256-Digest: 8m56SelMEO3bRFkx0QlXoy9NO4oiLGdWUumnjrkoCBQ=
+
+Name: res/mipmap-mdpi-v4/ic_launcher.png
+SHA-256-Digest: pRYmSdIAyirKNw8KiLD0Mrw2gwfvhWe6aMTnJKKvjT4=
+
+Name: res/mipmap-xhdpi-v4/ic_launcher.png
+SHA-256-Digest: g+ki49wFP1mV/PLMPvLCNgpnHh4JZeknuQ2+ia6kifM=
+
+Name: res/mipmap-xxhdpi-v4/ic_launcher.png
+SHA-256-Digest: UpCv62J6s+LhpgThWB3a3waZS3olCRRrFlKkiGoYaS4=
+
+Name: res/mipmap-xxxhdpi-v4/ic_launcher.png
+SHA-256-Digest: bIqYTuUZUN1wCaAF2MJ4fUnDBi90R8xjKhx2sD/Gy0k=
+
+Name: resources.arsc
+SHA-256-Digest: VSL/dygBrvfdoA9Tu6MzWBsjSVJA19ovR2Tq7d4ITD4=
+
