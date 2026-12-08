@@ -179,6 +179,22 @@ namespace SpiritLantern.UI
             }
         }
 
+        private void OnBackClicked()
+        {
+            Debug.Log("[UI] Retour à la carte");
+            var levelMap = FindObjectOfType<LevelMapManager>();
+            if (levelMap != null)
+            {
+                levelMap.ShowMap();
+            }
+        }
+
+        private void OnPauseClicked()
+        {
+            Debug.Log("[UI] Pause");
+            OnPauseButtonClicked();
+        }
+
         private void CreateHUDPanel()
         {
             var hudPanel = CreatePanel("HUDPanel", MainCanvas.transform);
@@ -187,50 +203,85 @@ namespace SpiritLantern.UI
             rect.anchorMax = new Vector2(1, 1);
             rect.pivot = new Vector2(0.5f, 1);
             rect.anchoredPosition = Vector2.zero;
-            rect.sizeDelta = new Vector2(0, 200);
+            rect.sizeDelta = new Vector2(0, 180);
 
-            // Score
-            var scoreText = CreateText("ScoreText", hudPanel.transform, "SCORE\n0", 48, TextAnchor.MiddleCenter);
-            var scoreRect = scoreText.GetComponent<RectTransform>();
-            scoreRect.anchorMin = new Vector2(0, 0.5f);
-            scoreRect.anchorMax = new Vector2(0.33f, 1);
-            scoreRect.anchoredPosition = Vector2.zero;
-            scoreRect.sizeDelta = Vector2.zero;
+            // Flèche retour (gauche)
+            var backGo = new GameObject("BackButton");
+            backGo.transform.SetParent(hudPanel.transform, false);
+            var backRect = backGo.AddComponent<RectTransform>();
+            backRect.anchorMin = new Vector2(0.01f, 0.6f);
+            backRect.anchorMax = new Vector2(0.12f, 0.95f);
+            backRect.sizeDelta = Vector2.zero;
+            var backImg = backGo.AddComponent<Image>();
+            backImg.color = new Color(0f, 0f, 0f, 0.5f);
+            var backBtn = backGo.AddComponent<Button>();
+            backBtn.targetGraphic = backImg;
+            backBtn.onClick.AddListener(() => OnBackClicked());
+            var backText = CreateText("Text", backGo.transform, "<", 40, TextAnchor.MiddleCenter);
+            var backTextRect = backText.GetComponent<RectTransform>();
+            backTextRect.anchorMin = Vector2.zero;
+            backTextRect.anchorMax = Vector2.one;
+            backTextRect.sizeDelta = Vector2.zero;
 
-            // Coups
-            var movesText = CreateText("MovesText", hudPanel.transform, "COUPS\n30", 48, TextAnchor.MiddleCenter);
+            // COUPS (gauche)
+            var movesText = CreateText("MovesText", hudPanel.transform, "COUPS\n20", 48, TextAnchor.MiddleCenter);
             var movesRect = movesText.GetComponent<RectTransform>();
-            movesRect.anchorMin = new Vector2(0.33f, 0.5f);
-            movesRect.anchorMax = new Vector2(0.66f, 1);
+            movesRect.anchorMin = new Vector2(0.05f, 0.1f);
+            movesRect.anchorMax = new Vector2(0.3f, 0.55f);
             movesRect.anchoredPosition = Vector2.zero;
             movesRect.sizeDelta = Vector2.zero;
 
-            // Niveau
+            // OBJECTIF (centre) — style parchemin
+            var objPanel = CreatePanel("ObjectifPanel", hudPanel.transform);
+            var objRect = objPanel.GetComponent<RectTransform>();
+            objRect.anchorMin = new Vector2(0.3f, 0.05f);
+            objRect.anchorMax = new Vector2(0.7f, 0.95f);
+            objRect.anchoredPosition = Vector2.zero;
+            objRect.sizeDelta = Vector2.zero;
+            var objImg = objPanel.AddComponent<Image>();
+            objImg.color = new Color(0.85f, 0.75f, 0.55f, 0.9f); // Parchemin
+
+            var objText = CreateText("ObjectifText", objPanel.transform, "OBJECTIF\n0 / 4400", 36, TextAnchor.MiddleCenter);
+            var objTextRect = objText.GetComponent<RectTransform>();
+            objTextRect.anchorMin = new Vector2(0f, 0.3f);
+            objTextRect.anchorMax = new Vector2(1f, 0.9f);
+            objTextRect.anchoredPosition = Vector2.zero;
+            objTextRect.sizeDelta = Vector2.zero;
+            objText.color = new Color(0.3f, 0.2f, 0.1f, 1f); // Brun foncé
+
+            var dallesText = CreateText("DallesText", objPanel.transform, "1 dalles", 24, TextAnchor.MiddleCenter);
+            var dallesRect = dallesText.GetComponent<RectTransform>();
+            dallesRect.anchorMin = new Vector2(0f, 0.05f);
+            dallesRect.anchorMax = new Vector2(1f, 0.3f);
+            dallesRect.anchoredPosition = Vector2.zero;
+            dallesRect.sizeDelta = Vector2.zero;
+            dallesText.color = new Color(0.4f, 0.3f, 0.2f, 1f);
+
+            // NIVEAU (droite)
             var levelText = CreateText("LevelText", hudPanel.transform, "NIVEAU\n1", 48, TextAnchor.MiddleCenter);
             var levelRect = levelText.GetComponent<RectTransform>();
-            levelRect.anchorMin = new Vector2(0.66f, 0.5f);
-            levelRect.anchorMax = new Vector2(1, 1);
+            levelRect.anchorMin = new Vector2(0.7f, 0.1f);
+            levelRect.anchorMax = new Vector2(0.95f, 0.55f);
             levelRect.anchoredPosition = Vector2.zero;
             levelRect.sizeDelta = Vector2.zero;
 
-            // Barre de PV
-            var hpBar = CreateBar("HPBar", hudPanel.transform, Color.red);
-            var hpRect = hpBar.GetComponent<RectTransform>();
-            hpRect.anchorMin = new Vector2(0, 0.2f);
-            hpRect.anchorMax = new Vector2(0.5f, 0.4f);
-            hpRect.anchoredPosition = Vector2.zero;
-            hpRect.sizeDelta = Vector2.zero;
-
-            // Barre de Mana
-            var manaBar = CreateBar("ManaBar", hudPanel.transform, Color.blue);
-            var manaRect = manaBar.GetComponent<RectTransform>();
-            manaRect.anchorMin = new Vector2(0.5f, 0.2f);
-            manaRect.anchorMax = new Vector2(1, 0.4f);
-            manaRect.anchoredPosition = Vector2.zero;
-            manaRect.sizeDelta = Vector2.zero;
-
-            // Étoiles
-            CreateStars(hudPanel.transform);
+            // Bouton PAUSE (droite)
+            var pauseGo = new GameObject("PauseButton");
+            pauseGo.transform.SetParent(hudPanel.transform, false);
+            var pauseRect = pauseGo.AddComponent<RectTransform>();
+            pauseRect.anchorMin = new Vector2(0.88f, 0.6f);
+            pauseRect.anchorMax = new Vector2(0.99f, 0.95f);
+            pauseRect.sizeDelta = Vector2.zero;
+            var pauseImg = pauseGo.AddComponent<Image>();
+            pauseImg.color = new Color(0f, 0f, 0f, 0.5f);
+            var pauseBtn = pauseGo.AddComponent<Button>();
+            pauseBtn.targetGraphic = pauseImg;
+            pauseBtn.onClick.AddListener(() => OnPauseClicked());
+            var pauseText = CreateText("Text", pauseGo.transform, "||", 30, TextAnchor.MiddleCenter);
+            var pauseTextRect = pauseText.GetComponent<RectTransform>();
+            pauseTextRect.anchorMin = Vector2.zero;
+            pauseTextRect.anchorMax = Vector2.one;
+            pauseTextRect.sizeDelta = Vector2.zero;
         }
 
         private void CreateSkillPanel()
@@ -241,28 +292,77 @@ namespace SpiritLantern.UI
             rect.anchorMax = new Vector2(1, 0);
             rect.pivot = new Vector2(0.5f, 0);
             rect.anchoredPosition = Vector2.zero;
-            rect.sizeDelta = new Vector2(0, 150);
+            rect.sizeDelta = new Vector2(0, 200);
 
-            // Boutons de sorts
-            string[] skillNames = { "Soin sacré", "Vritra", "Double Slash", "Incinération", "Cataclysme", "Armée de flammes", "Pluie d'explosions", "Purification", "Invocation", "Grande aumône" };
-            int[] manaCosts = { 30, 50, 40, 45, 60, 55, 50, 70, 40, 35 };
+            // === HUD bas style APK original ===
 
-            for (int i = 0; i < 10; i++)
+            // Mana (barre bleue) — centre
+            var manaBar = CreateBar("ManaBar", skillPanel.transform, new Color(0.2f, 0.6f, 1f));
+            var manaRect = manaBar.GetComponent<RectTransform>();
+            manaRect.anchorMin = new Vector2(0.2f, 0.75f);
+            manaRect.anchorMax = new Vector2(0.8f, 0.9f);
+            manaRect.anchoredPosition = Vector2.zero;
+            manaRect.sizeDelta = Vector2.zero;
+            var manaText = CreateText("ManaText", skillPanel.transform, "Mana 3/10", 20, TextAnchor.MiddleCenter);
+            var manaTextRect = manaText.GetComponent<RectTransform>();
+            manaTextRect.anchorMin = new Vector2(0.2f, 0.75f);
+            manaTextRect.anchorMax = new Vector2(0.8f, 0.9f);
+            manaTextRect.anchoredPosition = Vector2.zero;
+            manaTextRect.sizeDelta = Vector2.zero;
+
+            // XP (barre) — centre
+            var xpBar = CreateBar("XPBar", skillPanel.transform, new Color(0.8f, 0.8f, 0.3f));
+            var xpRect = xpBar.GetComponent<RectTransform>();
+            xpRect.anchorMin = new Vector2(0.2f, 0.55f);
+            xpRect.anchorMax = new Vector2(0.8f, 0.7f);
+            xpRect.anchoredPosition = Vector2.zero;
+            xpRect.sizeDelta = Vector2.zero;
+            var xpText = CreateText("XPText", skillPanel.transform, "XP 0/160", 20, TextAnchor.MiddleCenter);
+            var xpTextRect = xpText.GetComponent<RectTransform>();
+            xpTextRect.anchorMin = new Vector2(0.2f, 0.55f);
+            xpTextRect.anchorMax = new Vector2(0.8f, 0.7f);
+            xpTextRect.anchoredPosition = Vector2.zero;
+            xpTextRect.sizeDelta = Vector2.zero;
+
+            // MOR PHI (gauche) — portrait + vie
+            var portraitGo = new GameObject("MorPhiPortrait");
+            portraitGo.transform.SetParent(skillPanel.transform, false);
+            var portraitRect = portraitGo.AddComponent<RectTransform>();
+            portraitRect.anchorMin = new Vector2(0.02f, 0.1f);
+            portraitRect.anchorMax = new Vector2(0.28f, 0.5f);
+            portraitRect.sizeDelta = Vector2.zero;
+            var portraitImg = portraitGo.AddComponent<Image>();
+            portraitImg.color = new Color(0.1f, 0.1f, 0.15f, 1f); // Fond sombre
+
+            var portraitText = CreateText("Text", portraitGo.transform, "MOR PHI\n20+0", 22, TextAnchor.MiddleCenter);
+            var portraitTextRect = portraitText.GetComponent<RectTransform>();
+            portraitTextRect.anchorMin = Vector2.zero;
+            portraitTextRect.anchorMax = Vector2.one;
+            portraitTextRect.sizeDelta = Vector2.zero;
+
+            // Boutons SAC / ÉQUIP. / TALENTS (droite)
+            string[] btnNames = { "SAC", "ÉQUIP.", "TALENTS" };
+            for (int i = 0; i < 3; i++)
             {
-                var button = CreateButton($"SkillButton_{i}", skillPanel.transform, skillNames[i], manaCosts[i]);
-                var buttonRect = button.GetComponent<RectTransform>();
+                int idx = i;
+                var btnGo = new GameObject($"Btn_{btnNames[i]}");
+                btnGo.transform.SetParent(skillPanel.transform, false);
+                var btnRect = btnGo.AddComponent<RectTransform>();
+                btnRect.anchorMin = new Vector2(0.72f, 0.1f + i * 0.3f);
+                btnRect.anchorMax = new Vector2(0.98f, 0.38f + i * 0.3f);
+                btnRect.sizeDelta = Vector2.zero;
+                var btnImg = btnGo.AddComponent<Image>();
+                btnImg.color = new Color(0.25f, 0.2f, 0.15f, 0.9f); // Brun bois
 
-                // Disposition en 2 lignes de 5 sorts
-                int row = i / 5;
-                int col = i % 5;
+                var btn = btnGo.AddComponent<Button>();
+                btn.targetGraphic = btnImg;
+                btn.onClick.AddListener(() => Debug.Log($"[HUD] {btnNames[idx]} cliqué"));
 
-                buttonRect.anchorMin = new Vector2(col * 0.2f, row * 0.5f);
-                buttonRect.anchorMax = new Vector2((col + 1) * 0.2f, (row + 1) * 0.5f);
-                buttonRect.anchoredPosition = Vector2.zero;
-                buttonRect.sizeDelta = new Vector2(-10, -10);
-
-                int index = i;
-                button.onClick.AddListener(() => OnSkillButtonClicked(index));
+                var btnText = CreateText("Text", btnGo.transform, btnNames[i], 20, TextAnchor.MiddleCenter);
+                var btnTextRect = btnText.GetComponent<RectTransform>();
+                btnTextRect.anchorMin = Vector2.zero;
+                btnTextRect.anchorMax = Vector2.one;
+                btnTextRect.sizeDelta = Vector2.zero;
             }
         }
 
@@ -324,31 +424,8 @@ namespace SpiritLantern.UI
 
         private void CreateMenuPanel()
         {
-            var menuPanel = CreatePanel("MenuPanel", MainCanvas.transform);
-            var rect = menuPanel.GetComponent<RectTransform>();
-            rect.anchorMin = new Vector2(0, 0);
-            rect.anchorMax = new Vector2(1, 0);
-            rect.pivot = new Vector2(0.5f, 0);
-            rect.anchoredPosition = Vector2.zero;
-            rect.sizeDelta = new Vector2(0, 100);
-
-            // Bouton Pause
-            var pauseButton = CreateButton("PauseButton", menuPanel.transform, "PAUSE", 0);
-            var pauseRect = pauseButton.GetComponent<RectTransform>();
-            pauseRect.anchorMin = new Vector2(0.8f, 0);
-            pauseRect.anchorMax = new Vector2(0.98f, 1);
-            pauseRect.anchoredPosition = Vector2.zero;
-            pauseRect.sizeDelta = Vector2.zero;
-            pauseButton.onClick.AddListener(OnPauseButtonClicked);
-
-            // Bouton Options
-            var optionsButton = CreateButton("OptionsButton", menuPanel.transform, "OPTIONS", 0);
-            var optionsRect = optionsButton.GetComponent<RectTransform>();
-            optionsRect.anchorMin = new Vector2(0.6f, 0);
-            optionsRect.anchorMax = new Vector2(0.78f, 1);
-            optionsRect.anchoredPosition = Vector2.zero;
-            optionsRect.sizeDelta = Vector2.zero;
-            optionsButton.onClick.AddListener(OnOptionsButtonClicked);
+            // Ne crée pas de MenuPanel séparé — PAUSE/OPTIONS sont dans le HUD haut (APK original)
+            // Le MenuPanel causait une superposition avec SAC/ÉQUIP./TALENTS
         }
 
         private void CreateLevelCompletePanel()
