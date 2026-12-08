@@ -137,9 +137,14 @@ namespace SpiritLantern.UI
 
         private void GenerateSpritesProcedurally()
         {
+            // Sprites créature style APK original (carré + bordure néon + silhouette)
             GemSprites = new Sprite[6];
-            for (int i = 0; i < 6; i++)
-                GemSprites[i] = SpriteGenerator.CreateGemSprite(GemColors[i]);
+            GemSprites[0] = SpriteGenerator.CreateCreatureSprite(SpriteGenerator.CreatureType.Spectre);
+            GemSprites[1] = SpriteGenerator.CreateCreatureSprite(SpriteGenerator.CreatureType.Serpent);
+            GemSprites[2] = SpriteGenerator.CreateCreatureSprite(SpriteGenerator.CreatureType.Fantome);
+            GemSprites[3] = SpriteGenerator.CreateCreatureSprite(SpriteGenerator.CreatureType.Banshee);
+            GemSprites[4] = SpriteGenerator.CreateCreatureSprite(SpriteGenerator.CreatureType.Dragon);
+            GemSprites[5] = SpriteGenerator.CreateCreatureSprite(SpriteGenerator.CreatureType.Spectre); // Fallback
 
             LineHSprite = SpriteGenerator.CreateLineSprite(Color.white, true);
             LineVSprite = SpriteGenerator.CreateLineSprite(Color.white, false);
@@ -157,6 +162,8 @@ namespace SpiritLantern.UI
             MonsterLargeSprite = BossSprite;
             MonsterWideSprite = MonsterSprite;
             MonsterTallSprite = MonsterSprite;
+
+            Debug.Log("[BoardView] Sprites créatures générés (style APK)");
         }
 
         private void SetupPortraitCamera()
@@ -238,7 +245,8 @@ namespace SpiritLantern.UI
                 tileObj.transform.SetParent(transform, true);
                 var renderer = tileObj.AddComponent<SpriteRenderer>();
                 renderer.sprite = GetSpriteForTile(tileType);
-                renderer.color = GetColorForTile(tileType);
+                // Ne pas tinté — les sprites créature ont déjà leur couleur
+                renderer.color = Color.white;
                 renderer.sortingOrder = 1; // Au-dessus du fond
             }
 
