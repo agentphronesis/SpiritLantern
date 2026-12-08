@@ -65,15 +65,25 @@ namespace SpiritLantern.UI
                 esGo.AddComponent<UnityEngine.EventSystems.StandaloneInputModule>();
             }
 
-            // Fond sombre
+            // Fond horror.jpg (APK original)
             var bgGo = new GameObject("MenuBackground");
             bgGo.transform.SetParent(_menuCanvas.transform, false);
             var bgRect = bgGo.AddComponent<RectTransform>();
             bgRect.anchorMin = Vector2.zero;
             bgRect.anchorMax = Vector2.one;
             bgRect.sizeDelta = Vector2.zero;
-            var bgImg = bgGo.AddComponent<Image>();
-            bgImg.color = new Color(0.05f, 0.05f, 0.12f, 1f);
+            
+            var bgRaw = bgGo.AddComponent<RawImage>();
+            var horrorTex = Resources.Load<Texture2D>("Backgrounds/horror");
+            if (horrorTex != null)
+            {
+                bgRaw.texture = horrorTex;
+                bgRaw.color = Color.white;
+            }
+            else
+            {
+                bgRaw.color = new Color(0.05f, 0.05f, 0.12f, 1f); // Fallback sombre
+            }
 
             // Titre SPIRIT LANTERN
             var titleGo = new GameObject("Title");
@@ -106,31 +116,50 @@ namespace SpiritLantern.UI
             btnGo.transform.SetParent(_menuCanvas.transform, false);
 
             var rect = btnGo.AddComponent<RectTransform>();
-            rect.anchorMin = new Vector2(0.2f, yPos);
-            rect.anchorMax = new Vector2(0.8f, yPos + 0.08f);
+            rect.anchorMin = new Vector2(0.15f, yPos);
+            rect.anchorMax = new Vector2(0.85f, yPos + 0.07f);
             rect.sizeDelta = Vector2.zero;
 
+            // Fond transparent (pas de rectangle — style APK original)
             var img = btnGo.AddComponent<Image>();
-            img.color = new Color(0.2f, 0.15f, 0.1f, 0.9f); // Brun foncé
+            img.color = new Color(0f, 0f, 0f, 0f); // Transparent
 
             var btn = btnGo.AddComponent<Button>();
             btn.targetGraphic = img;
             btn.onClick.AddListener(onClick);
 
-            // Texte du bouton
+            // Ligne au-dessus (style bois/parchemin APK)
+            CreateLine(btnGo.transform, 0.85f);
+
+            // Texte du bouton — doré/crème style Cinzel
             var textGo = new GameObject("Text");
             textGo.transform.SetParent(btnGo.transform, false);
             var textRect = textGo.AddComponent<RectTransform>();
-            textRect.anchorMin = Vector2.zero;
-            textRect.anchorMax = Vector2.one;
+            textRect.anchorMin = new Vector2(0f, 0.15f);
+            textRect.anchorMax = new Vector2(1f, 0.85f);
             textRect.sizeDelta = Vector2.zero;
             var text = textGo.AddComponent<Text>();
             text.text = label;
             text.font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
-            text.fontSize = 36;
+            text.fontSize = 32;
             text.fontStyle = FontStyle.Bold;
-            text.color = new Color(0.9f, 0.8f, 0.6f, 1f); // Doré
+            text.color = new Color(0.92f, 0.82f, 0.60f, 1f); // Doré crème
             text.alignment = TextAnchor.MiddleCenter;
+
+            // Ligne en-dessous
+            CreateLine(btnGo.transform, 0.15f);
+        }
+
+        private void CreateLine(Transform parent, float yAnchor)
+        {
+            var lineGo = new GameObject("Line");
+            lineGo.transform.SetParent(parent, false);
+            var lineRect = lineGo.AddComponent<RectTransform>();
+            lineRect.anchorMin = new Vector2(0.1f, yAnchor);
+            lineRect.anchorMax = new Vector2(0.9f, yAnchor + 0.02f);
+            lineRect.sizeDelta = Vector2.zero;
+            var lineImg = lineGo.AddComponent<Image>();
+            lineImg.color = new Color(0.6f, 0.5f, 0.35f, 0.8f); // Brun bois
         }
 
         public void ShowMenu()
@@ -138,6 +167,11 @@ namespace SpiritLantern.UI
             if (_menuCanvas != null)
                 _menuCanvas.SetActive(true);
             _isVisible = true;
+
+            // Cache le HUD de gameplay (PortraitUIGenerator)
+            var portraitUI = FindObjectOfType<PortraitUIGenerator>();
+            if (portraitUI != null && portraitUI.MainCanvas != null)
+                portraitUI.MainCanvas.gameObject.SetActive(false);
         }
 
         public void HideMenu()
@@ -145,6 +179,11 @@ namespace SpiritLantern.UI
             if (_menuCanvas != null)
                 _menuCanvas.SetActive(false);
             _isVisible = false;
+
+            // Affiche le HUD de gameplay
+            var portraitUI = FindObjectOfType<PortraitUIGenerator>();
+            if (portraitUI != null && portraitUI.MainCanvas != null)
+                portraitUI.MainCanvas.gameObject.SetActive(true);
         }
 
         private void OnPlayClicked()
