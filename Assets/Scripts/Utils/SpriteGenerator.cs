@@ -28,10 +28,8 @@ namespace SpiritLantern.Utils
                     float dy = y - size / 2f;
                     float distance = Mathf.Sqrt(dx * dx + dy * dy);
 
-                    // Forme de diamant
-                    float diamond = Mathf.Abs(dx) + Mathf.Abs(dy);
-
-                    if (diamond < size * 0.4f)
+                    // Forme de CERCLE (comme l'APK original: shape=oval)
+                    if (distance < size * 0.45f)
                     {
                         // Intérieur : couleur de la gemme
                         float brightness = 1f - (distance / (size * 0.5f)) * 0.3f;

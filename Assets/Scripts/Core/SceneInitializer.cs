@@ -37,15 +37,15 @@ namespace SpiritLantern.Core
         private void GenerateAllSprites()
         {
             // Génère les sprites de gemmes
+            // Couleurs EXACTES de l'APK original (XML drawables tile_1..tile_6)
             var gemColors = new Color[]
             {
-                new Color(1f, 0.3f, 0.3f),      // Red
-                new Color(0.3f, 1f, 0.4f),      // Green
-                new Color(0.3f, 0.6f, 1f),      // Blue
-                new Color(1f, 0.9f, 0.3f),      // Yellow
-                new Color(0.8f, 0.4f, 1f),      // Purple
-                new Color(1f, 1f, 1f),          // White
-                new Color(1f, 0.6f, 0.2f)       // Orange
+                new Color(1.0f, 0.27f, 0.0f),      // OrangeRed #FF4500
+                new Color(0.12f, 0.56f, 1.0f),     // DodgerBlue #1E90FF
+                new Color(0.20f, 0.80f, 0.20f),    // LimeGreen #32CD32
+                new Color(1.0f, 0.84f, 0.0f),      // Gold #FFD700
+                new Color(1.0f, 0.41f, 0.71f),     // HotPink #FF69B4
+                new Color(0.54f, 0.17f, 0.89f)     // BlueViolet #8A2BE2
             };
 
             for (int i = 0; i < gemColors.Length; i++)

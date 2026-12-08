@@ -83,12 +83,9 @@ namespace SpiritLantern.UI
         /// </summary>
         private void EnsureSprites()
         {
-            // Charge depuis Resources (textures récupérées de l'APK original)
-            var loaded = LoadSpritesFromResources();
-            if (loaded) return;
-
-            // Fallback: génération procédurale
-            Debug.LogWarning("[BoardView] Resources sprites non trouvés, fallback procédural");
+            // Génération procédurale avec les couleurs exactes de l'APK original
+            // (les PNG Resources ne sont pas les tuiles de match-3 originales)
+            Debug.Log("[BoardView] Utilisation sprites procéduraux (couleurs APK exactes)");
             GenerateSpritesProcedurally();
         }
 
