@@ -188,17 +188,26 @@ namespace SpiritLantern.UI
 
         private void OnPlayClicked()
         {
-            Debug.Log("[MainMenu] JOUER cliqué");
+            Debug.Log("[MainMenu] JOUER cliqué — ouvre la carte des niveaux");
             HideMenu();
 
-            // Démarre le niveau
-            if (GameManager.Instance != null && GameManager.Instance.CurrentLevel != null)
+            // Affiche la carte de niveaux (comme l'APK original)
+            var levelMap = FindObjectOfType<LevelMapManager>();
+            if (levelMap != null)
             {
-                GameManager.Instance.StartLevel(GameManager.Instance.CurrentLevel);
+                levelMap.ShowMap();
             }
-            else if (LevelManager.Instance != null)
+            else
             {
-                LevelManager.Instance.StartLevel(0);
+                // Fallback: démarre directement si pas de carte
+                if (GameManager.Instance != null && GameManager.Instance.CurrentLevel != null)
+                {
+                    GameManager.Instance.StartLevel(GameManager.Instance.CurrentLevel);
+                }
+                else if (LevelManager.Instance != null)
+                {
+                    LevelManager.Instance.StartLevel(0);
+                }
             }
         }
 

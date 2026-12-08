@@ -136,6 +136,10 @@ namespace SpiritLantern.Core
             var menuGo = new GameObject("MainMenuManager");
             menuGo.AddComponent<MainMenuManager>();
 
+            // LevelMapManager (carte de sélection des niveaux)
+            var mapGo = new GameObject("LevelMapManager");
+            mapGo.AddComponent<LevelMapManager>();
+
             Debug.Log("[SceneInitializer] UI créée");
         }
 
